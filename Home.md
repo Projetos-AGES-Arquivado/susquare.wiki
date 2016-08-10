@@ -1,1 +1,1 @@
-Welcome to the susquare wiki!
+Bem-vindos à wiki do SUSquare!
