@@ -1,1 +1,1 @@
-#### Um aplicativo para dispositivos móveis que permite a coleta de indicadores de qualidade do atendimento prestado aos cidadãos por estabelecimentos de saúde.
+###### Um aplicativo para dispositivos móveis que permite a coleta de indicadores de qualidade do atendimento prestado aos cidadãos por estabelecimentos de saúde.
