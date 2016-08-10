@@ -1,1 +1,0 @@
-# Bem-vindos à wiki do SUSquare!
