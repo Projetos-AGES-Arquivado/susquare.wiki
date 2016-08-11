@@ -19,25 +19,18 @@ O gerenciador de dependências para node é o [NPM](https://www.npmjs.com/).
 
 Os frameworks mais conhecidos para web são Express e restify.
 
-* Express:
-- Usado para construir um server side completo, com rotas, renderização de views entre outras funcionalidades.
+* Express: Usado para construir um server side completo, com rotas, renderização de views entre outras funcionalidades.
 
-* Restify:
-- Menos robusto que o express mas com um próposito diferente, é utilizado exclusivamente para criar API's restful.
+* Restify: Menos robusto que o express mas com um próposito diferente, é utilizado exclusivamente para criar API's restful.
 
 Pacotes mais utilizados: 
 
-* Passport.js:
-- Usado como middleware para facilitar logins de diversas maneiras, tradicional (login/senha), Facebook, Twitter, oAuth2, etc
+* Passport.js:Usado como middleware para facilitar logins de diversas maneiras, tradicional (login/senha), Facebook, Twitter, oAuth2, etc
 
-* Mocha:
-- Usado para escrever testes, pode ser usado para TDD ou BDD.
+* Mocha: Usado para escrever testes, pode ser usado para TDD ou BDD.
 
-* Expect.js:
-- Usado para asserções, alinhado com o mocha.
+* Expect.js:Usado para asserções, alinhado com o mocha.
 
-* Axios:
-- Utilizado para requests HTTP.
+* Axios: Utilizado para requests HTTP.
 
-* Babel:
-- Utilizado para transpilar ES6. 
+* Babel: Utilizado para transpilar ES6. 
