@@ -6,5 +6,5 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 ## Gerenciamento de Projeto
 * [Waffle](https://waffle.io/) é uma ferramenta de gerenciamento de projeto integrada com as issues e os pull requests do  GitHub. Permite que você interaja com um ou mais repositórios na forma de cartões em um quadro. Trabalhe junto com o seu time em um ambiente amigável que funciona para todos. 
 
-* [Slack](https://slack.com/is) é uma ferramente de comunicação baseada em nuvem, integrada com o GitHub, que propicia um ambiante de colaboração para a equipe. 
+* [Slack](https://slack.com/is) é uma ferramente de comunicação baseada em nuvem, integrada com o GitHub, que propicia um ambiente de colaboração para a equipe. 
  
