@@ -25,7 +25,7 @@ Os frameworks mais conhecidos para web são Express e restify.
 
 Pacotes mais utilizados: 
 
-* Passport.js:Usado como middleware para facilitar logins de diversas maneiras, tradicional (login/senha), Facebook, Twitter, oAuth2, etc
+* Passport: Usado como middleware para facilitar logins de diversas maneiras, tradicional (login/senha), Facebook, Twitter, oAuth2, etc
 
 * Mocha: Usado para escrever testes, pode ser usado para TDD ou BDD.
 
