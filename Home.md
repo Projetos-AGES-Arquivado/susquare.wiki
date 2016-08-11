@@ -24,6 +24,6 @@ Os frameworks mais conhecidos para web são Express e restify.
 - Usado para construir um server side completo, com rotas, renderização de views entre outras funcionalidades.
 
 * Restify:
-- Menos robusto que o express mas com um próposito diferente, é utilizado para criar API's restful.
+- Menos robusto que o express mas com um próposito diferente, é utilizado exclusivamente para criar API's restful.
 
  
