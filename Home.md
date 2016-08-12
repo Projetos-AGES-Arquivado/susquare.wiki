@@ -23,7 +23,8 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 # Ferramentas
 
 ## Gerenciamento de Projeto
-* [Waffle](https://waffle.io/) é uma ferramenta integrada com as issues e os pull requests do  GitHub. Permite que você interaja com um ou mais repositórios na forma de cartões em um quadro. Trabalhe junto com o seu time em um ambiente amigável que funciona para todos. 
+* [Waffle](https://waffle.io/) é uma ferramenta integrada com as issues e os pull requests do  GitHub. Permite que você interaja com um ou mais repositórios na forma de cartões em um quadro. Trabalhe junto com o seu time em um ambiente amigável que funciona para todos.
+[Waffle do projeto.](https://waffle.io/agespucrs/susquare/join)
 
 ## Comunicação
 * [Slack](https://slack.com/is) é uma ferramenta em nuvem, integrada com o GitHub, que propicia um ambiente de colaboração para a equipe. 
