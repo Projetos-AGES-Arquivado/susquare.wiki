@@ -14,5 +14,6 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 ## Backend
 * [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js) é uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do chrome), da google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados. Além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
 
-##Container (hmmmmm)
-* [Apache Cordova] (https://cordova.apache.org/) .............
+
+##Container
+* [Apache Cordova] (https://cordova.apache.org/) é um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_.
