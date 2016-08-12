@@ -27,6 +27,7 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 
 ## Comunicação
 * [Slack](https://slack.com/is) é uma ferramenta em nuvem, integrada com o GitHub, que propicia um ambiente de colaboração para a equipe. 
+[Slack do projeto.](https://susquare.slack.com/)
 
 # Tecnologia
 ## Backend
