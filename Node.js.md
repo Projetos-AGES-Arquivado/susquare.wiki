@@ -17,7 +17,7 @@ Pacotes mais utilizados:
 
 * Mocha: Usado para escrever testes, pode ser usado para TDD ou BDD.
 
-* Expect.js:Usado para asserções, alinhado com o mocha.
+* Expect.js: Usado para asserções, alinhado com o mocha.
 
 * Axios: Utilizado para requests HTTP.
 
