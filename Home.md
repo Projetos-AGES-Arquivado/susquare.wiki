@@ -16,4 +16,4 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 
 
 ##Container
-* [Apache Cordova] (https://cordova.apache.org/) é um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. A IDE IntelXDK, que possui integração com o Apache Cordova, será utilizada para o desenvolvimento do projeto. 
+* [Apache Cordova] (https://cordova.apache.org/) é um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. A IDE [IntelXDK](https://software.intel.com/pt-br/intel-xdk), que possui integração com o Apache Cordova, será utilizada para o desenvolvimento do projeto. 
