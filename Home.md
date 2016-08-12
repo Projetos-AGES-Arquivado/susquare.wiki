@@ -38,5 +38,5 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 ##Container e IDE
 * [Apache Cordova] (https://cordova.apache.org/) é um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. A IDE [IntelXDK](https://software.intel.com/pt-br/intel-xdk), que possui integração com o Apache Cordova, será utilizada para o desenvolvimento do projeto.
 
-##Database
+##Banco de Dados
 * [Moongose] (http://mongoosejs.com/docs/index.html) é um ODM/Driver de [_MongoDB_](https://www.mongodb.com/) com modelagem de objetos usado junto do [_Node.js_] (https://github.com/agespucrs/susquare/wiki/Node.js). Ele fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
