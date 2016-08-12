@@ -1,6 +1,24 @@
 # Bem-vindos à wiki do SUSquare!
 
-Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGES - Agência Experimental de Engenharia de Software - e pelo Observatório Social de Porto Alegre, entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
+Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGES - Agência Experimental de Engenharia de Software - e pelo Observatório Social de Porto Alegre, entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Porto Alegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
+
+# Processo de Desenvolvimento
+
+## Sprint
+* Período quinzenal no qual serão trabalhados os requisitos do projeto, decididos durante a Sprint Planning.
+
+## Sprint Planning
+* Reunião realizada no primeiro dia de cada Sprint, após a Sprint Review, na qual serão decididos quais serão decididos quais requisitos do projeto serão trabalhados durante a Sprint.
+
+## Sprint Review
+* Reunião realizada no primeiro dia de cada Sprint na qual serão revisados o estado dos Requisitos quais foram trabalhados durante a Sprint anterior e discutir o que pode ser feito de maneira melhor na próxima sprint.
+
+## Daily Scrum
+* Daily Scrums são "reuniões", de 10 a 15 minutos (no máximo), que acontecerão no começo dos períodos JK da Quarta e Sexta e nas quais cada um informa basicamente 3 coisas:
+
+1. O que foi feito desde a última daily.
+2. Se há algo impedindo o avanço do que está fazendo.
+3. O que irá trabalhar/continuar trabalhando.
 
 # Ferramentas
 
