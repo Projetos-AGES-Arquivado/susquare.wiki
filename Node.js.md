@@ -22,3 +22,6 @@ Pacotes mais utilizados:
 * Axios: Utilizado para requests HTTP.
 
 * Babel: Utilizado para transpilar ES6. 
+
+### Conteúdo:
+* [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q), canal no YouTube sobre javascript e node.js
