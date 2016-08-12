@@ -1,7 +1,7 @@
 # [Node.js](https://nodejs.org/en/)
 
 ### Gerenciador de dependências:
-O gerenciador de dependências para node é o [NPM](https://www.npmjs.com/).
+O gerenciador de dependências para node é o [npm](https://www.npmjs.com/).
 
 ### Pacotes e frameworks:
 
@@ -17,7 +17,7 @@ Pacotes mais utilizados:
 
 * Mocha: Usado para escrever testes, pode ser usado para TDD ou BDD.
 
-* Expect.js: Usado para asserções, alinhado com o mocha.
+* Expect.js: Usado para asserções, alinhado com o Mocha.
 
 * Axios: Utilizado para requests HTTP.
 
