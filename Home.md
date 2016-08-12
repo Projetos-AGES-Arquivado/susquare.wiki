@@ -15,5 +15,5 @@ Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGE
 * [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js) é uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do chrome), da google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados. Além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
 
 
-##Container
+##Container e IDE
 * [Apache Cordova] (https://cordova.apache.org/) é um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. A IDE [IntelXDK](https://software.intel.com/pt-br/intel-xdk), que possui integração com o Apache Cordova, será utilizada para o desenvolvimento do projeto. 
