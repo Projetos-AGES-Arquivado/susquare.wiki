@@ -3,10 +3,10 @@
 Este projeto está sendo conduzido em parceria pela FACIN/PUCRS, por meio da AGES - Agência Experimental de Engenharia de Software - e pelo Observatório Social de Porto Alegre, entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
 
 # Ferramentas
-
-* [Waffle](https://waffle.io/) é uma ferramenta de gerenciamento de projeto integrada com as issues e os pull requests do  GitHub. Permite que você interaja com um ou mais repositórios na forma de cartões em um quadro. Trabalhe junto com o seu time em um ambiente amigável que funciona para todos. 
-
-* [Slack](https://slack.com/is) é uma ferramente de comunicação baseada em nuvem, integrada com o GitHub, que propicia um ambiente de colaboração para a equipe. 
+## Gerenciamento de Projeto
+* [Waffle](https://waffle.io/) é uma ferramenta integrada com as issues e os pull requests do  GitHub. Permite que você interaja com um ou mais repositórios na forma de cartões em um quadro. Trabalhe junto com o seu time em um ambiente amigável que funciona para todos. 
+## Comunicação
+* [Slack](https://slack.com/is) é uma ferramenta em nuvem, integrada com o GitHub, que propicia um ambiente de colaboração para a equipe. 
 
 # Tecnologia
 ## Backend
