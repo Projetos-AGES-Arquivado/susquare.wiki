@@ -41,5 +41,3 @@ Na sua construção será utilizado [*Node.js*](https://github.com/agespucrs/sus
 ## Sistema de Gerência de Bancos de Dados
 
 Será utilizado o [*MongoDB*](https://github.com/agespucrs/susquare/wiki/Mongo-DB) para garantir a persistência dos objetos Json a serem manipulados pelo Node.js. O MongoDB fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
-
-Para integração entre o Node.js e o MongoDB será utilizado o [Moongose] (http://mongoosejs.com/docs/index.html), um ODM/Driver para o MongoDB.
