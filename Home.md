@@ -30,7 +30,7 @@ Será utilizada a IDE [*Intel XDK*](https://github.com/agespucrs/susquare/wiki/I
 
 ## Container Mobile
 
-No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache Cordova*](https://cordova.apache.org/), um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. Serão geradas versões para Android e iOS.
+No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache Cordova*](https://github.com/agespucrs/susquare/wiki/Apache-Cordova), um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. Serão geradas versões para Android e iOS.
 
 ## Backend
 
