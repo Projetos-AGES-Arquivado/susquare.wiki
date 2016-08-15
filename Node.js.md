@@ -1,9 +1,9 @@
 O [*Node.js*](https://nodejs.org/en/) é legal!
 
-## Gerenciador de dependências:
+## Gerenciador de dependências
 O gerenciador de dependências para node é o [npm](https://www.npmjs.com/).
 
-## Pacotes e frameworks:
+## Pacotes e frameworks
 
 Os frameworks mais conhecidos para web são Express e Restify.
 
@@ -23,5 +23,5 @@ Pacotes mais utilizados:
 
 * Babel: Utilizado para transpilar ES6. 
 
-## Conteúdo:
+## Conteúdo
 * [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q), canal no YouTube sobre javascript e node.js
