@@ -41,3 +41,6 @@ Na sua construção será utilizado [*Node.js*](https://github.com/agespucrs/sus
 ## Sistema de Gerência de Bancos de Dados
 
 Será utilizado o [*MongoDB*](https://github.com/agespucrs/susquare/wiki/Mongo-DB) para garantir a persistência dos objetos Json a serem manipulados pelo Node.js. O MongoDB fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
+
+## Git
+Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar Marcus Kuquert ou Gabriel Machado.
