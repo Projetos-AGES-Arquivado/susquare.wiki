@@ -26,7 +26,7 @@ Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão def
 
 ## IDE
 
-Será utilizada a IDE [*IntelXDK*](https://software.intel.com/pt-br/intel-xdk) para o desenvolvimento mobile. Ela possui integração com o Apache Cordova.
+Será utilizada a IDE [*Intel XDK*](https://github.com/agespucrs/susquare/wiki/Intel-XDK) para o desenvolvimento mobile. Ela possui integração com o Apache Cordova.
 
 ## Container Mobile
 
