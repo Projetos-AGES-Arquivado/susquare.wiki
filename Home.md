@@ -16,4 +16,4 @@ Além de produzir uma ferramenta extremamente útil para sociedade, o projeto pe
 
 ## O que o aplicativo fará?
 
-Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos aqui, mas estão sempre sendo evoluídos, pois, vocês sabem, né... o mundo gira!!!
+Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre sendo evoluídos, pois, vocês sabem, né... o mundo gira!!!
