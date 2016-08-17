@@ -1,2 +1,2 @@
-[WAFFEL](https://waffle.io/agespucrs/susquare)</br>
-[SLACK] (https://susquare.slack.com/messages)
+### # [WAFFEL](https://waffle.io/agespucrs/susquare)
+### # [SLACK] (https://susquare.slack.com/messages)
