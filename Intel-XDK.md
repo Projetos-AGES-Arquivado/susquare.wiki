@@ -1,3 +1,7 @@
 O Intel XDK é da [Intel](https://software.intel.com/pt-br/intel-xdk)...
 
 Para nos familiarizarmos com a ferramenta, vamos fazer esse [estudo dirigido](https://github.com/agespucrs/susquare/wiki/Roteiro-do-estudo-dirigido-em-Intel-XDK).
+
+##Como abrir no Windows
+
+Vai em C:\Sof\intel-xdk\bin e executa xdk.cmd
