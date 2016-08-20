@@ -22,6 +22,10 @@ Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão def
 
 [Nosso processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 
+# Meetings
+
+Nossas meetings estão documentadas [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
+
 # Tecnologias que estamos usando
 
 ## IDE
