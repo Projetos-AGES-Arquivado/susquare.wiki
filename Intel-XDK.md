@@ -14,6 +14,7 @@ Abra o prompt de comandos (windows+R digite CMD) ou terminal no linux e cole o c
 
 Se você estiver no windows rode o IntelXDK com o seguinte comando:
 >C:\Soft\intel-xdk\bin\xdk.cmd
+
 No linux pesquise por IntelXDK e ele vai aparecer na lista de programas instalados.
 
 Isso deve abrir o intel XDK.
