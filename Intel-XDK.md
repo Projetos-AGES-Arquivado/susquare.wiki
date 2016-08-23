@@ -33,6 +33,7 @@ Para isso é preciso tres cosias:
 	O Intel XDK roda um servidor local para que seja possível visualizar os Apps no seu dispositivo, logo, o computador e o celular que estão sendo usados devem estar na mesma rede. Ja resolvemos isso pra você, ja que não é possivel fazer isso na eduroam ou na PORTAL. 
 Então é só conectar na rede:
 >SSID: IntelXDK
+
 >Password: tamojunto
 
 3- Na aba Develop, no canto direito, clique em 
