@@ -1,2 +1,2 @@
-### # [WAFFLE](https://waffle.io/agespucrs/susquare)
-### # [SLACK] (https://susquare.slack.com/messages)
+### # [Waffle - Nosso board (somos 100% digitais!!!](https://waffle.io/agespucrs/susquare)
+### # [Slack - Nossa ferramenta de comunicação (conversamos o tempo todo!!!)] (https://susquare.slack.com/messages)
