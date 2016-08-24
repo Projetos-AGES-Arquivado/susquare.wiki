@@ -9,7 +9,7 @@ Uma mensagem similar a esta deve aparecer, apresentando a versão do node instal
 
 > v5.4.1
 
-Caso o comando não seja reconhecido, o seu computador não possui node instalado.
+Caso o comando não seja reconhecido, o node não está instalado no seu computador.
 
 ## Instalação
 ### Windows
