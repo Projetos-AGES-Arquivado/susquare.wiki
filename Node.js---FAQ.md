@@ -10,10 +10,11 @@ Caso o comando não seja reconhecido, o seu computador não possui node instalad
 
 ## Instalação
 ### Windows
-* Baixe a última versão estável de node.js nesse [site](https://nodejs.org/en/);
+* Baixe a última versão estável de node.js nesse [site](https://nodejs.org/en/download/);
 
 * Execute o arquivo .msi
-Pronto! O node está pronto para ser usado.
+
+Pronto! Node está pronto para ser usado.
 
 ### Linux (Ubuntu, Linux Mint)
 * Entre no terminal e digite o seguinte comando:
@@ -21,7 +22,8 @@ Pronto! O node está pronto para ser usado.
 > curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
+Pronto! Node está pronto para ser usado.
+##### Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
 
 ### OSX
 
