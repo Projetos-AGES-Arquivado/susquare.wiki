@@ -23,7 +23,7 @@ Pronto! Node está pronto para ser usado.
 sudo apt-get install -y nodejs
 
 Pronto! Node está pronto para ser usado.
-##### Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
+###### Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
 
 ### OSX
 
