@@ -13,7 +13,7 @@ Abra o prompt de comandos (windows+R digite CMD), o GIT Bash ou terminal no linu
 >git clone https://github.com/agespucrs/susquare-front.git
 
 Se você estiver no windows rode o IntelXDK com o seguinte comando:
->C:\Soft\intel-xdk\bin\xdk.cmd
+>C:\Sof\intel-xdk\bin\xdk.cmd
 
 No linux pesquise por IntelXDK e ele vai aparecer na lista de programas instalados.
 
