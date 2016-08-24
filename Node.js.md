@@ -56,9 +56,9 @@ Pronto! Node está pronto para ser usado.
 ###### Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
 
 ### OSX
-* Baixe a última versão estável de node.js para OSX neste [site](https://nodejs.org/en/download/);
+* Baixe a última versão estável de node.js para OSX neste [site](https://nodejs.org/en/download/)
 
-* Execute o instalador (o arquivo que você acabou de baixar!).
+* Execute o instalador (o arquivo que você acabou de baixar!)
 
 Pronto! Node está pronto para ser usado.
 
