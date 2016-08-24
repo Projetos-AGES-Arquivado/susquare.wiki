@@ -23,8 +23,8 @@ Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão def
 [Nosso processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 
 Acompanhe nosso progresso:
-- [Waffle - Nosso board (somos 100% digitais!!!](https://waffle.io/agespucrs/susquare)
-- [Slack - Nossa ferramenta de comunicação (conversamos o tempo todo!!!)] (https://susquare.slack.com/messages)
+- [Waffle](https://waffle.io/agespucrs/susquare) Waffle é o nosso board (somos 100% digitais!!!)
+- [Slack](https://susquare.slack.com/messages) E como conversamos o tempo todo, usamos o Slack para nos comunicarmos (#killTheEMail)
 
 # Meetings
 
