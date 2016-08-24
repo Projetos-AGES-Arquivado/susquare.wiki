@@ -12,17 +12,29 @@ O projeto foi concebido em parceria pela FACIN/PUCRS, por meio da AGES - Agênci
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
-Além de produzir uma ferramenta extremamente útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software. Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API (Application Programming Interface - Interface de Programação de Aplicativos) baseada em Restful services, banco de dados no-SQL, desenvolvimento mobile multi-plataforma com interface responsiva, ou seja, adaptada para uso em qualquer dispositivo, e tecnologia de georreferenciamento. Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido. O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
+Além de produzir uma ferramenta extremamente útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software.
+
+Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API (Application Programming Interface - Interface de Programação de Aplicativos) baseada em Restful services, banco de dados no-SQL, desenvolvimento mobile multi-plataforma com interface responsiva, ou seja, adaptada para uso em qualquer dispositivo, e tecnologia de georreferenciamento.
+
+Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido.
+
+O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
 
 ## O que o aplicativo fará?
 
 Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre sendo evoluídos, pois, vocês sabem, né... o mundo gira!!!
 
+Na nossa Sprint#3 iremos detalhar os requisitos funcionais a partir da análise e projeto da UX (User eXperience - a experiência do usuário). Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+
 # Entenda como estamos tocando o projeto
 
 [Nosso processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 
-Acompanhe nosso progresso:
+Embora as tarefas do nosso cronograma mudem bastante, já que reagimos MUITO rapidamente à mudança, temos um deadline bem definido: 02/12/2016!!!
+
+Veja nosso cronograma [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+
+E acompanhe nosso progresso:
 - [Waffle](https://waffle.io/agespucrs/susquare) Waffle é o nosso board (somos 100% digitais!!!)
 - [Slack](https://susquare.slack.com/messages) E como conversamos o tempo todo, usamos o Slack para nos comunicarmos (#killTheEMail)
 
