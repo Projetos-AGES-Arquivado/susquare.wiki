@@ -1,5 +1,4 @@
-[Home](https://github.com/agespucrs/susquare/wiki)
-
+### [Home](https://github.com/agespucrs/susquare/wiki)
 Entenda o que estamos fazendo!
 ---
 ### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
