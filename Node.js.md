@@ -78,4 +78,4 @@ Se a resposta do terminal for a mensagem abaixo, a instalação foi concluída c
 > Hello world!
 
 Caso o contrário:
-# Te vira, magrão.
+### Te vira, magrão.
