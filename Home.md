@@ -1,6 +1,6 @@
 # Bem-vindos à wiki do SUSquare!
 
-O Projeto SUSquare nasceu no segundo semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados e teve continuidade na disciplina de Prática na Agência Experimental II.
+O Projeto SUSquare nasceu no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados e teve continuidade na disciplina de Prática na Agência Experimental II.
 
 A motivação inicial para o desenvolvimento do projeto SUSquare foi usar a tecnologia para melhorar a gestão pública através da criação de canais de comunicação diretos entre o cidadão e o governo.
 
