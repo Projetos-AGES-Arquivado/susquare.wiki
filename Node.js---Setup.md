@@ -1,4 +1,6 @@
-# Setup do node.js
+Os computadores da AGES já possuem node.js instalado, mas caso você queira instalá-lo no seu computador, use este artigo!
+
+# Setup do node
 Para ver se o node está instalado na sua máquina, siga os seguintes passos:
 * Abra o [terminal](https://github.com/agespucrs/susquare/wiki/terminal)
 * Digite "node -v"
