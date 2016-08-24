@@ -42,3 +42,9 @@ Para testar a instalação, siga os passos descritos no começo da página ou os
 * Entre no terminal
 * Digite "node"
 * Digite "console.log('Hello world!');"
+Se a resposta do terminal for a mensagem abaixo, a instalação foi concluída com sucesso!
+
+> Hello world!
+
+Caso o contrário:
+# Te vira, magrão.
