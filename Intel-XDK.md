@@ -9,7 +9,7 @@ Para nos familiarizarmos com a ferramenta, vamos fazer esse [estudo dirigido](ht
 
 Para utilização do Intel XDK nos computadores da AGES:
 
-Abra o prompt de comandos (windows+R digite CMD) ou terminal no linux e cole o comando abaixo para clonar o projeto na sua maquina.
+Abra o prompt de comandos (windows+R digite CMD), o GIT Bash ou terminal no linux, navegue para uma pasta apropriada e cole o comando abaixo para clonar o projeto na sua maquina.
 >git clone https://github.com/agespucrs/susquare-front.git
 
 Se você estiver no windows rode o IntelXDK com o seguinte comando:
