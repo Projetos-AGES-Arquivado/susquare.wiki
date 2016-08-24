@@ -2,6 +2,7 @@
 Para ver se o node está instalado na sua máquina, siga os seguintes passos:
 * Abra o [terminal](https://github.com/agespucrs/susquare/wiki/terminal)
 * Digite "node -v"
+
 Uma mensagem similar a esta deve aparecer:
 
 > v5.4.1
@@ -42,6 +43,7 @@ Para testar a instalação, siga os passos descritos no começo da página ou os
 * Entre no terminal
 * Digite "node"
 * Digite "console.log('Hello world!');"
+
 Se a resposta do terminal for a mensagem abaixo, a instalação foi concluída com sucesso!
 
 > Hello world!
