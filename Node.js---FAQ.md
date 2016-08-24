@@ -7,3 +7,7 @@ Uma mensagem similar a esta deve aparecer:
 > v5.4.1
 
 Caso o comando não seja reconhecido, o seu computador não possui node instalado.
+
+## Instalação
+### Windows
+### Linux e MacOS
