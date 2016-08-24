@@ -19,7 +19,7 @@ Caso o comando não seja reconhecido, o node não está instalado no seu computa
 
 Pronto! Node está pronto para ser usado.
 
-### Linux (Ubuntu, Linux Mint)
+### Linux Mint | Ubuntu
 * Entre no terminal e digite o seguinte comando:
 
 > curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
