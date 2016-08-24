@@ -1,5 +1,5 @@
-### [Home](https://github.com/agespucrs/susquare/wiki)
 Entenda o que estamos fazendo!
+### [O que é o SUSquare](https://github.com/agespucrs/susquare/wiki)
 ---
 ### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 ---
