@@ -10,3 +10,7 @@ O projeto é divido em 4 repositórios:
 Os computadores da AGES já vem com git instalado, portanto, basta clonar o repositório desejado.
 
 Se você estiver com seu computador pessoal instale o [github desktop](https://desktop.github.com/) e tudo ~~deve~~ vai funcionar.
+
+#Tutorial de Git
+Segue as instruções e pronto.
+https://try.github.io/levels/1/challenges/24
