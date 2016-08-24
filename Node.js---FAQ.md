@@ -10,9 +10,9 @@ Caso o comando não seja reconhecido, o seu computador não possui node instalad
 
 ## Instalação
 ### Windows
-* Baixe a última versão estável de node.js para Windows neste [site](https://nodejs.org/en/download/);
+* Baixe a última versão estável de node.js para Windows neste [site](https://nodejs.org/en/download/)
 
-* Execute o instalador (o arquivo que você acabou de baixar!).
+* Execute o instalador (o arquivo que você acabou de baixar!)
 
 Pronto! Node está pronto para ser usado.
 
@@ -39,6 +39,6 @@ Baixe pelo terminal, digitando o comando abaixo.
 
 ## Testando a instalação
 Para testar a instalação, siga os passos descritos no começo da página ou os abaixo:
-* Entre no terminal;
-* Digite "node";
-* Digite console.log("Hello world!");
+* Entre no terminal
+* Digite "node"
+* Digite "console.log('Hello world!');"
