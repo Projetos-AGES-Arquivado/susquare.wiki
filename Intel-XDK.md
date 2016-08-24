@@ -9,8 +9,15 @@ Para nos familiarizarmos com a ferramenta, vamos fazer esse [estudo dirigido](ht
 
 ## Utilizando o Intel XDK nos computadores da AGES:
 
+Abra o prompt de comandos (windows+R e digite "cmd") ou o terminal no linux:
 
-Abra o prompt de comandos (windows+R e digite "cmd"), o GIT Bash ou o terminal no Linux, navegue para uma pasta apropriada e cole o comando abaixo para clonar o projeto na sua maquina.
+Confira se você tem git no computador: 
+> git --version
+
+Caso isso mostre uma versão, parabéns, você tem git.
+Caso contrario use esse [link](https://github.com/agespucrs/susquare/wiki/Git)
+
+Ainda no prompt de comandos(Windows) ou terminal(Linux), navegue para uma pasta apropriada e cole o comando abaixo para clonar o projeto na sua maquina.
 >git clone https://github.com/agespucrs/susquare-front.git
 
 Se você estiver no windows rode o IntelXDK com o seguinte comando:
