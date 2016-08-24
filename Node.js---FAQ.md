@@ -10,4 +10,4 @@ Caso o comando não seja reconhecido, o seu computador não possui node instalad
 
 ## Instalação
 ### Windows
-### Linux e MacOS
+### Linux e OSX
