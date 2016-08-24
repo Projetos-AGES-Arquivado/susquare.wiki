@@ -26,3 +26,9 @@ Para mais informações acesse este [link](https://nodejs.org/en/download/packag
 ### OSX
 
 > curl "https://nodejs.org/dist/latest/node-${VERSION:-$(wget -qO- https://nodejs.org/dist/latest/ | sed -nE 's|.*>node-(.*)\.pkg</a>.*|\1|p')}.pkg" > "$HOME/Downloads/node-latest.pkg" && sudo installer -store -pkg "$HOME/Downloads/node-latest.pkg" -target "/"
+
+### Testando a instalação
+Para testar a instalação, siga os passos descritos no começo da página ou os abaixo:
+* Entre no terminal;
+* Digite "node";
+* console.log("Hello world!");
