@@ -10,4 +10,15 @@ Caso o comando não seja reconhecido, o seu computador não possui node instalad
 
 ## Instalação
 ### Windows
-### Linux e OSX
+* Baixe a última versão estável de node.js nesse [site](https://nodejs.org/en/);
+* Execute o arquivo .msi
+Pronto! O node está pronto para ser usado.
+### Linux (Ubuntu, Linux Mint)
+Entre no terminal e digite o seguinte comando:
+
+> curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+### OSX
+
+> curl "https://nodejs.org/dist/latest/node-${VERSION:-$(wget -qO- https://nodejs.org/dist/latest/ | sed -nE 's|.*>node-(.*)\.pkg</a>.*|\1|p')}.pkg" > "$HOME/Downloads/node-latest.pkg" && sudo installer -store -pkg "$HOME/Downloads/node-latest.pkg" -target "/"
