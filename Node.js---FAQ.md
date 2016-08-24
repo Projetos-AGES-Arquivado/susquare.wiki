@@ -5,3 +5,5 @@ Para ver se o node está instalado na sua máquina, siga os seguintes passos:
 Uma mensagem similar a esta deve aparecer:
 
 > v5.4.1
+
+Caso o comando não seja reconhecido, o seu computador não possui node instalado.
