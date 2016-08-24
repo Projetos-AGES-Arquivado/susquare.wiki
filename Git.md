@@ -5,3 +5,6 @@ O projeto é divido em 4 repositórios:
 * [susquare-front](https://github.com/agespucrs/susquare-front): desenvolvimento do front end;
 * [susquare-api](https://github.com/agespucrs/susquare-api): desenvolvimento da REST API;
 * [susquare-db](https://github.com/agespucrs/susquare-db): desenvolvimento do banco de dados. 
+
+# Setup do git na AGES
+Os computadores da AGES já vem com git instalado, portanto, basta clonar o repositório desejado.
