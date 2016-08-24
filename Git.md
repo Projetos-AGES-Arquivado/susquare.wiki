@@ -13,4 +13,4 @@ Se você estiver com seu computador pessoal instale o [github desktop](https://d
 
 #Tutorial de Git
 Segue as instruções e pronto.
-https://try.github.io/levels/1/challenges/24
+https://try.github.io/levels/1/challenges/1
