@@ -41,4 +41,4 @@ Baixe pelo terminal, digitando o comando abaixo.
 Para testar a instalação, siga os passos descritos no começo da página ou os abaixo:
 * Entre no terminal;
 * Digite "node";
-* console.log("Hello world!");
+* Digite console.log("Hello world!");
