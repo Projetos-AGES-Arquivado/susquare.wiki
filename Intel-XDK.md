@@ -1,4 +1,4 @@
-O Intel XDK é da [Intel](https://software.intel.com/pt-br/intel-xdk)...
+O Intel XDK é da [Intel](https://software.intel.com/pt-br/intel-xdk)!
 
 Para nos familiarizarmos com a ferramenta, vamos fazer esse [estudo dirigido](https://github.com/agespucrs/susquare/wiki/Roteiro-do-estudo-dirigido-em-Intel-XDK).
 
@@ -7,15 +7,16 @@ Para nos familiarizarmos com a ferramenta, vamos fazer esse [estudo dirigido](ht
 
 #Setup Intel® XDK Windows e Linux
 
-Para utilização do Intel XDK nos computadores da AGES:
+## Utilizando o Intel XDK nos computadores da AGES:
 
-Abra o prompt de comandos (windows+R digite CMD), o GIT Bash ou terminal no linux, navegue para uma pasta apropriada e cole o comando abaixo para clonar o projeto na sua maquina.
+
+Abra o prompt de comandos (windows+R e digite "cmd"), o GIT Bash ou o terminal no Linux, navegue para uma pasta apropriada e cole o comando abaixo para clonar o projeto na sua maquina.
 >git clone https://github.com/agespucrs/susquare-front.git
 
 Se você estiver no windows rode o IntelXDK com o seguinte comando:
 >C:\Sof\intel-xdk\bin\xdk.cmd
 
-No linux pesquise por IntelXDK e ele vai aparecer na lista de programas instalados.
+No Linux, pesquise por IntelXDK e ele vai aparecer na lista de programas instalados.
 
 Isso deve abrir o intel XDK.
 
