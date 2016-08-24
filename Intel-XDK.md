@@ -42,3 +42,8 @@ Então é só conectar na rede:
 4 - Dentro do aplicativo, com sua conta logada e na mesma rede do seu computador vá na aba Live Layout, tudo deve funcionar.
 
  Agora é só ser feliz. : )
+
+
+# GIT No Intel® XDK
+
+Caso você queira integrar o git no Intel® XDK, dê uma olhada nesse [link](http://stackoverflow.com/a/25827460).
