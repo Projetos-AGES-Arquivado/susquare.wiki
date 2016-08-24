@@ -11,6 +11,7 @@ Os computadores da AGES já vem com git instalado, portanto, basta clonar o repo
 
 Se você estiver com seu computador pessoal instale o [github desktop](https://desktop.github.com/) e tudo ~~deve~~ vai funcionar.
 
-#Tutorial de Git
-Segue as instruções e aprende (de preferência).
+#Tutorial de Git (Got 15 minutes and want to learn Git?)
+Mini tutorial do GitHub ensinando os básicos para a utilização do Git Bash ou terminal do linux, tutorial direto no browser.
+
 https://try.github.io/levels/1/challenges/1
