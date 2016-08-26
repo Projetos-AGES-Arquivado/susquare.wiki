@@ -35,8 +35,10 @@ Para isso é preciso tres cosias:
 1 - Abrir o projeto que acabamos de clonar.
 	
 	Para abrir o projeto, no canto inferior esquerdo tem um botão de "OPEN AN INTEL XDK PROJECT", clique nesse botão e ache o arquivo "susquare.xdk" e abra ele. 
-	
-2- Colocar o computador e o celular na mesma rede.
+
+2- Conectar o celular no computador.	
+
+2.1 - Colocar o computador e o celular na mesma rede.
 
 	O Intel XDK roda um servidor local para que seja possível visualizar os Apps no seu dispositivo, logo, o computador e o celular que estão sendo usados devem estar na mesma rede. Ja resolvemos isso pra você, ja que não é possivel fazer isso na eduroam ou na PORTAL. 
 Então é só conectar na rede:
