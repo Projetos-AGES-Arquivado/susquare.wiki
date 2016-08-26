@@ -1,26 +1,20 @@
 # [Home](https://github.com/agespucrs/susquare/wiki)
 ---
 # Apresentação
----
 ## Entenda o que estamos fazendo!
 ### [Requisitos iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
 ### Requisitos não funcionais
 ### Requisitos funcionais
 ### Desenho da UX
----
-## Conheça nosso time!
-### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
----
-# Dia a dia
----
-## Comunique-se!
-### [Slack](https://susquare.slack.com/messages)
----
-## Acompanhe o projeto!
-### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
-### [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
-### [Scrum board](https://waffle.io/agespucrs/susquare)
-### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
+# Conheça nosso time!
+## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
+# Comunique-se!
+## [Slack](https://susquare.slack.com/messages)
+# Acompanhe o projeto!
+## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
+## [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
+## [Scrum board](https://waffle.io/agespucrs/susquare)
+## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
@@ -36,7 +30,6 @@
 ### [Apache Cordova](https://github.com/agespucrs/susquare/wiki/Apache-Cordova)
 #### Como usar
 #### Como instalar, configurar e testar
----
 # Ferramentas auxiliares
 ## [Github](https://github.com/agespucrs/susquare/wiki/Git)
 ### Guia de principais comandos
@@ -47,4 +40,4 @@
 ## [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
 ### Como usar
 ### Como instalar e configurar
-### Estudo dirigido 
+### Estudo dirigido
