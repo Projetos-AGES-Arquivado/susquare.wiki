@@ -4,7 +4,7 @@
 * Engenharia de requisitos funcionais
 
 # Sprint 2 - 15/08/2016
-* Criar Infraestrutura
+* Criar infraestrutura
 * Documentação da infraestrutura
 * Primeiro protótipo funcional utilizando toda arquitetura
 
@@ -12,7 +12,7 @@
 * Desenho de UX
 * Inicio da integração continua
 
-A partir deste ponto passarão a ser implementados os requisitos funcionais validados pelo desenha da UX
+A partir deste ponto passarão a ser implementados os requisitos funcionais validados pelo desenho da UX
 
 # Sprint 4 - 12/09/2016
 * Implementação de requisitos (a ser definido)
