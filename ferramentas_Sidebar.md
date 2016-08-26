@@ -41,4 +41,4 @@
 ## [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
 ### Como usar
 ### Como instalar e configurar
-### Estudo dirigido
+### [Estudo dirigido](https://github.com/agespucrs/susquare/wiki/Roteiro-do-estudo-dirigido-em-Intel-XDK)
