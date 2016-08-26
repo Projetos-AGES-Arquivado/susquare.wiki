@@ -22,7 +22,7 @@ O uso de chatbots não chega a ser uma novidade na computação, mas a aplicaç�
 
 ## O que o aplicativo fará?
 
-Hmmm..., essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre sendo evoluídos, pois, vocês sabem, né... o mundo gira!!!
+Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!!
 
 Na nossa Sprint#3 iremos detalhar os requisitos funcionais a partir da análise e projeto da UX (User eXperience - a experiência do usuário). Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
@@ -60,7 +60,7 @@ Na sua construção será utilizado [*Node.js*](https://github.com/agespucrs/sus
 
 ## Sistema de Gerência de Bancos de Dados
 
-Será utilizado o [*MongoDB*](https://github.com/agespucrs/susquare/wiki/Mongo-DB) para garantir a persistência dos objetos Json a serem manipulados pelo Node.js. O MongoDB fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
+Será utilizado o [*MongoDB*](https://github.com/agespucrs/susquare/wiki/Mongo-DB) para garantir a persistência dos objetos JSON a serem manipulados pelo Node.js. O MongoDB fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
 
 ## Git
 Caso você não tenha no seu computador siga esse [tutorial](https://github.com/agespucrs/susquare/wiki/Git).
