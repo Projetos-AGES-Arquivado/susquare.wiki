@@ -35,12 +35,17 @@ Embora as tarefas do nosso cronograma mudem bastante, já que reagimos MUITO rap
 Veja nosso cronograma [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 E acompanhe nosso progresso:
-- [Waffle](https://waffle.io/agespucrs/susquare) Waffle é o nosso board (somos 100% digitais!!!)
+- [Waffle](https://waffle.io/agespucrs/susquare) Waffle é o nosso scrum board (somos 100% digitais!!!)
+- [Github](https://github.com/agespucrs/susquare/wiki/Git)
+
+Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar Marcus Kuquert ou Gabriel Machado.
+
+E nossa comunicação acontece via:
 - [Slack](https://susquare.slack.com/messages) E como conversamos o tempo todo, usamos o Slack para nos comunicarmos (#killTheEMail)
 
 # Meetings
 
-Nossas meetings estão documentadas [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
+Nossas meetings estão registradas [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
 
 # Tecnologias que estamos usando
 
@@ -54,15 +59,8 @@ No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache
 
 ## Backend
 
-O backend é constituído de uma Restful API.
-
-Na sua construção será utilizado [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
+O backend é constituído de uma Restful API construída com o [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
 
 ## Sistema de Gerência de Bancos de Dados
 
 Será utilizado o [MongoDB](https://github.com/agespucrs/susquare/wiki/Mongo-DB) para garantir a persistência dos objetos JSON a serem manipulados pelo Node.js. O MongoDB fornece uma solução _schema-based_ para modelar a aplicação de forma simples e direta. Ele inclui validações, ganchos de lógica de negócio, construção de _query_, _built-in_ _type_ _casting_ e mais...
-
-## Git
-Caso você não tenha no seu computador siga esse [tutorial](https://github.com/agespucrs/susquare/wiki/Git).
-
-Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar Marcus Kuquert ou Gabriel Machado.
