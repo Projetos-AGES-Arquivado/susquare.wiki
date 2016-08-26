@@ -1,4 +1,6 @@
-## [Home](https://github.com/agespucrs/susquare/wiki)
+# [Home](https://github.com/agespucrs/susquare/wiki)
+---
+# Apresentação
 ---
 ## Entenda o que estamos fazendo!
 ### [Requisitos iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
@@ -6,27 +8,43 @@
 ### Requisitos funcionais
 ### Desenho da UX
 ---
+## Conheça nosso time!
 ### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 ---
-## Comunicação
+# Dia a dia
+---
+## Comunique-se!
 ### [Slack](https://susquare.slack.com/messages)
 ---
-## Acompanhamento do projeto
+## Acompanhe o projeto!
 ### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 ### [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
 ### [Scrum board](https://waffle.io/agespucrs/susquare)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ---
-## Ferramentas auxiliares
-### [Waffle](https://waffle.io/agespucrs/susquare)
-### [Github](https://github.com/agespucrs/susquare/wiki/Git)
-### [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
-## Arquitetura do projeto
-### Desenho da arquitetura
-### Camada de persistência
-#### [MongoDB](https://github.com/agespucrs/susquare/wiki/Mongo-DB)
-### Camada de lógica
-#### [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js)
-### Camada de apresentação
-#### Aplicativo para Android e iOS
-#### [Apache Cordova](https://github.com/agespucrs/susquare/wiki/Apache-Cordova)
+# Arquitetura do projeto
+## Desenho da arquitetura
+## Camada de persistência
+### [MongoDB](https://github.com/agespucrs/susquare/wiki/Mongo-DB)
+#### Como usar
+#### Como instalar, configurar e testar
+## Camada de lógica
+### [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js)
+#### Como usar
+#### Como instalar, configurar e testar
+## Camada de apresentação
+### [Apache Cordova](https://github.com/agespucrs/susquare/wiki/Apache-Cordova)
+#### Como usar
+#### Como instalar, configurar e testar
+---
+# Ferramentas auxiliares
+## [Github](https://github.com/agespucrs/susquare/wiki/Git)
+### Guia de principais comandos
+### Como configurar
+## [Waffle](https://waffle.io/agespucrs/susquare)
+### Como usar
+### Como integrar com o Github
+## [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
+### Como usar
+### Como instalar e configurar
+### Estudo dirigido 
