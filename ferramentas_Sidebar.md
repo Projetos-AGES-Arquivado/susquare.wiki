@@ -6,8 +6,8 @@
 ### Requisitos não funcionais
 ### Requisitos funcionais
 ### Desenho da UX
-# Conheça nosso time!
-## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
+## Conheça nosso time!
+### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 # Comunique-se!
 ## [Slack](https://susquare.slack.com/messages)
 # Acompanhe o projeto!
