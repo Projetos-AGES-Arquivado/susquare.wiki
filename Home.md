@@ -2,13 +2,13 @@
 
 O Projeto SUSquare nasceu no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados e teve continuidade na disciplina de Prática na Agência Experimental II.
 
-A motivação inicial para o desenvolvimento do projeto SUSquare foi usar a tecnologia para melhorar a gestão pública através da criação de canais de comunicação diretos entre o cidadão e o governo.
+A motivação para o desenvolvimento do projeto SUSquare é de usar tecnologia para melhorar a gestão pública através da criação de canais de comunicação diretos entre o cidadão e o governo.
 
 Seu objetivo é desenvolver um aplicativo que permita ao cidadão avaliar a qualidade do atendimento prestado por estabelecimentos de saúde, além de auxiliá-lo a cuidar de sua saúde.
 
 ## Quem demandou o projeto?
 
-O projeto foi concebido em parceria pela FACIN/PUCRS, por meio da AGES - Agência Experimental de Engenharia de Software - e o Observatório Social de Porto Alegre (http://portoalegre.osbrasil.org.br), entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
+O projeto foi concebido em parceria pela FACIN/PUCRS, por meio da AGES - Agência Experimental de Engenharia de Software - e o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br), entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
