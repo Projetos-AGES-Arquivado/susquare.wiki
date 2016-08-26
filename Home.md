@@ -14,7 +14,7 @@ O projeto foi concebido em parceria pela [FACIN](http://www.pucrs.br/)/[PUCRS](h
 
 Além de produzir uma ferramenta extremamente útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software.
 
-Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API (Application Programming Interface) baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva, ou seja, adaptada para uso em qualquer dispositivo, e tecnologia de georreferenciamento.
+Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API (Application Programming Interface) baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
 
 Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido.
 
