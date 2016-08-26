@@ -8,7 +8,7 @@ Seu objetivo é desenvolver um aplicativo que permita ao cidadão avaliar a qual
 
 ## Quem demandou o projeto?
 
-O projeto foi concebido em parceria pela FACIN/PUCRS, por meio da [AGES](http://www.ages.pucrs.br/) e o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br), entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
+O projeto foi concebido em parceria pela [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/), por meio da [AGES](http://www.ages.pucrs.br/) e o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br), entidade não governamental que tem por missão "atuar como instrumento dos cidadãos Portoalegrenses no incentivo à responsabilidade social e monitoramento proativo e preventivo da gestão pública municipal".
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
