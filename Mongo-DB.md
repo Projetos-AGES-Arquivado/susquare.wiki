@@ -12,7 +12,7 @@ Vá em Download (Obs.: Role um pouco para baixo até a àrea de download)
 
 Baixe a "Version" que já vem selecionada. Caso seu computador não seja x64, escolha versão x32.
 Durante a instalação, é indicado escolher a opção "Complete"
-O Mongo será instalado no diretorio C:\Program Files\MongoDB\Server\3.2\bin
+O Mongo será instalado no diretório "C:\Program Files\MongoDB\Server\3.2\bin".
 
 Para iniciar o MongoDB, é utilizado o "cmd", mas para não precisar entrar na pasta do mongo toda vez que for inicializar, é indicado adicionar variável de ambiente, para isso, siga os passos:
 
