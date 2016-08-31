@@ -57,9 +57,9 @@ Será utilizada a IDE [*Intel XDK*](https://github.com/agespucrs/susquare/wiki/I
 
 No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache Cordova*](https://github.com/agespucrs/susquare/wiki/Apache-Cordova), um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. Serão geradas versões para Android e iOS.
 
-## Backend
+## Backend **[IMPORTANTE]**
 
-O backend é constituído de uma Restful API construída com o [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
+O backend é constituído de uma **[IMPORTANTE - LEIA]** [**Restful API**](http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/) construída com o [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
 
 ## Sistema de Gerência de Bancos de Dados
 
