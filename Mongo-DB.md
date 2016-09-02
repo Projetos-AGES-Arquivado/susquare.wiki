@@ -10,6 +10,11 @@ Para parar o servidor, utilize ctrl + C no cmd/terminal.
 
 Caso não esteja abrindo, é necessário criar a pasta "C://data/db".
 
+##Testando a conexão do MongoDB
+
+Para testar se o MongoDB está funcionando após inicializado, utilize o [Robomongo](https://robomongo.org/download)(Escolha a versão gratuita).
+Ao abrir o Robomongo, clique em "Create", verifique se está na porta "27017" e clique em "Test". Ele informará se conseguiu ou não se conectar com o banco.
+
 
 #Instalação do MongoDB
 
