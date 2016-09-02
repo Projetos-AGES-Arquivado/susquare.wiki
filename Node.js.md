@@ -2,6 +2,7 @@ O [*Node.js*](https://nodejs.org/en/) é legal!
 Aqui tem um curso interessante [*http://campus.codeschool.com/courses/real-time-web-with-node-js/contents*] (http://campus.codeschool.com/courses/real-time-web-with-node-js/contents) tem que fazer uma conta, mas é bem rápido.
 ## Gerenciador de dependências
 O gerenciador de dependências para node é o [npm](https://www.npmjs.com/).
+
 Que é instalado junto com o node, não é necessário baixar nada extra.
 
 ## Pacotes e frameworks
