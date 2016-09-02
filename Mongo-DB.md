@@ -1,6 +1,6 @@
 O [*Mongo DB*](https://www.mongodb.com/) é legal!
 
-Para integração entre o Node.js e o MongoDB será utilizado o [Moongose] (http://mongoosejs.com/docs/index.html), um ODM/Driver para o MongoDB.
+Para integração entre o Node.js e o MongoDB será utilizado o [Mongoose] (http://mongoosejs.com/docs/index.html), um ODM/Driver para o MongoDB.
 
 
 #Iniciando o MongoDB
@@ -40,3 +40,9 @@ ou
 Antes de testar o servidor, para atualizar a variável de ambiente, de um logoff e entre novamente ou com o gerenciador de tarefas finalize o "explorer.exe" e o abra novamente.
 
 Antes de abrir o servidor, é necessário criar a pasta "C://data/db".
+Agora, para instalar
+
+#Instalação do Mongoose
+
+Tendo o node.js instalado, basta abrir o cmd/terminal e digitar "npm install mongoose". O gerenciador de dependências para node (npm) irá fazer o download e deixar pronto para uso.
+Caso não tenha o node.js instalado ainda, clique [aqui](https://github.com/agespucrs/susquare/wiki/Node.js).
