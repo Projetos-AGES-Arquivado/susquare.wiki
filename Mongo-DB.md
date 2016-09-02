@@ -13,7 +13,7 @@ Caso não esteja abrindo, é necessário criar a pasta "C://data/db".
 
 #Instalação do MongoDB
 
-## Notebooks pessoais (Windows)
+## Em Windows
 
 Entre no site do [MongoDB] (https://www.mongodb.com)
 
