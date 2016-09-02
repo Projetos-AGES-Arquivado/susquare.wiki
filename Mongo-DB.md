@@ -2,6 +2,15 @@ O [*Mongo DB*](https://www.mongodb.com/) é legal!
 
 Para integração entre o Node.js e o MongoDB será utilizado o [Moongose] (http://mongoosejs.com/docs/index.html), um ODM/Driver para o MongoDB.
 
+
+#Iniciando o MongoDB
+
+Para abrir o servidor, abra o cmd/terminal e digite "mongod".
+Para parar o servidor, utilize ctrl + C no cmd/terminal.
+
+Caso não esteja abrindo, é necessário criar a pasta "C://data/db".
+
+
 #Instalação do MongoDB
 
 ## Notebooks pessoais (Windows)
@@ -31,6 +40,3 @@ ou
 Antes de testar o servidor, para atualizar a variável de ambiente, de um logoff e entre novamente ou com o gerenciador de tarefas finalize o "explorer.exe" e o abra novamente.
 
 Antes de abrir o servidor, é necessário criar a pasta "C://data/db".
-A partir de agora para abrir o servidor, abra o "cmd" e digite "mongod".
-
-Para parar o servidor, utilize ctrl + C no "cmd".
