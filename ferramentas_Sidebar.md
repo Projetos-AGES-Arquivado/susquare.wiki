@@ -8,9 +8,9 @@
 ### Desenho da UX
 ## Conheça nosso time!
 ### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
-# Comunique-se!
+## Comunique-se!
 ## [Slack](https://susquare.slack.com/messages) (link externo)
-# Acompanhe o projeto!
+## Acompanhe o projeto!
 ## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
 ## [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
 ## [Scrum board](https://waffle.io/agespucrs/susquare)
