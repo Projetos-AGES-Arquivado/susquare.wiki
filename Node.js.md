@@ -1,6 +1,6 @@
 O [*Node.js*](https://nodejs.org/en/) é legal!
 
-Node é um *runtime environment* (similar à Java Virtual Machine) *open-source* e *cross-platform* que roda código em JavaScript. 
+Node é um *runtime environment* (similar à Java Virtual Machine) *open-source* e multiplataforma que roda código em JavaScript. 
 
 Diferente dos REs que os navegadores comuns usam, Node interpreta o código de forma **assíncrona**. Assim, ele é perfeito para aplicações de servidor, uma vez que uma requisição demorada não interrompe a execução de outras requisições de outros clientes.
 
