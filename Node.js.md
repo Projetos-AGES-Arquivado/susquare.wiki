@@ -2,7 +2,7 @@ O [*Node.js*](https://nodejs.org/en/) é legal!
 
 Node é um *runtime environment* (similar à Java Virtual Machine) *open-source* e *cross-platform* que roda código em JavaScript. 
 
-Ao contrário dos navegadores comuns, o Node roda o código de forma assíncrona, assim sendo perfeito para aplicações de servidor.
+Diferente dos REs que os navegadores comuns usam, Node interpreta o código de forma **assíncrona**. Assim, ele é perfeito para aplicações de servidor, uma vez que uma requisição demorada não interrompe a execução de outras requisições de outros clientes.
 
 Aqui tem um curso interessante [*http://campus.codeschool.com/courses/real-time-web-with-node-js/contents*] (http://campus.codeschool.com/courses/real-time-web-with-node-js/contents) tem que fazer uma conta, mas é bem rápido.
 ## Gerenciador de dependências
