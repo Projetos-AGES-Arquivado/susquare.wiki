@@ -7,7 +7,7 @@ Diferente dos REs que os navegadores comuns usam, Node interpreta o código de f
 ## Gerenciador de dependências
 O gerenciador de dependências para node é o [npm](https://www.npmjs.com/).
 
-...que é instalado junto com o node, não é necessário baixar nada extra.
+...que é instalado junto com o Node, não é necessário baixar nada extra.
 
 ## Pacotes e frameworks
 
@@ -15,7 +15,7 @@ Os frameworks mais conhecidos para web são Express e Restify.
 
 * Express: Usado para construir um server side completo, com rotas, renderização de views entre outras funcionalidades.
 
-* Restify: Menos robusto que o Express mas com um próposito diferente, é utilizado exclusivamente para criar API's restful.
+* Restify: Menos robusto que o Express mas com um próposito diferente, é utilizado exclusivamente para criar APIs RESTful.
 
 Pacotes mais utilizados: 
 
@@ -30,7 +30,7 @@ Pacotes mais utilizados:
 * Babel: Utilizado para transpilar ES6. 
 
 ## Conteúdo
-* [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q), canal no YouTube sobre javascript e node.js
+* [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q), canal no YouTube sobre JavaScript e Node.js
 
 
 # Setup do node
@@ -38,15 +38,15 @@ Para ver se o node está instalado na sua máquina, siga os seguintes passos:
 * Abra o [terminal](https://github.com/agespucrs/susquare/wiki/terminal)
 * Digite "node -v"
 
-Uma mensagem similar a esta deve aparecer, apresentando a versão do node instalado:
+Uma mensagem similar a esta deve aparecer, apresentando a versão do Node instalado:
 
 > v5.4.1
 
-Caso o comando não seja reconhecido, o node não está instalado no seu computador.
+Caso o comando não seja reconhecido, o Node não está instalado no seu computador.
 
 ## Instalação
 ### Windows
-* Baixe a última versão estável de node.js para Windows neste [site](https://nodejs.org/en/download/)
+* Baixe a última versão estável de Node.js para Windows neste [site](https://nodejs.org/en/download/)
 
 * Execute o instalador (o arquivo que você acabou de baixar!)
 
@@ -62,7 +62,7 @@ Pronto! Node está pronto para ser usado.
 ###### Para mais informações acesse este [link](https://nodejs.org/en/download/package-manager/).
 
 ### OSX
-* Baixe a última versão estável de node.js para OSX neste [site](https://nodejs.org/en/download/)
+* Baixe a última versão estável de Node.js para OSX neste [site](https://nodejs.org/en/download/)
 
 * Execute o instalador (o arquivo que você acabou de baixar!)
 
