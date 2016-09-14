@@ -32,7 +32,7 @@
 ### Como instalar, configurar e testar
 ---
 # Ferramentas auxiliares
-## [Github](https://github.com/agespucrs/susquare/wiki/Git)
+## [GitHub](https://github.com/agespucrs/susquare/wiki/Git)
 ### Guia de principais comandos
 ### Como configurar
 ## [Waffle](https://waffle.io/agespucrs/susquare)
