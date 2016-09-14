@@ -24,7 +24,7 @@ O uso de chatbots não chega a ser uma novidade na computação, mas a aplicaç�
 
 Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!!
 
-Na nossa Sprint#3 iremos detalhar os requisitos funcionais a partir da análise e projeto da UX (User eXperience - a experiência do usuário). Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+Na nossa Sprint#3 iremos detalhar os requisitos funcionais a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 # Entenda como estamos tocando o projeto
 
@@ -51,11 +51,11 @@ Nossas meetings estão registradas [aqui](https://github.com/agespucrs/susquare/
 
 ## IDE
 
-Será utilizada a IDE [*Intel XDK*](https://github.com/agespucrs/susquare/wiki/Intel-XDK) para o desenvolvimento mobile. Ela possui integração com o Apache Cordova.
+Será utilizada a IDE [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK) para o desenvolvimento mobile. Ela possui integração com o Apache Cordova.
 
 ## Container Mobile
 
-No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache Cordova*](https://github.com/agespucrs/susquare/wiki/Apache-Cordova), um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. Serão geradas versões para Android e iOS.
+No desenvolvimento da camada de apresentação mobile será utilizado o [Apache Cordova](https://github.com/agespucrs/susquare/wiki/Apache-Cordova), um _framework_ para desenvolvimento mobile que permite utilizar tecnologias web (HTML, CSS e JavaScript) para desenvolver aplicativos _cross-platform_. Serão geradas versões para Android e iOS.
 
 ## Backend
 
