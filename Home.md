@@ -36,7 +36,7 @@ Veja nosso cronograma [aqui](https://github.com/agespucrs/susquare/wiki/Cronogra
 
 E acompanhe nosso progresso:
 - [Waffle](https://waffle.io/agespucrs/susquare): o nosso scrum board (somos 100% digitais!!!)
-- [GitHub](https://github.com/agespucrs/susquare/wiki/Git): o nosso repositório (dã).
+- [GitHub](https://github.com/agespucrs/susquare/): o hospedeiro do nosso repositório (dã).
 
 Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar os mitos Marcus Kuquert ou Gabriel Machado.
 
