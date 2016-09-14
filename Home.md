@@ -41,7 +41,7 @@ E acompanhe nosso progresso:
 Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar os mitos Marcus Kuquert ou Gabriel Machado.
 
 E nossa comunicação acontece via:
-- [Slack](https://susquare.slack.com/messages): um cliente de chat multiplataforma com um bot integrado com o GitHub.
+- [Slack](https://susquare.slack.com/messages): um cliente de chat multiplataforma integrado com o GitHub.
 
 # Meetings
 
