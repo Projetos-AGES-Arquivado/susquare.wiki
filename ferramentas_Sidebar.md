@@ -1,4 +1,4 @@
-# [Home](https://github.com/agespucrs/susquare/wiki)]
+# [Home](https://github.com/agespucrs/susquare/wiki)
 ---
 # Apresentação
 ## Entenda o que estamos fazendo!
