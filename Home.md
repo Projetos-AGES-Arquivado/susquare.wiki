@@ -59,7 +59,7 @@ No desenvolvimento da camada de apresentação mobile será utilizado o [*Apache
 
 ## Backend
 
-O backend é constituído de uma [Restful API](http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/) construída com o [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
+O backend é constituído de uma [RESTful API](http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/) construída com o [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js), uma linguagem de programação para server-side baseada no V8 (engine javascript de client-side do Chrome), da Google. Node se destaca por ser assíncrona sendo não bloqueador com I/O de dados, além de facilitar a escrita de uma aplicação Web com apenas uma linguagem: JavaScript.
 
 ## Sistema de Gerência de Bancos de Dados
 
