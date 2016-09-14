@@ -1,7 +1,5 @@
 # [Home](https://github.com/agespucrs/susquare/wiki)
 
-***
-
 ---
 # Apresentação
 ## Entenda o que estamos fazendo!
