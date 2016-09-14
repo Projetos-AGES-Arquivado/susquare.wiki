@@ -10,10 +10,10 @@
 ## Comunique-se!
 ### [Slack](https://susquare.slack.com/messages) (link externo)
 ## Acompanhe o projeto!
-## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
-## [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
-## [Scrum board](https://waffle.io/agespucrs/susquare)
-## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
+### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
+### [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
+### [Scrum board](https://waffle.io/agespucrs/susquare)
+### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
