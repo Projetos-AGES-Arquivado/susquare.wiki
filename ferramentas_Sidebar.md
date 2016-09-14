@@ -18,14 +18,14 @@
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
-# Camada de persistência
+## Camada de persistência
 ## [MongoDB](https://github.com/agespucrs/susquare/wiki/Mongo-DB)
 ### Como usar
 ### Como instalar, configurar e testar
-# Camada de lógica
-## [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js)
-### Como usar
-### Como instalar, configurar e testar
+## Camada de lógica
+### [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js)
+#### Como usar
+#### Como instalar, configurar e testar
 # Camada de apresentação
 ## [Apache Cordova](https://github.com/agespucrs/susquare/wiki/Apache-Cordova)
 ### Como usar
