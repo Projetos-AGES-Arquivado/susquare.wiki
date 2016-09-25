@@ -4,7 +4,7 @@
 * Engenharia de requisitos funcionais
 
 # Sprint 2 - 15/08/2016
-* Criar infraestrutura
+* Criação da infraestrutura
 * Documentação da infraestrutura
 * Primeiro protótipo funcional utilizando toda arquitetura
 
