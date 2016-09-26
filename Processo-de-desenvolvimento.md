@@ -16,7 +16,7 @@ O time do projeto SUSquare decidiu adotar processo de desenvolvimento baseado em
 3. O que irá trabalhar/continuar trabalhando.
 
 ## Sprint Review
-* Reunião realizada na ultima sexta dia de cada Sprint na qual serão revisados o estado dos Requisitos quais foram trabalhados durante a Sprint anterior e discutir o que pode ser feito de maneira melhor na próxima Sprint.
+* Reunião realizada na último dia de cada Sprint na qual serão revisados o estado dos Requisitos quais foram trabalhados durante a Sprint anterior e discutir o que pode ser feito de maneira melhor na próxima Sprint.
 
 # Ferramentas
 
