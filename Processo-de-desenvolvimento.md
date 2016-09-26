@@ -6,7 +6,7 @@ O time do projeto SUSquare decidiu adotar processo de desenvolvimento baseado em
 #Cerimônias
 
 ## Sprint Planning
-* Reunião realizada na ultima sexta de cada Sprint, após a Sprint Review, na qual serão decididos quais serão decididos quais requisitos do projeto serão trabalhados durante a Sprint.
+* Reunião realizada na última sexta de cada Sprint, após a Sprint Review, na qual serão decididos quais serão decididos quais requisitos do projeto serão trabalhados durante a Sprint.
 
 ## Daily Scrum
 * Daily Scrums são "reuniões", de 10 a 15 minutos (no máximo), que acontecerão no começo dos períodos JK da Quarta e Sexta e nas quais cada um informa basicamente 3 coisas:
@@ -16,7 +16,7 @@ O time do projeto SUSquare decidiu adotar processo de desenvolvimento baseado em
 3. O que irá trabalhar/continuar trabalhando.
 
 ## Sprint Review
-* Reunião realizada na último dia de cada Sprint na qual serão revisados o estado dos Requisitos quais foram trabalhados durante a Sprint anterior e discutir o que pode ser feito de maneira melhor na próxima Sprint.
+* Reunião realizada na última sexta de cada Sprint na qual serão revisados o estado dos Requisitos quais foram trabalhados durante a Sprint anterior e discutir o que pode ser feito de maneira melhor na próxima Sprint.
 
 # Ferramentas
 
