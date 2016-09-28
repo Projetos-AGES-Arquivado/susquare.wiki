@@ -4,6 +4,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 
 ## Épico: registrar usuário
 ![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/01-registrar-usuario.png)
+
 	- A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 		- Para isso:
 			1 Ele informa seu número de telefone
