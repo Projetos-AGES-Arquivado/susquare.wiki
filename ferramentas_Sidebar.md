@@ -5,7 +5,7 @@
 ### [Requisitos iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
 ### Requisitos não funcionais
 ### Requisitos funcionais
-### [Desenho da UX]()
+### [Desenho da UX](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX)
 ## Conheça nosso time!
 ### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 ## Comunique-se!
