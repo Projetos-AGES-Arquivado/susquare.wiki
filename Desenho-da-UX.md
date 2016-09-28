@@ -43,9 +43,9 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 
 ##Épico: Registrar atendimento
 ![06-registrar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/06-registrar-atendimento-01.png)
-![06-registrar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/06-registrar-atendimento-02.png)
-![06-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/06-registrar-atendimento-03.png)
-![06-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/06-registrar-atendimento-04.png)
+![07-registrar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/07-registrar-atendimento-02.png)
+![08-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/08-registrar-atendimento-03.png)
+![09-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/09-registrar-atendimento-04.png)
 
 ##Épico: Avaliar atendimento
 
