@@ -10,3 +10,21 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 
 ## Épico: realizar checkin
 ![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/05-realizar-checkin.png)
+
+##Épico: Avaliar atendimento
+
+###Pré-condições
+- Usuário registrado no aplicativo
+- Usuário finalizou um atendimento
+- Usuário aceita avaliar atendimentos (preferências do usuário)
+
+###Descrição
+- Eu como usuário do aplicativo recebo uma solicitação de avaliação de atendimento
+
+###Detalhamento
+1. Ao finalizar o atendimento, de acordo com o valor de alguns atributos do atendimento prestado (@TODO: detalhar) e seleciona um questionário de avaliação a ser respondido.
+2. O questionário a ser respondido é recuperado pelo frontend e a primeira pergunta é exibida para mim
+3. Eu respondo a pergunta
+3.1. Algumas perguntas são "pontos de saída": o usuário pode optar por continuar ou encerrar
+3.2. Algumas perguntas são "finais": o usuário responde e encerra o questionário
+4. Caso o usuário chegue à pergunta final ou encerre o questionário antes de finalizar, as respostas são enviadas para o backend
