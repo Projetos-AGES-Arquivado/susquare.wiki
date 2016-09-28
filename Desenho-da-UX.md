@@ -17,6 +17,25 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 ## Épico: localizar posto
 ![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/02-exibir-mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/03-localizar-posto.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/04-filtrar-mapa.png)
 
+- O usuário deve ser capaz localizar os postos mais pertos da minha posição atual (GPS) OU através de um ponto de referencia que eu indicar.
+	
+	- Os postos devem aparecer destacados no mapa do aplicativo.
+	
+	- Quando o usuário clica em um posto atravéz do mapa do aplicativo devem ser exibida a tela de informaçoes e foto do posto.
+		
+	- O usuário deve ser capaz de realizar a "entrada" no posto através da tela de informações do posto ou pelo mapa.
+	
+	- O aplicativo deve ser capaz de indicar o caminho do ponto de referencia (GPS/indicado pelo usuário) até o posto selecionado.
+		- Pode ser cancelado
+	
+	- Caso o usuário não estiver com o GPS ligado quando abrir o aplicativo deve ser enviado um pop-up pergunta se ele deseja ligar o GPS/indicado (Estilo Google Maps).
+	
+	- O usuário deve ser capaz de "favoritar" um posto.
+	
+	- Deve ser possível filtrar quais postos devem ser mostrados (unimed/sus/ipe)
+	
+	- O usuário deve poder procurar por um posto atravéz de palavras chaves
+
 ## Épico: realizar checkin
 ![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/05-realizar-checkin.png)
 
