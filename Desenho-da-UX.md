@@ -47,6 +47,36 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 ![08-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/08-registrar-atendimento-03.png)
 ![09-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/09-registrar-atendimento-04.png)
 
+###Pré-condições
+- Usuário registrado no aplicativo.
+- Usuário realizou Check In em um posto.
+
+###Descrição
+- Como um paciente, eu quero poder acompanhar o meu progresso dentro do posto (minha sessão), para que eu possa saber quanto tempo eu gastei em cada etapa de atendimento e reclamar/elogiar o posto.
+
+###Detalhamento
+1. O aplicativo deve possuir uma barra de progresso para que as etapas realizadas pelo usuário sejam registradas junto com suas timestamps.
+
+2. A primeira etapa da barra de progresso sempre é o check in.
+
+3. O usuário pode selecionar diversas etapas de uma lista de etapas (pré cadastradas no banco de dados) para serem adicionadas à sua barra de progresso.
+
+4. As atividades da lista são... (TBD)
+
+5. O usuário pode remover qualquer etapa entre o check in e o check out da sua barra de progresso. (não pode remover nem check in, nem check out).
+
+6. Quando o usuário selecionar uma etapa, ela deve ser incluída na barra de progresso junto com sua timestamp.
+
+7. A etapa de check out marca o fim da barra de progresso e da sessão. Quando ela for incluída, o usuário deve visualizar uma janela (pop-up) perguntando se ele deseja cancelar a ação. Esta janela deve ser visível por apenas alguns segundos (funciona como um countdown).
+
+8. A qualquer momento durante a visualização da tela de progresso, o usuário pode fazer reclamações/elogios sobre o atendimento através de um botão.
+
+9. Quando o usuário clicar neste botão, ele deve selecionar se deseja fazer um elogio ou uma reclamação sobre o posto. Deve surgir um pop-up na tela onde ele irá selecionar a categoria de seu elogio/reclamação e escrever.
+
+10. As categorias do pop-up de elogio/reclamção devem ser pré cadastradas no banco de dados. 
+
+11.As categorias são ... (TBD).
+
 ##Épico: Avaliar atendimento
 
 ###Pré-condições
