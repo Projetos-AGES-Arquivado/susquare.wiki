@@ -75,7 +75,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 
 10. As categorias do pop-up de elogio/reclamção devem ser pré cadastradas no banco de dados. 
 
-11.As categorias são ... (TBD).
+11. As categorias são ... (TBD).
 
 ##Épico: Avaliar atendimento
 
