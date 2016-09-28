@@ -4,7 +4,15 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 
 ## Épico: registrar usuário
 ![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/01-registrar-usuario.png)
-
+	- A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
+		- Para isso:
+			1 Ele informa seu número de telefone
+			
+			2 O usuário recebe uma mensagem com o código de ativação
+			
+			3.A O aplicativo le a mensagem recebida e realizada o cadastro automaticamente
+			
+			3.B O usuário insere o código recebido no campo designado
 ## Épico: localizar posto
 ![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/02-exibir-mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/03-localizar-posto.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/04-filtrar-mapa.png)
 
