@@ -78,6 +78,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Moqups](http:/
 11. As categorias são ... (TBD).
 
 ##Épico: Avaliar atendimento
+![10-avaliar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/10-avaliar-atendimento-01.png)
 
 ###Pré-condições
 - Usuário registrado no aplicativo
