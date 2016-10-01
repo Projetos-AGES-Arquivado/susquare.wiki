@@ -476,7 +476,8 @@ Criar documentos no MongoDB:
 
 - Endpoint: POST /atendimentos
 - Request:
-´´´{
+´´´json
+{
 	“codUnidade”: “String”,
 “checkInMetodo”: “georef|gps|manual”,
 	“checkInAtrasoPush”: int,
@@ -485,10 +486,12 @@ Criar documentos no MongoDB:
 	“dispositivoModelo”: “String”,
 	“dispositivoMarca”: “String”,
 	“dispositivoSO”: String”
-}´´´
+}
+´´´
 
 - Response:
-´´´{
+´´´json
+{
 	“idAtendimento”: “String”,
 “codUnidade”: “String”,
 	“checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
@@ -499,7 +502,8 @@ Criar documentos no MongoDB:
 	“dispositivoModelo”: “String”,
 	“dispositivoMarca”: “String”,
 	“dispositivoSO”: String”
-}´´´
+}
+´´´
 
 ### TCU
 
