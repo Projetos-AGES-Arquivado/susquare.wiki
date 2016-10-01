@@ -7,3 +7,9 @@ Temos até o dia 21/10 para submeter a proposta já com o aplicativo publicado n
 É um prazo difícil de cumprir... Mas vamos fazê-lo!!!
 
 Leia mais sobre o desafio [aqui](http://portal.tcu.gov.br/desafio-aplicativos-civicos/).
+
+## Artefatos disponibilizados pelo TCU
+
+- [Edital do Concurso](http://portal.tcu.gov.br/lumis/portal/file/fileDownload.jsp?fileId=8A8182A2561DF3F5015695395F263C64)
+- [REST API dos dados abertos](https://github.com/AppCivicoPlataforma/AppCivico)
+- [Documentação Swagger dos dados abertos de saúde](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/mapa-da-saude/v2/api-docs#!)
