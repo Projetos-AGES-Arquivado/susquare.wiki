@@ -20,6 +20,7 @@
 # Arquitetura do projeto
 ## Desenho da arquitetura
 ## Camada de persistência
+### [Modelagem de dados](https://github.com/agespucrs/susquare/wiki/Modelos-de-Dados)
 ### [MongoDB](https://github.com/agespucrs/susquare/wiki/Mongo-DB)
 ### Como usar
 ### Como instalar, configurar e testar
