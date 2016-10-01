@@ -1,46 +1,148 @@
-#Dados obtidos da REST API do TCU
-
-## Especialidades
-
 Ver referência no [repositório do Git da REST API do TCU](https://github.com/AppCivicoPlataforma/AppCivico/blob/master/EstabelecimentosAPI.md#especialidades-habilitadas-disponíveis).
 
-GET /estabelecimentos/especialidades
+Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API SUSquare.
+- Base URI SUSquare: http://10.32.223.6/susquare/api
+- Base URI TCU: http://mobile-aceite.tcu.gov.br:80/mapa-da-saude/rest
 
-Criar documentos no MongoDB:
-- DST/AIDS
-- NEFROLOGIA
-- OSTEOGENESIS IMPERFECTA
-- TRANSEXUALIZADOR
-- NEUROLOGIA/NEUROCIRURGIA
-- PNEUMOLOGIA
-- TRANSPLANTES
-- ATENCAO A SAUDE AUDITIVA
-- UNIDADE TERAPIA INTENSIVA
-- TRAUMATO-ORTOPEDIA
-- QUEIMADOS
-- ATENCAO A OBESIDADE GRAVE
-- ONCOLOGIA
-- VIDEOCIRURGIAS
-- ATENCAO A SAUDE OCULAR
-- ATENCAO A SAUDE MENTAL
-- HOSPITAL DIA
-- DOR CRONICA
-- PLANEJAMENTO FAMILIAR/ESTERELIZACAO
-- CUIDADOS PROLONGADOS
-- TERAPIA NUTRICIONAL
-- REABILITACAO
-- UNIDADE DE CUIDADOS INTERMEDIARIOS NEONATAL
-- ATENCAO A SAUDE BUCAL
-- INTERNACAO DOMICILIAR
-- URGENCIA
-- ATENCAO AO IDOSO
-- CARDIOVASCULAR
-- MATERNO INFANTIL
-- PROGRAMA DA MAMOGRAFIA MÓVEL
+## Consulta geral de estabelecimentos
 
-## Estabelecimentos
+### TCU
 
-GET estabelecimentos
+- Endpoint: GET /estabelecimentos
+- Query parameters:
+  - especialidade=<nome_especialidade>
+  - municipio=<nome_municipio>&uf=<uf>
+
+```json
+[
+	{
+		"codCnes": 2778718,
+		"codUnidade": "4314902778718",
+		"codIbge": 431490,
+		"cnpj": "00000000000000",
+		"nomeFantasia": "HPS",
+		"natureza": "Administração Direta da Saúde",
+		"tipoUnidade": "PRONTO SOCORRO",
+		"esferaAdministrativa": "Municipal",
+		"vinculoSus": "Sim",
+		"retencao": "Unidade Pública",
+		"fluxoClientela": "Atendimento de demanda espontânea e referenciada",
+		"origemGeografica": "CNES_GEO",
+		"temAtendimentoUrgencia": "Sim",
+		"temAtendimentoAmbulatorial": "Sim",
+		"temCentroCirurgico": "Sim",
+		"temObstetra": "Não",
+		"temNeoNatal": "Não",
+		"temDialise": "Não",
+		"descricaoCompleta": "HPS  ADMINISTRACAO DIRETA DA SAUDE (MS,SES e SMS) TERAPIA NUTRICIONAL QUEIMADOS UNIDADE TERAPIA INTENSIVA TERAPIA NUTRICIONAL TRANSPLANTES UNIDADE TERAPIA INTENSIVA UNIDADE TERAPIA INTENSIVA TRANSPLANTES QUEIMADOS TRANSPLANTES TRAUMATO-ORTOPEDIA VIDEOCIRURGIAS   DIAGNOSTICA EXAMES IMUNOHEMATOLOGICOS OPM QUEIMADOS  FISIOTERAPEUTICANEUROLOGIA  FISIOTERAPEUTICA QUEIMADOS ENTERAL  PARENTERAL  PSICOSSOCIAL DOACAO CAPTACAO ORGAOS TECIDOS FARMACIA HOSPITALAR ENTERAL DO APARELHO DIGESTIVO EXAMES MICROBIOLOGICOS EXAMES HORMONAIS EXAME  ELETROCARDIOGRAFICO DO APARELHO RESPIRATORIO  DOENCAS DAS VIAS AEREAS INFERIORES  UROANALISE MEDICINA TRANSFUSIONAL  FISIOTERAPEUTICA CARDIOVASCULARES PNEUMOFUNCI  CIRURGICOAPARELHO VISAO  FISIOTERAPEUTICA OFTALMOLOGIA CIRURGICA  FISIOTERAPEUTICA ALTERACOES ONCOLOGICAS  QUEIMADOS  OPM ODONTOLOGIA TOMOGRAFIA COMPUTADORIZADA FISTULA ARTERIOVENOSA COM ENXERTO  CIRURGIA BUCOMAXILOFACIAL  FISIOTERAPEUTICA NAS DISFUNCOES MUSCULO ESQUELET EXAMES COPROLOGICOS  TRAUMATOLOGIA ORTOPEDIA URGENCIA EXAMES SOROLOGICOS IMUNOLOGICOS EXAMES BIOQUIMICOS FISTULA ARTERIOVENOSA SEM ENXERTO EXAMES TOXICOLOGICOS MONITORIZACAO TERAPEUTICA  CLINICOAPARELHO VISAO ULTRASONOGRAFIA OFTALMOLOGIA RADIOLOGIA ABORDAGEM  FUMANTE   HEMOTERAPIA ENTERAL  PARENTERAL HEMOTERAPIA EXAMES HEMATOLOGICOS HEMOSTASIA    MEDICO NEUROLOGISTA  MEDICO EM RADIOLOGIA E DIAGNOSTICO POR IMAGEM  MEDICO DO TRABALHO  MEDICO INFECTOLOGISTA  CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL  MEDICO CARDIOLOGISTA  ENFERMEIRO  MEDICO CLINICO  MEDICO FISIATRA  MEDICO NEUROCIRURGIAO  MEDICO EM ENDOSCOPIA  002231 ENFERMEIRO DE TERAPIA INTENSIVA  MEDICO OFTALMOLOGISTA  MEDICO HEMOTERAPEUTA  MEDICO EM CIRURGIA VASCULAR  MEDICO CIRURGIAO CARDIOVASCULAR  MEDICO OTORRINOLARINGOLOGISTA  FISIOTERAPEUTA GERAL  MEDICO ORTOPEDISTA E TRAUMATOLOGISTA  FISIOTERAPEUTA OSTEOPATA  FARMACEUTICO  MEDICO PEDIATRA  MEDICO ANESTESIOLOGISTA  MEDICO EM MEDICINA INTENSIVA  MEDICO NEFROLOGISTA  NUTRICIONISTA  MEDICO PSIQUIATRA  MEDICO CIRURGIAO PLASTICO  MEDICO PNEUMOLOGISTA  FARMACEUTICO ANALISTA CLINICO  MEDICO CIRURGIAO GERAL  ",
+		"tipoUnidadeCnes": "PRONTO SOCORRO GERAL",
+		"categoriaUnidade": "URGÊNCIA",
+		"logradouro": "LARGO THEODORO HERLTZ",
+		"numero": "S/N",
+		"bairro": "BOM FIM",
+		"cidade": "PORTO ALEGRE",
+		"uf": "RS",
+		"cep": "90040194",
+		"turnoAtendimento": "Atendimento contínuo de 24 horas/ dia (plantão: inclui sábados, domingos e feriados).",
+		"lat": -30.0277,
+		"long": -51.22873
+	},
+	{
+		//...
+	}
+]
+```
+
+### SUSquare
+
+- Endpoint: GET /estabelecimentos
+- Query parameters:
+  - especialidade=<nome_especialidade>
+  - municipio=<nome_municipio>&uf=<uf>
+
+```json
+[
+	{
+		// ???
+	},
+	{
+		//...
+	}
+]
+```
+
+## Consulta de estabelecimentos por coordenadas
+
+### TCU
+
+- Endpoint: GET /estabelecimentos/latitude/{latitude}/longitude/{longitude}/raio/{raio}
+- Query parameters: não
+
+```json
+[
+	{
+		"codCnes": 2778718,
+		"codUnidade": "4314902778718",
+		"codIbge": 431490,
+		"cnpj": "00000000000000",
+		"nomeFantasia": "HPS",
+		"natureza": "Administração Direta da Saúde",
+		"tipoUnidade": "PRONTO SOCORRO",
+		"esferaAdministrativa": "Municipal",
+		"vinculoSus": "Sim",
+		"retencao": "Unidade Pública",
+		"fluxoClientela": "Atendimento de demanda espontânea e referenciada",
+		"origemGeografica": "CNES_GEO",
+		"temAtendimentoUrgencia": "Sim",
+		"temAtendimentoAmbulatorial": "Sim",
+		"temCentroCirurgico": "Sim",
+		"temObstetra": "Não",
+		"temNeoNatal": "Não",
+		"temDialise": "Não",
+		"descricaoCompleta": "HPS  ADMINISTRACAO DIRETA DA SAUDE (MS,SES e SMS) TERAPIA NUTRICIONAL QUEIMADOS UNIDADE TERAPIA INTENSIVA TERAPIA NUTRICIONAL TRANSPLANTES UNIDADE TERAPIA INTENSIVA UNIDADE TERAPIA INTENSIVA TRANSPLANTES QUEIMADOS TRANSPLANTES TRAUMATO-ORTOPEDIA VIDEOCIRURGIAS   DIAGNOSTICA EXAMES IMUNOHEMATOLOGICOS OPM QUEIMADOS  FISIOTERAPEUTICANEUROLOGIA  FISIOTERAPEUTICA QUEIMADOS ENTERAL  PARENTERAL  PSICOSSOCIAL DOACAO CAPTACAO ORGAOS TECIDOS FARMACIA HOSPITALAR ENTERAL DO APARELHO DIGESTIVO EXAMES MICROBIOLOGICOS EXAMES HORMONAIS EXAME  ELETROCARDIOGRAFICO DO APARELHO RESPIRATORIO  DOENCAS DAS VIAS AEREAS INFERIORES  UROANALISE MEDICINA TRANSFUSIONAL  FISIOTERAPEUTICA CARDIOVASCULARES PNEUMOFUNCI  CIRURGICOAPARELHO VISAO  FISIOTERAPEUTICA OFTALMOLOGIA CIRURGICA  FISIOTERAPEUTICA ALTERACOES ONCOLOGICAS  QUEIMADOS  OPM ODONTOLOGIA TOMOGRAFIA COMPUTADORIZADA FISTULA ARTERIOVENOSA COM ENXERTO  CIRURGIA BUCOMAXILOFACIAL  FISIOTERAPEUTICA NAS DISFUNCOES MUSCULO ESQUELET EXAMES COPROLOGICOS  TRAUMATOLOGIA ORTOPEDIA URGENCIA EXAMES SOROLOGICOS IMUNOLOGICOS EXAMES BIOQUIMICOS FISTULA ARTERIOVENOSA SEM ENXERTO EXAMES TOXICOLOGICOS MONITORIZACAO TERAPEUTICA  CLINICOAPARELHO VISAO ULTRASONOGRAFIA OFTALMOLOGIA RADIOLOGIA ABORDAGEM  FUMANTE   HEMOTERAPIA ENTERAL  PARENTERAL HEMOTERAPIA EXAMES HEMATOLOGICOS HEMOSTASIA    MEDICO NEUROLOGISTA  MEDICO EM RADIOLOGIA E DIAGNOSTICO POR IMAGEM  MEDICO DO TRABALHO  MEDICO INFECTOLOGISTA  CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL  MEDICO CARDIOLOGISTA  ENFERMEIRO  MEDICO CLINICO  MEDICO FISIATRA  MEDICO NEUROCIRURGIAO  MEDICO EM ENDOSCOPIA  002231 ENFERMEIRO DE TERAPIA INTENSIVA  MEDICO OFTALMOLOGISTA  MEDICO HEMOTERAPEUTA  MEDICO EM CIRURGIA VASCULAR  MEDICO CIRURGIAO CARDIOVASCULAR  MEDICO OTORRINOLARINGOLOGISTA  FISIOTERAPEUTA GERAL  MEDICO ORTOPEDISTA E TRAUMATOLOGISTA  FISIOTERAPEUTA OSTEOPATA  FARMACEUTICO  MEDICO PEDIATRA  MEDICO ANESTESIOLOGISTA  MEDICO EM MEDICINA INTENSIVA  MEDICO NEFROLOGISTA  NUTRICIONISTA  MEDICO PSIQUIATRA  MEDICO CIRURGIAO PLASTICO  MEDICO PNEUMOLOGISTA  FARMACEUTICO ANALISTA CLINICO  MEDICO CIRURGIAO GERAL  ",
+		"tipoUnidadeCnes": "PRONTO SOCORRO GERAL",
+		"categoriaUnidade": "URGÊNCIA",
+		"logradouro": "LARGO THEODORO HERLTZ",
+		"numero": "S/N",
+		"bairro": "BOM FIM",
+		"cidade": "PORTO ALEGRE",
+		"uf": "RS",
+		"cep": "90040194",
+		"turnoAtendimento": "Atendimento contínuo de 24 horas/ dia (plantão: inclui sábados, domingos e feriados).",
+		"lat": -30.0277,
+		"long": -51.22873
+	},
+	{
+		//...
+	}
+]
+```
+
+### SUSquare
+
+- Endpoint SUSquare: GET /estabelecimentos
+- Query parameters:
+  - latitude=<latitude>
+  - longitude=<longitude>
+  - raio=<raio>
+
+```json
+[
+	{
+		// ???
+	},
+	{
+		//...
+	}
+]
+```
+
+### Consulta de estabelecimentos por código
+
+#### TCU
+
+- Endpoint: GET /estabelecimentos/{codUnidade}
+- Query parameters: não
 
 ```json
 {
@@ -77,18 +179,212 @@ GET estabelecimentos
 }
 ```
 
-GET especialidades/unidade/<codUnidade>
+### SUSQuare
+
+- Endpoint: GET /estabelecimentos/{codUnidade}
+- Query parameters: não
+
+```json
+{
+	// ???
+}
+```
+
+## Consulta de profissionais do estabelecimento
+
+### TCU
+
+- Endpoint: GET /profissionais/unidade/{codUnidade}
+- Query parameters: não
 
 ```json
 [
-  {
-    "descricaoHabilitacao": "QUEIMADOS",
-    "descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - MEDIA COMPLEXIDADE"
-  },
-  {
-    "descricaoHabilitacao": "QUEIMADOS",
-    "descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
-  },
-  ...
+	{
+		"descricaoAtividadeProfissional": "MEDICO ANESTESIOLOGISTA ",
+		"quantidadeProfissionais": 24
+	},
+	{
+		"descricaoAtividadeProfissional": "MEDICO CARDIOLOGISTA ",
+		"quantidadeProfissionais": 13
+	},
+	{
+		//...
+	}
 ]
 ```
+
+### SUSQuare
+
+- Endpoint: GET /estabelecimentos/{codUnidade}/profissionais
+- Query parameters: não
+
+```json
+[
+	{
+		"descricaoAtividadeProfissional": "MEDICO ANESTESIOLOGISTA ",
+		"quantidadeProfissionais": 24
+	},
+	{
+		"descricaoAtividadeProfissional": "MEDICO CARDIOLOGISTA ",
+		"quantidadeProfissionais": 13
+	},
+	{
+		//...
+	}
+]
+```
+
+## Consulta de especialidades do estabelecimento
+
+### TCU
+
+- Endpoint: GET /especialidades/unidade/{codUnidade}
+- Query parameters: não
+
+```json
+[
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - MEDIA COMPLEXIDADE"
+	},
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
+	},
+	{
+		//...
+	}
+]
+```
+
+### SUSQuare
+
+- Endpoint: GET /estabelecimentos/{codUnidade}/especialidades
+- Query parameters: não
+
+```json
+[
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - MEDIA COMPLEXIDADE"
+	},
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
+	},
+	{
+		//...
+	}
+]
+```
+
+## Consulta de serviços especializados oferecidos pelo estabelecimento
+
+### TCU
+
+- Endpoint: GET /servicos/unidade/{codUnidade}
+- Query parameters: não
+
+```json
+[
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA SEM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA COM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "SERVICO DE ATENCAO EM SAUDE BUCAL",
+		"descricao": "CIRURGIA BUCOMAXILOFACIAL"
+	},
+	{
+		//...
+	}
+ ]
+```
+
+### SUSQuare
+
+- Endpoint: GET /estabelecimentos/{codUnidade}/servicos
+- Query parameters: não
+
+```json
+[
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA SEM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA COM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "SERVICO DE ATENCAO EM SAUDE BUCAL",
+		"descricao": "CIRURGIA BUCOMAXILOFACIAL"
+	},
+	{
+		//...
+	}
+ ]
+```
+
+## Consulta de especialidades existentes
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /estabelecimentos/especialidades 
+
+Criar documentos no MongoDB:
+- DST/AIDS
+- NEFROLOGIA
+- OSTEOGENESIS IMPERFECTA
+- TRANSEXUALIZADOR
+- NEUROLOGIA/NEUROCIRURGIA
+- PNEUMOLOGIA
+- TRANSPLANTES
+- ATENCAO A SAUDE AUDITIVA
+- UNIDADE TERAPIA INTENSIVA
+- TRAUMATO-ORTOPEDIA
+- QUEIMADOS
+- ATENCAO A OBESIDADE GRAVE
+- ONCOLOGIA
+- VIDEOCIRURGIAS
+- ATENCAO A SAUDE OCULAR
+- ATENCAO A SAUDE MENTAL
+- HOSPITAL DIA
+- DOR CRONICA
+- PLANEJAMENTO FAMILIAR/ESTERELIZACAO
+- CUIDADOS PROLONGADOS
+- TERAPIA NUTRICIONAL
+- REABILITACAO
+- UNIDADE DE CUIDADOS INTERMEDIARIOS NEONATAL
+- ATENCAO A SAUDE BUCAL
+- INTERNACAO DOMICILIAR
+- URGENCIA
+- ATENCAO AO IDOSO
+- CARDIOVASCULAR
+- MATERNO INFANTIL
+- PROGRAMA DA MAMOGRAFIA MÓVEL
+
+## Consulta de categorias de estabelecimentos (NÃO MVP)
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /estabelecimentos/categorias 
+
+Criar documentos no MongoDB:
+- ???
+
+## Consulta de municípios (NÃO MVP)
+
+### TCU
