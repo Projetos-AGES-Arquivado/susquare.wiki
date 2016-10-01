@@ -15,6 +15,7 @@
 ### [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
 ### [Scrum board](https://waffle.io/agespucrs/susquare)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
+### [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
