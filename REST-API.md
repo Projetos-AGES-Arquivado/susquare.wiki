@@ -479,13 +479,12 @@ Criar documentos no MongoDB:
 ```json
 {
 	“codUnidade”: “String”,
-	“checkInMetodo”: “georef|gps|manual”,
-	“checkInAtrasoPush”: int,
-	“checkInLatitude”: float,
+        “checkInMetodo”: “georef|gps|manual”,
+        “checkInLatitude”: float,
 	“checkInLongitude”: float,
 	“dispositivoModelo”: “String”,
 	“dispositivoMarca”: “String”,
-	“dispositivoSO”: String”
+	“dispositivoSO”: “String”
 }
 ```
 
