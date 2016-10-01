@@ -12,7 +12,10 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 - Query parameters:
   - especialidade=<nome_especialidade>
   - municipio=<nome_municipio>&uf=<uf>
-
+  - campos=<lista de campos a retornar>
+  - pagina=<pagina>
+  - quantidade=<quantidade>
+  
 ```json
 [
 	{
@@ -59,6 +62,9 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 - Query parameters:
   - especialidade=<nome_especialidade>
   - municipio=<nome_municipio>&uf=<uf>
+  - campos=<lista de campos a retornar>
+  - pagina=<pagina>
+  - quantidade=<quantidade>
 
 ```json
 [
@@ -76,7 +82,12 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 ### TCU
 
 - Endpoint: GET /estabelecimentos/latitude/{latitude}/longitude/{longitude}/raio/{raio}
-- Query parameters: não
+- Query parameters:
+  - texto=<text> // Campo a ser utilizado para busca textual livre em cima dos dados contidos na descrição completa do estabelecimento, como por exemplo: especialidades, serviços e profissionais.
+  - categoria=<categoria> // Campo utilizado para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
+  - campos=<lista de campos a retornar>
+  - pagina=<pagina>
+  - quantidade=<quantidade>
 
 ```json
 [
@@ -125,6 +136,11 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
   - latitude=<latitude>
   - longitude=<longitude>
   - raio=<raio>
+  - texto=<text> // Campo a ser utilizado para busca textual livre em cima dos dados contidos na descrição completa do estabelecimento, como por exemplo: especialidades, serviços e profissionais.
+  - categoria=<categoria> // Campo utilizado para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
+  - campos=<lista de campos a retornar>
+  - pagina=<pagina>
+  - quantidade=<quantidade>
 
 ```json
 [
@@ -330,7 +346,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
  ]
 ```
 
-## Consulta de especialidades existentes
+## Consulta de especialidades existentes (para consulta de estabelecimentos por especialidade)
 
 ### TCU
 
@@ -372,7 +388,7 @@ Criar documentos no MongoDB:
 - MATERNO INFANTIL
 - PROGRAMA DA MAMOGRAFIA MÓVEL
 
-## Consulta de categorias de estabelecimentos (NÃO MVP)
+## Consulta de categorias de estabelecimentos existentes (para filtragem na consulta por coordenadas)
 
 ### TCU
 
@@ -383,8 +399,28 @@ Não disponível
 - Endpoint: GET /estabelecimentos/categorias 
 
 Criar documentos no MongoDB:
-- ???
+- HOSPITAL
+- POSTO DE SAÚDE
+- URGÊNCIA
+- SAMU
+- FARMÁCIA
+- CLÍNICA
+- CONSULTÓRIO
+- LABORATÓRIO
+- APOIO À SAÚDE
+- ATENÇÃO ESPECÍFICA
+- UNIDADE ADMINISTRATIVA
+- ATENDIMENTO DOMICILIAR
 
 ## Consulta de municípios (NÃO MVP)
 
 ### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /municipios
+
+Criar documentos no MongoDB:
+- ???
