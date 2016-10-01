@@ -1,1 +1,1 @@
-SUSquare - Um projeto da galera para a galera
+SUSquare - Um projeto da AGES
