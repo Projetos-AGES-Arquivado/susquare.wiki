@@ -472,21 +472,38 @@ Criar documentos no MongoDB:
 
 ## Criar um atendimento
 
+### SUSquare
+
+Endpoint: POST /atendimentos
+Request:
+{
+	“codUnidade”: “String”,
+“checkInMetodo”: “georef|gps|manual”,
+	“checkInAtrasoPush”: int,
+“checkInLatitude”: float,
+	“checkInLongitude”: float,
+	“dispositivoModelo”: “String”,
+	“dispositivoMarca”: “String”,
+	“dispositivoSO”: String”
+}
+
+Response:
+{
+	“idAtendimento”: “String”,
+“codUnidade”: “String”,
+	“checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+“checkInMetodo”: “georef|gps|manual”,
+	“checkInAtrasoPush”: int,
+“checkInLatitude”: float,
+	“checkInLongitude”: float,
+	“dispositivoModelo”: “String”,
+	“dispositivoMarca”: “String”,
+	“dispositivoSO”: String”
+}
+
 ### TCU
 
 Não disponível
-
-### SUSquare
-
-- Endpoint: POST /atendimentos 
-- Request:
-```json
-[
-	{
-		// ???
-	}
-]
-```
 
 ## Consulta geral de atendimentos
 
