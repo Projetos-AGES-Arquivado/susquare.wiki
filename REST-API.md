@@ -4,6 +4,10 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 - Base URI SUSquare: http://10.32.223.6/susquare/api
 - Base URI TCU: http://mobile-aceite.tcu.gov.br:80/mapa-da-saude/rest
 
+# 
+
+# ESTABELECIMENTOS
+
 ## Consulta geral de estabelecimentos
 
 ### TCU
@@ -15,7 +19,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
   - campos=<lista de campos a retornar>
   - pagina=<pagina>
   - quantidade=<quantidade>
-  
+- Response:
 ```json
 [
 	{
@@ -65,7 +69,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
   - campos=<lista de campos a retornar>
   - pagina=<pagina>
   - quantidade=<quantidade>
-
+- Response:
 ```json
 [
 	{
@@ -88,7 +92,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
   - campos=<lista de campos a retornar>
   - pagina=<pagina>
   - quantidade=<quantidade>
-
+- Response:
 ```json
 [
 	{
@@ -141,7 +145,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
   - campos=<lista de campos a retornar>
   - pagina=<pagina>
   - quantidade=<quantidade>
-
+- Response:
 ```json
 [
 	{
@@ -159,7 +163,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /estabelecimentos/{codUnidade}
 - Query parameters: não
-
+- Response:
 ```json
 {
 	"codCnes": 2778718,
@@ -199,7 +203,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /estabelecimentos/{codUnidade}
 - Query parameters: não
-
+- Response:
 ```json
 {
 	// ???
@@ -212,7 +216,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /profissionais/unidade/{codUnidade}
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -233,7 +237,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/profissionais
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -256,7 +260,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /especialidades/unidade/{codUnidade}
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -277,7 +281,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/especialidades
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -300,7 +304,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /servicos/unidade/{codUnidade}
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -325,7 +329,7 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/servicos
 - Query parameters: não
-
+- Response:
 ```json
 [
 	{
@@ -388,6 +392,15 @@ Criar documentos no MongoDB:
 - MATERNO INFANTIL
 - PROGRAMA DA MAMOGRAFIA MÓVEL
 
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
 ## Consulta de categorias de estabelecimentos existentes (para filtragem na consulta por coordenadas)
 
 ### TCU
@@ -412,6 +425,181 @@ Criar documentos no MongoDB:
 - UNIDADE ADMINISTRATIVA
 - ATENDIMENTO DOMICILIAR
 
+
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+# ATENDIMENTOS
+
+## Criar um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: POST /atendimentos 
+- Request:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+## Consulta geral de atendimentos
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /atendimentos
+- Query parameters:
+  - 
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+## Consultar meus atendimentos
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /eu/atendimentos
+- Query parameters:
+  - 
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+## Consultar atendimentos pelo seu identificador
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /atendimentos/{idAtendimento}
+- Query parameters:
+  - 
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+## Atualizar um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: PUT /atendimentos/{idAtendimento}
+- Request:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+## Excluir um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: DELETE /atendimentos/{idAtendimento}
+
+## Criar uma etapa em um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: POST /atendimentos/{idAtendimento}/etapas
+- Request:
+```json
+{
+	// ???
+}
+```
+- Response:
+```json
+{
+	"id":"1234567890",
+	// ???
+}
+```
+
+## Excluir uma etapa de um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
+
+# ETAPAS DO ATENDIMENTO
+
+## Excluir uma etapa de um atendimento
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
+- Request:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+
+
+# MUNICÍPIOS
+
 ## Consulta de municípios (NÃO MVP)
 
 ### TCU
@@ -424,3 +612,13 @@ Não disponível
 
 Criar documentos no MongoDB:
 - ???
+
+# TRATAMENTO DE ERROS
+
+- Response:
+```json
+{
+	"codigo": "1",
+	"descricao": "Deu erro"
+}
+```
