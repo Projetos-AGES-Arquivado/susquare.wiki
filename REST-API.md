@@ -576,6 +576,8 @@ Não disponível
 
 - Endpoint: DELETE /atendimentos/{idAtendimento}
 
+# ETAPAS DE ATENDIMENTOS
+
 ## Criar uma etapa em um atendimento
 
 ### TCU
@@ -629,7 +631,94 @@ Não disponível
 ]
 ```
 
+# ESPECIALIDADES
 
+## Consulta de especialidades existentes (para consulta de estabelecimentos por especialidade)
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /estabelecimentos/especialidades 
+
+Criar documentos no MongoDB:
+- DST/AIDS
+- NEFROLOGIA
+- OSTEOGENESIS IMPERFECTA
+- TRANSEXUALIZADOR
+- NEUROLOGIA/NEUROCIRURGIA
+- PNEUMOLOGIA
+- TRANSPLANTES
+- ATENCAO A SAUDE AUDITIVA
+- UNIDADE TERAPIA INTENSIVA
+- TRAUMATO-ORTOPEDIA
+- QUEIMADOS
+- ATENCAO A OBESIDADE GRAVE
+- ONCOLOGIA
+- VIDEOCIRURGIAS
+- ATENCAO A SAUDE OCULAR
+- ATENCAO A SAUDE MENTAL
+- HOSPITAL DIA
+- DOR CRONICA
+- PLANEJAMENTO FAMILIAR/ESTERELIZACAO
+- CUIDADOS PROLONGADOS
+- TERAPIA NUTRICIONAL
+- REABILITACAO
+- UNIDADE DE CUIDADOS INTERMEDIARIOS NEONATAL
+- ATENCAO A SAUDE BUCAL
+- INTERNACAO DOMICILIAR
+- URGENCIA
+- ATENCAO AO IDOSO
+- CARDIOVASCULAR
+- MATERNO INFANTIL
+- PROGRAMA DA MAMOGRAFIA MÓVEL
+
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
+
+# CATEGORIAS DE ESTABELECIMENTOS
+
+## Consulta de categorias de estabelecimentos existentes (para filtragem na consulta por coordenadas)
+
+### TCU
+
+Não disponível
+
+### SUSquare
+
+- Endpoint: GET /estabelecimentos/categorias 
+
+Criar documentos no MongoDB:
+- HOSPITAL
+- POSTO DE SAÚDE
+- URGÊNCIA
+- SAMU
+- FARMÁCIA
+- CLÍNICA
+- CONSULTÓRIO
+- LABORATÓRIO
+- APOIO À SAÚDE
+- ATENÇÃO ESPECÍFICA
+- UNIDADE ADMINISTRATIVA
+- ATENDIMENTO DOMICILIAR
+
+
+- Response:
+```json
+[
+	{
+		// ???
+	}
+]
+```
 
 # MUNICÍPIOS
 
