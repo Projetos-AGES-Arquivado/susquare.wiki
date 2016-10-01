@@ -474,9 +474,9 @@ Criar documentos no MongoDB:
 
 ### SUSquare
 
-Endpoint: POST /atendimentos
-Request:
-{
+- Endpoint: POST /atendimentos
+- Request:
+´´´{
 	“codUnidade”: “String”,
 “checkInMetodo”: “georef|gps|manual”,
 	“checkInAtrasoPush”: int,
@@ -485,10 +485,10 @@ Request:
 	“dispositivoModelo”: “String”,
 	“dispositivoMarca”: “String”,
 	“dispositivoSO”: String”
-}
+}´´´
 
-Response:
-{
+- Response:
+´´´{
 	“idAtendimento”: “String”,
 “codUnidade”: “String”,
 	“checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
@@ -499,7 +499,7 @@ Response:
 	“dispositivoModelo”: “String”,
 	“dispositivoMarca”: “String”,
 	“dispositivoSO”: String”
-}
+}´´´
 
 ### TCU
 
