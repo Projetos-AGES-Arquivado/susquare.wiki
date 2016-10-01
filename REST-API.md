@@ -4,7 +4,40 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 - Base URI SUSquare: http://10.32.223.6/susquare/api
 - Base URI TCU: http://mobile-aceite.tcu.gov.br:80/mapa-da-saude/rest
 
-# 
+# AUTENTICAÇÃO
+
+A aplicação utilizará autenticação baseada em OAUTH2, com grant type via "resource owner credentials":
+
+Para testes, utilizaremos os seguintes valores:
+- appkey: susquare
+- appsecret: c3af7110cee2046c9330a7897cec2666
+- scope: não será utilizado
+
+- Endpoint: POST /oauth
+- Headers:
+  - Authorization: Basic ZG9jLnNwYWNlLnNpZ25lcjo0MDdhNGQ4MGZjZTc5MTc1MWNkODNhYjFhZjNkOWIyNg== // MD5 aplicado em appkey:appsecret
+- Request:
+```json
+{
+    "grant_type":"password",
+    "username":"???", // identificador gerado no momento do registro do usuário no aplicativo - armazenado no app
+    "password":"???" // token recebido no momento do registro - armazenado no app
+}
+```
+- Response:
+```json
+{
+    "token_type":"Bearer",
+	"expires_in":"???", // um timestamp
+	"access_token":"???", // token de acesso - deve ser enviado em todo e qualquer request
+	"refresh_token":"???" // token de renovação
+}
+```
+
+Em cada request:
+
+- Headers:
+  - Authorization: Bearer <access_token>
 
 # ESTABELECIMENTOS
 
