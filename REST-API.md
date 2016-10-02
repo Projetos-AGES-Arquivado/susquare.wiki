@@ -476,7 +476,7 @@ Criar documentos no MongoDB:
 
 - Endpoint: POST /atendimentos
 - Request:
-"""json
+'''json
 {
    "codUnidade": “String”,
    "checkInMetodo": “georef|gps|manual”,
@@ -486,7 +486,7 @@ Criar documentos no MongoDB:
    "dispositivoMarca": “String”,
    "dispositivoSO": “String”
 }
-"""
+'''
 
 - Response:
 ```json
