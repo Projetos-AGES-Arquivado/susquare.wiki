@@ -478,13 +478,13 @@ Criar documentos no MongoDB:
 - Request:
 ```json
 {
-	“codUnidade”: “String”,
-“checkInMetodo”: “georef|gps|manual”,
-“checkInLatitude”: float,
-	“checkInLongitude”: float,
-	“dispositivoModelo”: “String”,
-	“dispositivoMarca”: “String”,
-	“dispositivoSO”: “String”
+   “codUnidade”: “String”,
+   “checkInMetodo”: “georef|gps|manual”,
+   “checkInLatitude”: float,
+   “checkInLongitude”: float,
+   “dispositivoModelo”: “String”,
+   “dispositivoMarca”: “String”,
+   “dispositivoSO”: “String”
 }
 ```
 
@@ -522,9 +522,28 @@ Não disponível
 - Response:
 ```json
 [
-	{
-		// ???
-	}
+   {
+      “idUsuario”: “String”,
+      “idAtendimento”: “String”,
+      “codUnidade”: “String”,
+      “checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+      “checkInMetodo”: “georef|gps|manual”,
+      “checkInLatitude”: float,
+      “checkInLongitude”: float,
+      “checkOut”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+      “checkOutMetodo”: “georef|gps|manual”,
+      “checkOutLatitude”: float,
+      “checkOutLongitude”: float,
+      “dispositivoModelo”: “String”,
+      “dispositivoMarca”: “String”,
+      “dispositivoSO”: “String”
+         “etapas”: [
+            //…
+         ]
+   },
+   {
+      // ...
+   }
 ]
 ```
 
@@ -542,9 +561,27 @@ Não disponível
 - Response:
 ```json
 [
-	{
-		// ???
-	}
+   {
+      “idAtendimento”: “String”,
+      “codUnidade”: “String”,
+      “checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+      “checkInMetodo”: “georef|gps|manual”,
+      “checkInLatitude”: float,
+      “checkInLongitude”: float,
+      “checkOut”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+      “checkOutMetodo”: “georef|gps|manual”,
+      “checkOutLatitude”: float,
+      “checkOutLongitude”: float,
+      “dispositivoModelo”: “String”,
+      “dispositivoMarca”: “String”,
+      “dispositivoSO”: String”
+      “etapas”: [
+         //….
+      ]
+   },
+   {
+      // …
+   }
 ]
 ```
 
@@ -561,14 +598,27 @@ Não disponível
   - 
 - Response:
 ```json
-[
-	{
-		// ???
-	}
-]
+{
+   “idUsuario”: “String”,
+   “codUnidade”: “String”,
+   “checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “checkInMetodo”: “georef|gps|manual”,
+   “checkInLatitude”: float,
+   “checkInLongitude”: float,
+   “checkOut”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “checkOutMetodo”: “georef|gps|manual”,
+   “checkOutLatitude”: float,
+   “checkOutLongitude”: float,
+   “dispositivoModelo”: “String”,
+   “dispositivoMarca”: “String”,
+   “dispositivoSO”: String”
+   “etapas”: [
+      //….
+   ]
+}
 ```
 
-## Atualizar um atendimento
+## Realizar check out de um atendimento
 
 ### TCU
 
@@ -576,14 +626,34 @@ Não disponível
 
 ### SUSquare
 
-- Endpoint: PUT /atendimentos/{idAtendimento}
+- Endpoint: POST /atendimentos/{idAtendimento}/checkout
 - Request:
 ```json
-[
-	{
-		// ???
-	}
-]
+{
+   “checkOutMetodo”: “georef|gps|manual”,
+   “checkOutLatitude”: float,
+   “checkOutLongitude”: float
+}
+```
+- Response:
+```json
+{
+   “codUnidade”: “String”,
+   “checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “checkInMetodo”: “georef|gps|manual”,
+   “checkInLatitude”: float,
+   “checkInLongitude”: float,
+   “checkOut”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “checkOutMetodo”: “georef|gps|manual”,
+   “checkOutLatitude”: float,
+   “checkOutLongitude”: float,
+   “dispositivoModelo”: “String”,
+   “dispositivoMarca”: “String”,
+   “dispositivoSO”: String”,
+   “etapas”: [  
+      //…
+   ]
+}
 ```
 
 ## Excluir um atendimento
@@ -610,14 +680,17 @@ Não disponível
 - Request:
 ```json
 {
-	// ???
+   “descricao”: “String”
+   “cliente_timestamp: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”	
 }
 ```
 - Response:
 ```json
 {
-	"id":"1234567890",
-	// ???
+   “idEtapa”: String,
+   “timestamp”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “cliente_timestamp”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
+   “descricao”: “String” 
 }
 ```
 
