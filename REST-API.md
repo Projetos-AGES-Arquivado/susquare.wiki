@@ -704,25 +704,6 @@ Não disponível
 
 - Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
 
-# ETAPAS DO ATENDIMENTO
-
-## Excluir uma etapa de um atendimento
-
-### TCU
-
-Não disponível
-
-### SUSquare
-
-- Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
-- Request:
-```json
-[
-	{
-		// ???
-	}
-]
-```
 
 # ESPECIALIDADES
 
