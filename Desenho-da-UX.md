@@ -16,8 +16,9 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 3.A O aplicativo le a mensagem recebida e realizada o cadastro automaticamente
 3.B O usuário insere o código recebido no campo designado
 
-## Épico: autenticar acesso de usuário por meio de OAUTH2
+## Épico: autenticar acesso de usuário
 
+Usar OAUTH2.
 Detalhar...
 
 ## Épico: localizar posto
