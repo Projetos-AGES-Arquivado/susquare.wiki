@@ -7,6 +7,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 ## Épico: registrar usuário
 
 ![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial.png)
+![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial_2.png)
 
 	- A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 		- Para isso:
@@ -82,7 +83,8 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 11. As categorias são ... (TBD).
 
 ##Épico: Avaliar atendimento
-![10-avaliar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/10-avaliar-atendimento-01.png)
+![10-avaliar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_pesquisa.png)
+![10-avaliar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_pesquisa_abstrato.png)
 
 ###Pré-condições
 - Usuário registrado no aplicativo
