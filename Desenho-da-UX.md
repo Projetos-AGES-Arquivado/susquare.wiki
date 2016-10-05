@@ -18,7 +18,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 			
 			3.B O usuário insere o código recebido no campo designado
 ## Épico: localizar posto
-![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/02-exibir-mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/03-localizar-posto.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/04-filtrar-mapa.png)
+![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_foco_no_mapa.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_filtros.png)
 
 	- O usuário deve ser capaz localizar os postos mais pertos da sua posição atual (GPS) OU através de um ponto de referencia que eu indicar.
 	
