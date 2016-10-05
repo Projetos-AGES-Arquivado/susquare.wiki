@@ -1,11 +1,12 @@
 O desenho da UX foi realizado pelo time em duas sessões de brainstorming.
 
-O resultado foi registrado em mockups construídos na ferramenta [Moqups](http://moqups.com) e podem ser consultados online:
+O resultado foi registrado em mockups construídos na ferramenta [Pencil](http://pencil.evolus.vn/).
 [Épicos "Registrar usuário", "Localizar posto" e "Fazer checkin"](https://app.moqups.com/mattes8e7@gmail.com/bbOUKJIadb/view/page/adb75cae6).
 [Épico "Registrar atendimento"](https://app.moqups.com/maxzorzetti@gmail.com/NHJXgPKeaz/view/page/ab454c09c)
 
 ## Épico: registrar usuário
-![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/01-registrar-usuario.png)
+
+![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/tela_inicial.png)
 
 	- A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 		- Para isso:
