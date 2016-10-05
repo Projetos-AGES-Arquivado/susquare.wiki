@@ -495,7 +495,6 @@ Criar documentos no MongoDB:
 	“codUnidade”: “String”,
 	“checkIn”: “%YYYY-%MM-%DDT%HH:%mm:%SSZ”,
 	“checkInMetodo”: “georef|gps|manual”,
-	“checkInAtrasoPush”: int,
 	“checkInLatitude”: float,
 	“checkInLongitude”: float,
 	“dispositivoModelo”: “String”,
