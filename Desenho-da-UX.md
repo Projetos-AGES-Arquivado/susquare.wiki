@@ -6,7 +6,7 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 
 ## Épico: registrar usuário
 
-![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/tela_inicial.png)
+![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial.png)
 
 	- A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 		- Para isso:
