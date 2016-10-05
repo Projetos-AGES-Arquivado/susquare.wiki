@@ -47,6 +47,9 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 ![07-registrar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_2.png)
 ![08-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_thumbs.png)
 ![09-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_elogio.png)
+![09-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_3.png)
+![10-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_fui_embora.png)
+
 
 ###Pré-condições
 - Usuário registrado no aplicativo.
