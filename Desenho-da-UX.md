@@ -43,9 +43,9 @@ O resultado foi registrado em mockups construídos na ferramenta [Pencil](http:/
 ![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/05-realizar-checkin.png)
 
 ##Épico: Registrar atendimento
-![06-registrar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/06-registrar-atendimento-01.png)
-![07-registrar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/07-registrar-atendimento-02.png)
-![08-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/08-registrar-atendimento-03.png)
+![06-registrar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos.png)
+![07-registrar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_2.png)
+![08-registrar-atendimento-03](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos_3.png)
 ![09-registrar-atendimento-04](https://github.com/agespucrs/susquare/blob/master/doc/ux/09-registrar-atendimento-04.png)
 
 ###Pré-condições
