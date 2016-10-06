@@ -95,7 +95,7 @@ Em cada request:
 		"tempo_medio_espera": 7200 // em segundos = 2h
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -169,7 +169,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		"quantidadeProfissionais": 13
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -194,7 +194,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -223,7 +223,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		"descricao": "CIRURGIA BUCOMAXILOFACIAL"
 	},
 	{
-		//...
+		...
 	}
  ]
 ```
@@ -240,17 +240,17 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 - Request:
 ```json
 {
-   "codUnidade": "String",
-   "checkInMetodo": "georef|gps|manual",
-   "checkInLatitude": float,
-   "checkInLongitude": float,
-   "dispositivoModelo": "SM-G900MD",
-   "dispositivoMarca": "Samsung",
-   "dispositivoSisOp": "Android",
-   "dispositivoSisOpVersao": "6.0.1"
+	"codUnidade": "String",
+	"checkInMetodo": "georef|gps|manual",
+	"latCheckIn": double,
+	"longCheckIn": double,
+	"timestampCheckIn": string,
+	"dispositivoModelo": "SM-G900MD",
+	"dispositivoMarca": "Samsung",
+	"dispositivoSisOp": "Android",
+	"dispositivoSisOpVersao": "6.0.1"
 }
 ```
-
 - Response:
 ```json
 {
@@ -259,8 +259,8 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 	"checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
 	"checkInMetodo": "georef|gps|manual",
 	"checkInAtrasoPush": int,
-	"checkInLatitude": float,
-	"checkInLongitude": float,
+	"checkInLatitude": double,
+	"checkInLongitude": double,
 	"dispositivoModelo": "String",
 	"dispositivoMarca": "String",
 	"dispositivoSO": String"
@@ -271,32 +271,35 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 
 - Endpoint: GET /atendimentos
 - Query parameters:
-  - 
+  - codUnidade=<codUnidade>
+  - timestampInicial=<timestamp inicial do intervalo a ser pesquisado - timestampCheckIn >= timestampInicial>
+  - timestampFinal=<timestamp final do intervalo a ser pesquisado - timestampCheckOut <= timestampFinal>
 - Response:
 ```json
 [
-   {
-      "idUsuario": "String",
-      "idAtendimento": "String",
-      "codUnidade": "String",
-      "checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-      "checkInMetodo": "georef|gps|manual",
-      "checkInLatitude": float,
-      "checkInLongitude": float,
-      "checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-      "checkOutMetodo": "georef|gps|manual",
-      "checkOutLatitude": float,
-      "checkOutLongitude": float,
-      "dispositivoModelo": "String",
-      "dispositivoMarca": "String",
-      "dispositivoSO": "String"
-         "etapas": [
-            //…
-         ]
-   },
-   {
-      // ...
-   }
+	{
+		"idUsuario": "String",
+		"idAtendimento": "String",
+		"codUnidade": "String",
+		"checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+		"checkInMetodo": "georef|gps|manual",
+		"checkInLatitude": double,
+		"checkInLongitude": double,
+		"checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+		"checkOutMetodo": "georef|gps|manual",
+		"checkOutLatitude": double,
+		"checkOutLongitude": double,
+		"dispositivoModelo": "String",
+		"dispositivoMarca": "String",
+		"dispositivoSO": "String"
+		"etapas":
+		[
+			...
+		]
+	},
+	{
+		...
+	}
 ]
 ```
 
@@ -304,31 +307,32 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 
 - Endpoint: GET /eu/atendimentos
 - Query parameters:
-  - 
+  - ???
 - Response:
 ```json
 [
-   {
-      "idAtendimento": "String",
-      "codUnidade": "String",
-      "checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-      "checkInMetodo": "georef|gps|manual",
-      "checkInLatitude": float,
-      "checkInLongitude": float,
-      "checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-      "checkOutMetodo": "georef|gps|manual",
-      "checkOutLatitude": float,
-      "checkOutLongitude": float,
-      "dispositivoModelo": "String",
-      "dispositivoMarca": "String",
-      "dispositivoSO": String"
-      "etapas": [
-         //….
-      ]
-   },
-   {
-      // …
-   }
+	{
+		"idAtendimento": "String",
+		"codUnidade": "String",
+		"checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+		"checkInMetodo": "georef|gps|manual",
+		"checkInLatitude": double,
+		"checkInLongitude": double,
+		"checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+		"checkOutMetodo": "georef|gps|manual",
+		"checkOutLatitude": double,
+		"checkOutLongitude": double,
+		"dispositivoModelo": "String",
+		"dispositivoMarca": "String",
+		"dispositivoSO": String"
+		"etapas":
+		[
+			....
+		]
+	},
+	{
+		...
+	}
 ]
 ```
 
@@ -340,56 +344,24 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 - Response:
 ```json
 {
-   "idUsuario": "String",
-   "codUnidade": "String",
-   "checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "checkInMetodo": "georef|gps|manual",
-   "checkInLatitude": float,
-   "checkInLongitude": float,
-   "checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "checkOutMetodo": "georef|gps|manual",
-   "checkOutLatitude": float,
-   "checkOutLongitude": float,
-   "dispositivoModelo": "String",
-   "dispositivoMarca": "String",
-   "dispositivoSO": String"
-   "etapas": [
-      //….
-   ]
-}
-```
-
-## Realizar check out de um atendimento
-
-- Endpoint: POST /atendimentos/{idAtendimento}/checkout
-- Request:
-```json
-{
-   "checkOutMetodo": "georef|gps|manual",
-   "checkOutLatitude": float,
-   "checkOutLongitude": float
-}
-```
-- Response:
-```json
-{
-   "codUnidade": "String",
-   "checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "checkInMetodo": "georef|gps|manual",
-   "checkInLatitude": float,
-   "checkInLongitude": float,
-   "checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "checkOutMetodo": "georef|gps|manual",
-   "checkOutLatitude": float,
-   "checkOutLongitude": float,
-   "dispositivoModelo": "String",
-   "dispositivoMarca": "String",
-   "dispositivoSO": String",
-   "etapas": [  
-      //…
-   ]
-}
-```
+	"idAtendimento": "String",
+	"codUnidade": "String",
+	"checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"checkInMetodo": "georef|gps|manual",
+	"checkInLatitude": double,
+	"checkInLongitude": double,
+	"checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"checkOutMetodo": "georef|gps|manual",
+	"checkOutLatitude": double,
+	"checkOutLongitude": double,
+	"dispositivoModelo": "String",
+	"dispositivoMarca": "String",
+	"dispositivoSO": String"
+	"etapas":
+	[
+		....
+	]
+}```
 
 ## Excluir um atendimento
 
@@ -403,23 +375,330 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 - Request:
 ```json
 {
-   "descricao": "String"
-   "cliente_timestamp: "%YYYY-%MM-%DDT%HH:%mm:%SSZ"	
+	"descricao": "String"
+	"cliente_timestamp: "%YYYY-%MM-%DDT%HH:%mm:%SSZ"	
 }
 ```
 - Response:
 ```json
 {
-   "idEtapa": String,
-   "timestamp": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "cliente_timestamp": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
-   "descricao": "String" 
+	"idEtapa": String,
+	"timestamp": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"cliente_timestamp": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"descricao": "String" 
+}
+```
+
+## Realizar checkout de um atendimento
+
+- Endpoint: POST /atendimentos/{idAtendimento}/checkout
+- Request:
+```json
+{
+	"checkOutMetodo": "georef|gps|manual",
+	"checkOutLatitude": double,
+	"checkOutLongitude": double
+}
+```
+- Response:
+```json
+{
+	"codUnidade": "String",
+	"checkIn": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"checkInMetodo": "georef|gps|manual",
+	"checkInLatitude": double,
+	"checkInLongitude": double,
+	"checkOut": "%YYYY-%MM-%DDT%HH:%mm:%SSZ",
+	"checkOutMetodo": "georef|gps|manual",
+	"checkOutLatitude": double,
+	"checkOutLongitude": double,
+	"dispositivoModelo": "String",
+	"dispositivoMarca": "String",
+	"dispositivoSO": String",
+	"etapas":
+	[  
+		...
+	]
 }
 ```
 
 ## Excluir uma etapa de um atendimento
 
 - Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
+
+# COMENTARIOS
+
+## Registrar um comentário
+
+- Endpoint: POST /atendimentos/{idAtendimento}/comentario
+- Request:
+```json
+{
+	"idAtendimento": "String",
+	"tipoComentario": "C|E", // C=Crítica, E=elogio
+	"comentario": "string",
+	"imagens":
+	[
+		{
+			"imagem":<base64 da imagem>
+		},
+		{
+			"imagem":<base64 da imagem>
+		},
+		...
+	]
+	"timestampComentario": string
+}
+```
+- Response:
+```json
+{
+	...
+}
+```
+
+# AVALIACOES
+
+## Recuperar um questionário de avaliação para um atendimento
+
+- Endpoint: GET /atendimentos/{idAtendimento}/questionario
+- Response:
+```json
+{
+	"idQuestionario": int,
+	"perguntas":
+	[
+		{
+			"idPergunta":17,
+			"enunciado":"string",
+			"tipo":"ES|EM|TL|EV", // ES=Escolha Simples, EM=Escolha Múltipla, TL=Texto Livre, EV=Escala de Valores
+			"proximasPerguntas":
+			[
+				{
+					"condicao":true,
+					"idProximaPergunta":18
+				}
+			]
+		},
+		{
+			"idPergunta":18,
+			"enunciado":"De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre as condições de limpeza do estabelecimento",
+			"tipo":"EV",
+			"minimo":1,
+			"maximo":5,
+			"proximasPerguntas": // As condições são avaliadas na sequência, logo, a última sendo true funciona como "else" ou "default"
+			[
+				{
+					"idCondicao":1,
+					"condicao":"resposta<3",
+					"idProximaPergunta":19
+				},
+				{
+					"idCondicao":2,
+					"condicao":"resposta>3",
+					"idProximaPergunta":20
+				},
+				{
+					"idCondicao":3,
+					"condicao":true,
+					"idProximaPergunta":26
+				}
+			]
+		},
+		{
+			"idPergunta":19,
+			"enunciado":"Indique a especialidade do médico que o atendeu",
+			"tipo":"ES",
+			"opcoes":
+			[
+				{
+					"idOpcao":1,
+					"rotulo":"1",
+					"descricao":"MEDICO DO TRABALHO"
+				},
+				{
+					"idOpcao":2,
+					"rotulo":"2",
+					"descricao":"MEDICO INFECTOLOGISTA"
+				},
+				{
+					"idOpcao":3,
+					"rotulo":"3",
+					"descricao":"CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL"
+				},
+				{
+					"idOpcao":4,
+					"rotulo":"4",
+					"descricao":"MEDICO CARDIOLOGISTA"
+				},
+				{
+					"idOpcao":5,
+					"rotulo":"5",
+					"descricao":"MEDICO CLINICO"
+				},
+				{
+					"idOpcao":6,
+					"rotulo":"6",
+					"descricao":"MEDICO FISIATRA"
+				},
+				{
+					"idOpcao":7,
+					"rotulo":"7",
+					"descricao":"MEDICO NEUROCIRURGIAO"
+				},
+				{
+					"idOpcao":8,
+					"rotulo":"8",
+					"descricao":"MEDICO EM ENDOSCOPIA" 
+				}
+			],
+			"proximasPerguntas":
+			[
+				{
+					"condicao":"resposta=2",
+					"idProximaPergunta":22
+				},
+				{
+					"condicao":"resposta=7",
+					"idProximaPergunta":23
+				},
+				{
+					"condicao":true,
+					"idProximaPergunta":24
+				}
+			]
+		},
+		{
+			"idPergunta":20,
+			"enunciado":"Indique as 3 coisas que você mais gostou no estabelecimento",
+			"tipo":"EM",
+			"maxOpcoes":3,
+			"opcoes":
+			[
+				{
+					"idOpcao":1,
+					"rotulo":"1",
+					"descricao":"Limpeza"
+				},
+				{
+					"idOpcao":2,
+					"rotulo":"2",
+					"descricao":"Localização"
+				},
+				{
+					"idOpcao":3,
+					"rotulo":"3",
+					"descricao":"Equipe médica"
+				},
+				{
+					"idOpcao":4,
+					"rotulo":"4",
+					"descricao":"Equipe de enfermagem"
+				},
+				{
+					"idOpcao":5,
+					"rotulo":"5",
+					"descricao":"Triagem"
+				},
+				{
+					"idOpcao":6,
+					"rotulo":"6",
+					"descricao":"Equipamentos"
+				},
+				{
+					"idOpcao":7,
+					"rotulo":"7",
+					"descricao":"Exames"
+				}
+			],
+			"proximasPerguntas":
+			[
+				{
+					"condicao":"resposta=5",
+					"idProximaPergunta":25
+				},
+				{
+					"condicao":true,
+					"idProximaPergunta":26
+				}
+			]
+		},
+		{
+			"idPergunta":22,
+			...
+		},
+		{
+			"idPergunta":23,
+			...
+		},
+		{
+			"idPergunta":24,
+			...
+		},
+		{
+			"idPergunta":25,
+			...
+		},
+		{
+			"idPergunta":26,
+			"enunciado":"Dê sua opinião geral sobre o atendimento",
+			"tipo":"TL",
+			"maxTexto":300,
+			"proximasPerguntas":
+			[
+			]
+		}
+	]
+}
+```
+
+## Salvar as respostas a um questionário de avaliação para um atendimento
+
+- Endpoint: POST /atendimentos/{idAtendimento}/avaliacoes
+- Response:
+```json
+{
+	"idQuestionario": int,
+	"respostas":
+	[
+		{
+			"idPergunta":16,
+			...
+		}
+	]
+}
+- Response:
+```json
+{
+	"idAvaliacao": int,
+	"timestampAvaliacao":"string",
+	"idQuestionario": int,
+	"respostas":
+	[
+		{
+			"idPergunta":16,
+			...
+		}
+	]
+}
+
+## Recuperar as avaliacões de um atendimento pelo idAtendimento
+
+- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes
+
+## Recuperar uma avaliação de um atendimento pelo idAtendimento e idAvaliacao
+
+- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes/{idAvaliacao}
+
+# AGENDAMENTOS
+
+## Solicitar um agendamento
+
+## Listar os agendamentos de um usuário
+
+## Definir a data e hora confirmadas do agendamento
+
+## Cancelar um agendamento
 
 # ESPECIALIDADES
 
@@ -439,7 +718,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -608,7 +887,7 @@ Abaixo são descritos os endpoints disponíveis na REST API do TCU e que serão 
 		"long": -51.22873
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -658,7 +937,7 @@ Abaixo são descritos os endpoints disponíveis na REST API do TCU e que serão 
 		"long": -51.22873
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -719,7 +998,7 @@ Abaixo são descritos os endpoints disponíveis na REST API do TCU e que serão 
 		"quantidadeProfissionais": 13
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -740,7 +1019,7 @@ Abaixo são descritos os endpoints disponíveis na REST API do TCU e que serão 
 		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
 	},
 	{
-		//...
+		...
 	}
 ]
 ```
@@ -765,7 +1044,7 @@ Abaixo são descritos os endpoints disponíveis na REST API do TCU e que serão 
 		"descricao": "CIRURGIA BUCOMAXILOFACIAL"
 	},
 	{
-		//...
+		...
 	}
  ]
 ```
