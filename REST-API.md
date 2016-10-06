@@ -669,6 +669,8 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		}
 	]
 }
+```
+
 - Response:
 ```json
 {
@@ -683,6 +685,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		}
 	]
 }
+```
 
 ## Recuperar as avaliacões de um atendimento pelo idAtendimento
 
