@@ -1,7 +1,7 @@
 O desenho da UX foi realizado pelo time em duas sessões de brainstorming.
 
 O resultado foi registrado em mockups construídos na ferramenta [Pencil](http://pencil.evolus.vn/).  
-Previamente, construimos as telas no Moqups:
+Previamente, construimos as telas no Moqups:  
 [Épicos "Registrar usuário", "Localizar posto" e "Fazer checkin"](https://app.moqups.com/mattes8e7@gmail.com/bbOUKJIadb/view/page/adb75cae6).  
 [Épico "Registrar atendimento"](https://app.moqups.com/maxzorzetti@gmail.com/NHJXgPKeaz/view/page/ab454c09c)
 
