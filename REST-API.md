@@ -232,6 +232,52 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 - Endpoint:
 - Query parameters:
 
+## FAVORITOS
+
+### Consulta de estabelecimentos favoritos do usuário
+
+- Endpoint: GET /me/favoritos
+- Query parameters: não
+- Response:
+```json
+[
+	{
+		"idFavorito": "1",
+		"codUnidade": "4314902778718"
+	},
+	{
+		"idFavorito": "2",
+		"codUnidade": "5478123564255"
+	},
+	{
+		//...
+	}
+]
+```
+
+### Cadastro de estabelecimentos favoritos do usuário
+
+- Endpoint: POST /me/favoritos
+- Query parameters: não
+- Request:
+```json
+{
+	"codUnidade": "4314902778718"
+}
+```
+- Response:
+```json
+{
+	"idFavorito": "1",
+	"codUnidade": "4314902778718"
+}
+```
+
+### Exclusão de estabelecimentos favoritos do usuário
+
+- Endpoint: DELETE /me/favoritos/{idFavorito}
+
+
 # ATENDIMENTOS
 
 ## Criar um atendimento
