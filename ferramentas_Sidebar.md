@@ -13,8 +13,8 @@
 ### [Slack](https://susquare.slack.com/messages) (link externo)
 ## Acompanhe o projeto!
 ### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
-### [Cronograma](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
-### [Scrum board](https://waffle.io/agespucrs/susquare)
+### [Sprints](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
+### [Kanban](https://waffle.io/agespucrs/susquare)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ### [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)
 ---
