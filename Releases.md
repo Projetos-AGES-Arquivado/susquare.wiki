@@ -1,10 +1,10 @@
 # v.0.1 - 08/10/2016
 - Splashscreen (estático)
-- Registro (com SMS simulado)
-- Localizar estabelecimento (mapa e lista separados)
+- Tela de registro de usuário (com SMS simulado)
+- Tela de localização de estabelecimento (mapa e lista separados)
   - Mapa
-  - Lista
-  - Pesquisa
+  - Lista de proximidade
+  - Pesquisa textual
 - Detalhes do estabelecimento (com fotos *placeholder*)
 - Sobre
 
