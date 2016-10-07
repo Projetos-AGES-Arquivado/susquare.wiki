@@ -24,7 +24,7 @@ O uso de chatbots não chega a ser uma novidade na computação, mas a aplicaç�
 
 Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!!
 
-Na nossa Sprint#4 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 # Entenda como estamos tocando o projeto
 
