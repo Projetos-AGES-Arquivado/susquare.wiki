@@ -232,9 +232,9 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 - Endpoint:
 - Query parameters:
 
-## FAVORITOS
+# FAVORITOS
 
-### Consulta de estabelecimentos favoritos do usuário
+## Consulta de estabelecimentos favoritos do usuário
 
 - Endpoint: GET /me/favoritos
 - Query parameters: não
@@ -255,7 +255,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ]
 ```
 
-### Cadastro de estabelecimentos favoritos do usuário
+## Cadastro de estabelecimentos favoritos do usuário
 
 - Endpoint: POST /me/favoritos
 - Query parameters: não
@@ -273,7 +273,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 }
 ```
 
-### Exclusão de estabelecimentos favoritos do usuário
+## Exclusão de estabelecimentos favoritos do usuário
 
 - Endpoint: DELETE /me/favoritos/{idFavorito}
 
