@@ -6,6 +6,7 @@
 ### Requisitos não funcionais
 ### Requisitos funcionais
 ### [Épicos e desenho da UX](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX)
+### [Releases](https://github.com/agespucrs/susquare/wiki/Releases)
 ## Conheça nosso time!
 ### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 ## Comunique-se!
@@ -16,7 +17,6 @@
 ### [Scrum board](https://waffle.io/agespucrs/susquare)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ### [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)
-### [Releases](https://github.com/agespucrs/susquare/wiki/Releases)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
