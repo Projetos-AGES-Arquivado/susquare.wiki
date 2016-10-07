@@ -14,7 +14,7 @@
 ## Acompanhe o projeto!
 ### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
 ### [Sprints](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto)
-### [Kanban](https://waffle.io/agespucrs/susquare)
+### [Kanban](https://waffle.io/agespucrs/susquare) (link externo)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 ### [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)
 ---
