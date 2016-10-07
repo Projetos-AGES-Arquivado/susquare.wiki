@@ -3,7 +3,7 @@ Um "esboço" da UX foi realizado pelo time em duas sessões de brainstorm.
 Inicialmente, desenvolvemos *mocks* na ferramenta [Moqups](https://moqups.com):  
 [Épicos "Registrar usuário", "Localizar posto" e "Fazer checkin"](https://app.moqups.com/mattes8e7@gmail.com/bbOUKJIadb/view/page/adb75cae6)  
 [Épico "Registrar atendimento"](https://app.moqups.com/maxzorzetti@gmail.com/NHJXgPKeaz/view/page/ab454c09c)  
-Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pencil.evolus.vn/)(esses *mocks* estão disponíveis abaixo).
+Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pencil.evolus.vn/) (esses *mocks* estão disponíveis abaixo).  
 Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [aqui](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060).  
 
 
