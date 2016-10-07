@@ -14,7 +14,7 @@ O projeto foi concebido em parceria pela [FACIN](http://www.pucrs.br/)/[PUCRS](h
 
 Além de produzir uma ferramenta extremamente útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software.
 
-Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API (Application Programming Interface) baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
+Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
 
 Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido.
 
@@ -24,7 +24,7 @@ O uso de chatbots não chega a ser uma novidade na computação, mas a aplicaç�
 
 Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!!
 
-Na nossa Sprint#3 iremos detalhar os requisitos funcionais a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+Na nossa Sprint#4 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 # Entenda como estamos tocando o projeto
 
