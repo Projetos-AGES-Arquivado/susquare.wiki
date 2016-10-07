@@ -15,10 +15,11 @@
 A partir deste ponto passarão a ser implementados os requisitos funcionais validados pelo desenho da UX
 
 # Sprint 4 - 12/09/2016
-* Implementação de requisitos (a ser definido)
+* Desenho de UX
 
 # Sprint 5 - 26/09/2016
-* Implementação de requisitos (a ser definido)
+* Definição de épicos
+* Implementação
 
 # Sprint 6 - 10/10/2016
 * Implementação de requisitos (a ser definido)
