@@ -7,10 +7,6 @@ Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pe
 Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [aqui](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060).  
 
 
-O resultado foi registrado em mockups construídos na ferramenta [Pencil](http://pencil.evolus.vn/).  
-Previamente, construimos as telas no Moqups:  
-
-
 ## Épico: registrar usuário
 
 ![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial.png)
