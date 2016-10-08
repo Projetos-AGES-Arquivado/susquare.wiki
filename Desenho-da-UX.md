@@ -47,7 +47,7 @@ Detalhar...
 	- O usuário deve poder procurar por um posto atravéz de palavras chaves
 
 ## Épico: realizar checkin
-![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/05-realizar-checkin.png)
+![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_posto_selecionado)
 
 ##Épico: Registrar atendimento
 ![06-registrar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_eventos.png)
