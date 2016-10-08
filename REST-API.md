@@ -16,7 +16,7 @@ Em função do tempo de implementação, a solução utilizará autenticação b
 
 O esquema de autenticação para endpoints que requeiram será o da figura abaixo.
 
-
+![Autenticação OAuth 1.0 com Digits](https://github.com/agespucrs/susquare/blob/master/SUSquare/OAuth/2016-10-08%2012.45.05.jpg)
 
 ### Alternativa inicial abandonada em função do tempo
 
