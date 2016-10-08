@@ -12,7 +12,15 @@ Os endpoints da REST API do TCU serão redirecionados para endpoints da REST API
 
 ## AUTENTICAÇÃO
 
-A aplicação utilizará autenticação baseada em OAUTH2, com grant type via "resource owner credentials":
+Em função do tempo de implementação, a solução utilizará autenticação baseada em OAUTH 1.0 baseada na [API Digits do Twitter](www.digits.com).
+
+O esquema de autenticação para endpoints que requeiram será o da figura abaixo.
+
+
+
+### Alternativa inicial abandonada em função do tempo
+
+A aplicação inicialmente utilizaria autenticação baseada em OAUTH2, com grant type via "resource owner credentials":
 
 Para testes, utilizaremos os seguintes valores:
 - appkey: susquare
@@ -50,6 +58,7 @@ Em cada request:
 ### Consulta de estabelecimentos por pesquisa
 
 - Endpoint: GET /estabelecimentos
+- Requer autenticação: não
 - Query parameters:
   - latitude=<latitude>
   - longitude=<longitude>
@@ -112,6 +121,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ### Consulta de estabelecimentos por código
 
 - Endpoint: GET /estabelecimentos/{codUnidade}
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -156,6 +166,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ### Consulta de profissionais de estabelecimento
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/profissionais
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -181,6 +192,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ### Consulta de especialidades de estabelecimento
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/especialidades
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -206,6 +218,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ### Consulta de serviços especializados de estabelecimento
 
 - Endpoint: GET /estabelecimentos/{codUnidade}/servicos
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -237,6 +250,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Consulta de estabelecimentos favoritos do usuário
 
 - Endpoint: GET /me/favoritos
+- Requer autenticação: sim
 - Query parameters: não
 - Response:
 ```json
@@ -258,6 +272,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Cadastro de estabelecimentos favoritos do usuário
 
 - Endpoint: POST /me/favoritos
+- Requer autenticação: sim
 - Query parameters: não
 - Request:
 ```json
@@ -276,13 +291,14 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Exclusão de estabelecimentos favoritos do usuário
 
 - Endpoint: DELETE /me/favoritos/{idFavorito}
-
+- Requer autenticação: sim
 
 # ATENDIMENTOS
 
 ## Criar um atendimento
 
 - Endpoint: POST /atendimentos
+- Requer autenticação: sim
 - Request:
 ```json
 {
@@ -316,6 +332,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Consulta geral de atendimentos
 
 - Endpoint: GET /atendimentos
+- Requer autenticação: sim
 - Query parameters:
   - codUnidade=<codUnidade>
   - timestampInicial=<timestamp inicial do intervalo a ser pesquisado - timestampCheckIn >= timestampInicial>
@@ -352,6 +369,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Consultar meus atendimentos
 
 - Endpoint: GET /eu/atendimentos
+- Requer autenticação: sim
 - Query parameters:
   - ???
 - Response:
@@ -385,6 +403,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Consultar atendimentos pelo seu identificador
 
 - Endpoint: GET /atendimentos/{idAtendimento}
+- Requer autenticação: sim
 - Query parameters:
   - 
 - Response:
@@ -410,16 +429,17 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 }
 ```
 
-
 ## Excluir um atendimento
 
 - Endpoint: DELETE /atendimentos/{idAtendimento}
+- Requer autenticação: sim
 
 # ETAPAS DE ATENDIMENTOS
 
 ## Criar uma etapa em um atendimento
 
 - Endpoint: POST /atendimentos/{idAtendimento}/etapas
+- Requer autenticação: sim
 - Request:
 ```json
 {
@@ -440,6 +460,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Realizar checkout de um atendimento
 
 - Endpoint: POST /atendimentos/{idAtendimento}/checkout
+- Requer autenticação: sim
 - Request:
 ```json
 {
@@ -473,12 +494,14 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Excluir uma etapa de um atendimento
 
 - Endpoint: DELETE /atendimentos/{idAtendimento}/etapas/{idEtapa}
+- Requer autenticação: sim
 
 # COMENTARIOS
 
 ## Registrar um comentário
 
 - Endpoint: POST /atendimentos/{idAtendimento}/comentario
+- Requer autenticação: sim
 - Request:
 ```json
 {
@@ -510,6 +533,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Recuperar um questionário de avaliação para um atendimento
 
 - Endpoint: GET /atendimentos/{idAtendimento}/questionario
+- Requer autenticação: sim
 - Response:
 ```json
 {
@@ -703,6 +727,7 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 ## Salvar as respostas a um questionário de avaliação para um atendimento
 
 - Endpoint: POST /atendimentos/{idAtendimento}/avaliacoes
+- Requer autenticação: sim
 - Response:
 ```json
 {
@@ -733,29 +758,49 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 }
 ```
 
-## Recuperar as avaliacões de um atendimento pelo idAtendimento
+## Recuperar as avaliações de um atendimento pelo idAtendimento
 
 - Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes
+- Requer autenticação: sim
 
 ## Recuperar uma avaliação de um atendimento pelo idAtendimento e idAvaliacao
 
 - Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes/{idAvaliacao}
+- Requer autenticação: sim
 
 # AGENDAMENTOS
 
 ## Solicitar um agendamento
 
+- Endpoint: POST /agendamentos
+- Requer autenticação: sim
+
+## Listar os meus agendamentos
+
+- Endpoint: GET /eu/agendamentos
+- Requer autenticação: sim
+
 ## Listar os agendamentos de um usuário
+
+- Endpoint: GET /agendamentos/{idUsuario}
+- Requer autenticação: sim
 
 ## Definir a data e hora confirmadas do agendamento
 
+- Endpoint: PUT /agendamentos/{idAgendamento}
+- Requer autenticação: sim
+
 ## Cancelar um agendamento
+
+- Endpoint: DELETE /agendamentos/{idAgendamento}
+- Requer autenticação: sim
 
 # ESPECIALIDADES
 
 ## Consulta de especialidades existentes (para consulta de estabelecimentos por especialidade)
 
 - Endpoint: GET /estabelecimentos/especialidades 
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -811,6 +856,7 @@ Criar documentos no MongoDB:
 ## Consulta de categorias de estabelecimentos existentes (para filtragem na consulta por coordenadas)
 
 - Endpoint: GET /estabelecimentos/categorias 
+- Requer autenticação: não
 - Query parameters: não
 - Response:
 ```json
@@ -873,6 +919,7 @@ Criar documentos no MongoDB:
 ## Consulta de municípios (NÃO MVP)
 
 - Endpoint: GET /municipios
+- Requer autenticação: não
 
 Criar documentos no MongoDB:
 - ???
