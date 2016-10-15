@@ -14,6 +14,13 @@ Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Aleg
 
 O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2) , por meio da [AGES](http://www.ages.pucrs.br/), e pelo [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
 
+<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-observatoriosocial.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
+<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
+<p align="center">
+<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="20%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="20%"/>
+</p>
+
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
 Além de produzir uma ferramenta útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software, ou seja, processos e tecnologias atualmente utilizados por empresas de Tecnologia da Informação realmente inovadoras.
