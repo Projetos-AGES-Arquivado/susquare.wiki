@@ -6,6 +6,9 @@ Inicialmente, desenvolvemos *mocks* na ferramenta [Moqups](https://moqups.com):
 Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pencil.evolus.vn/) (esses *mocks* estão disponíveis abaixo).  
 Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [aqui](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060).  
 
+## Loader
+
+![Loader](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png)
 
 ## Épico: registrar usuário
 
