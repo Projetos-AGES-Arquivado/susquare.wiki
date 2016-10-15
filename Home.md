@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
 
-O aplicativo Vamos Saúde! nasceu com o nome de SUSquare (nosso atual codinome) de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software do Curso de Bacharelado em Engenharia de Software da [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/).
+O aplicativo Vamos Saúde! nasceu com o nome de SUSquare (nosso atual codinome) de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software do Curso de Bacharelado em Engenharia de Software da [Faculdade de Informática](http://www.pucrs.br/facin/)/[PUCRS](http://www.pucrs.br/).
 
 Ele teve continuidade no segundo semestre de 2016, nas disciplinas de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
 
@@ -12,13 +12,13 @@ Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Aleg
 
 ## Quem demandou o projeto?
 
-O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2) , por meio da [AGES](http://www.ages.pucrs.br/), e pelo [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
+O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2), em parceria com o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br/). Seu desenvolvimento ocorre na [Agência Experimental de Engenharia de Software - AGES](http://www.ages.pucrs.br/) da [Faculdade de Informática](http://www.pucrs.br/facin/)/[PUCRS](http://www.pucrs.br/).
 
-<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-observatoriosocial.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
-<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
+<p align="center"><a href="http://portoalegre.osbrasil.org.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-observatoriosocial.png?raw=true" alt="Vamos Saúde!" width="30%"/></a></p>
+<p align="center"><a href="http://www.ages.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="30%"/></a></p>
 <p align="center">
-<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="10%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="10%"/>
+<a href="http://www.pucrs.br/facin/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>
+<a href="http://www.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>
 </p>
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
