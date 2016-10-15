@@ -36,7 +36,6 @@ Para conferir a quantas andam nossos requisitos, é melhor dar uma olhada na des
 
 E veja abaixo nossas principais telas, que surgiram de discussões em nossos brainstorms, foram rabiscadas no quadro branco, evoluíram para mockups e finalmente receberam um tratamento de design.
 
-<head>
 <style>
 /* Style the Image Used to Trigger the Modal */
 #myImg {
