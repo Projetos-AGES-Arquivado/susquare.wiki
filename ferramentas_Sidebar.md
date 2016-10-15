@@ -1,5 +1,6 @@
 # [Home](https://github.com/agespucrs/susquare/wiki)
 ---
+NOVIDADE!!! O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)!!!
 # Apresentação
 ## Entenda o que estamos fazendo!
 ### [Requisitos iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
@@ -16,7 +17,6 @@
 ### [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
 ### [Kanban](https://waffle.io/agespucrs/susquare) (link externo)
 ### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
-### [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
