@@ -36,31 +36,128 @@ Para conferir a quantas andam nossos requisitos, é melhor dar uma olhada na des
 
 E veja abaixo nossas principais telas, que surgiram de discussões em nossos brainstorms, foram rabiscadas no quadro branco, evoluíram para mockups e finalmente receberam um tratamento de design.
 
+<style>
+/* Style the Image Used to Trigger the Modal */
+#myImg {
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#myImg:hover {opacity: 0.7;}
+/* The Modal (background) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 100px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+/* Modal Content (Image) */
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+/* Caption of Modal Image (Image Text) - Same Width as the Image */
+#caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+}
+/* Add Animation - Zoom in the Modal */
+.modal-content, #caption { 
+    -webkit-animation-name: zoom;
+    -webkit-animation-duration: 0.6s;
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+@-webkit-keyframes zoom {
+    from {-webkit-transform:scale(0)} 
+    to {-webkit-transform:scale(1)}
+}
+@keyframes zoom {
+    from {transform:scale(0)} 
+    to {transform:scale(1)}
+}
+/* The Close Button */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px){
+    .modal-content {
+        width: 100%;
+    }
+}
+</style>
+<script type='text/javascript'>
+// Get the modal
+var modal = document.getElementById('myModal');
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById('myImg');
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+}
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+</script>
 <p align="center">
-<img id="myImg01" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.pngalt="Loader width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img01"><div id="caption"></div></div>
-<img id="myImg02" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.pngalt="Registrar usuário 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img02"><div id="caption"></div></div>
-<img id="myImg03" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.pngalt="Registrar usuário 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img03"><div id="caption"></div></div>
-<img id="myImg04" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.pngalt="Localizar estabelecimento 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img04"><div id="caption"></div></div>
-<img id="myImg05" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.pngalt="Localizar estabelecimento 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img05"><div id="caption"></div></div>
-<img id="myImg06" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.pngalt="Localizar estabelecimento 3 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img06"><div id="caption"></div></div>
-<img id="myImg07" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.pngalt="Registrar atendimento 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img07"><div id="caption"></div></div>
-<img id="myImg08" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.pngalt="Registrar atendimento 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img08"><div id="caption"></div></div>
-<img id="myImg09" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.pngalt="Registrar atendimento 3 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img09"><div id="caption"></div></div>
-<img id="myImg10" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.pngalt="Registrar atendimento 4 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img10"><div id="caption"></div></div>
-<img id="myImg11" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.pngalt="Registrar feedback 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img11"><div id="caption"></div></div>
-<img id="myImg12" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.pngalt="Registrar feedback 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img12"><div id="caption"></div></div>
-<img id="myImg13" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.pngalt="Registrar checkout 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img13"><div id="caption"></div></div>
-<img id="myImg14" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.pngalt="Registrar checkout 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img14"><div id="caption"></div></div>
-<img id="myImg15" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.pngalt="Avaliar atendimento 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img15"><div id="caption"></div></div>
-<img id="myImg16" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.pngalt="Avaliar atendimento 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img16"><div id="caption"></div></div>
-<img id="myImg17" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.pngalt="Avaliar atendimento 3 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img17"><div id="caption"></div></div>
-<img id="myImg18" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.pngalt="About 1 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img18"><div id="caption"></div></div>
-<img id="myImg19" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.pngalt="About 2 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img19"><div id="caption"></div></div>
-<img id="myImg20" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.pngalt="About 3 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img20"><div id="caption"></div></div>
-<img id="myImg21" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.pngalt="About 4 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img21"><div id="caption"></div></div>
-<img id="myImg22" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.pngalt="About 5 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img22"><div id="caption"></div></div>
-<img id="myImg23" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.pngalt="About 6 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img23"><div id="caption"></div></div>
-<img id="myImg24" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png alt=Trolltunga, NorwayAbout 7 width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img24"><div id="caption"></div></div>
+<img id="myImg01" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png" alt="Loader" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img01"><div id="caption"></div></div>
+<img id="myImg02" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png" alt="Registrar usuário 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img02"><div id="caption"></div></div>
+<img id="myImg03" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png" alt="Registrar usuário 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img03"><div id="caption"></div></div>
+<img id="myImg04" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png" alt="Localizar estabelecimento 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img04"><div id="caption"></div></div>
+<img id="myImg05" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png" alt="Localizar estabelecimento 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img05"><div id="caption"></div></div>
+<img id="myImg06" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.png" alt="Localizar estabelecimento 3" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img06"><div id="caption"></div></div>
+<img id="myImg07" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.png" alt="Registrar atendimento 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img07"><div id="caption"></div></div>
+<img id="myImg08" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png" alt="Registrar atendimento 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img08"><div id="caption"></div></div>
+<img id="myImg09" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png" alt="Registrar atendimento 3" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img09"><div id="caption"></div></div>
+<img id="myImg10" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png" alt="Registrar atendimento 4" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img10"><div id="caption"></div></div>
+<img id="myImg11" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png" alt="Registrar feedback 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img11"><div id="caption"></div></div>
+<img id="myImg12" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png" alt="Registrar feedback 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img12"><div id="caption"></div></div>
+<img id="myImg13" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png" alt="Registrar checkout 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img13"><div id="caption"></div></div>
+<img id="myImg14" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png" alt="Registrar checkout 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img14"><div id="caption"></div></div>
+<img id="myImg15" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png" alt="Avaliar atendimento 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img15"><div id="caption"></div></div>
+<img id="myImg16" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png" alt="Avaliar atendimento 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img16"><div id="caption"></div></div>
+<img id="myImg17" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png" alt="Avaliar atendimento 3" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img17"><div id="caption"></div></div>
+<img id="myImg18" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png" alt="About 1" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img18"><div id="caption"></div></div>
+<img id="myImg19" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png" alt="About 2" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img19"><div id="caption"></div></div>
+<img id="myImg20" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png" alt="About 3" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img20"><div id="caption"></div></div>
+<img id="myImg21" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png" alt="About 4" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img21"><div id="caption"></div></div>
+<img id="myImg22" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png" alt="About 5" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img22"><div id="caption"></div></div>
+<img id="myImg23" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png" alt="About 6" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img23"><div id="caption"></div></div>
+<img id="myImg24" src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png" alt="About 7" width=300" height="200"><div id="myModal" class="modal"><span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span><img class="modal-content" id="img24"><div id="caption"></div></div>
 </p>
 
 Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX.
