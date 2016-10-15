@@ -6,9 +6,9 @@
 POST /rest/postagens
 {
   "autor": {
-    "codPessoa": 1744
+    "codPessoa": 1744 // código do usuário na nuvem cívica
   },
-  "codObjetoDestino": 4314902237601,
+  "codObjetoDestino": 4314902237601, // código do estabelecimento de saúde (codUnidade)
   "codTipoObjetoDestino": 85,
   "latitude": -30.036588,
   "longitude": -51.209567,
