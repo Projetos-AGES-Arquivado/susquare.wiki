@@ -27,6 +27,7 @@ Leia mais sobre o desafio [aqui](http://portal.tcu.gov.br/desafio-aplicativos-ci
 - Código do aplicativo na Nuvem Cívica: 348
 - Nome: Vamos Saúde!
 - Perfis de Usuários:
-    - Código: 168 - Nome: Usuario
-    - Código: 169 - Nome: AdminEstabelecimento
-    - Código: 170 - Nome: Admin
+    - Código: 168 - Nome: Usuario - Usuários finais, ou seja, os cidadãos que buscam os serviços de saúde.
+    - Código: 169 - Nome: Estabelecimento - Administradores de estabelecimentos de saúde, que podem postar os dados para criação de agendamentos de consultas.
+    - Código: 170 - Nome: Administrador - Administradores do aplicativo Vamos Saúde!
+    - Código: 175 - Nome: Gestor - Gestores que realizarão consultas a informações e relatórios gerenciais voltados ao controle social dos serviços de saúde.
