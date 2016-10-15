@@ -7,9 +7,8 @@
 ---
 # Apresentação
 ## Entenda o que estamos fazendo!
-### [Requisitos iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
+### [Requisitos funcionais iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
 ### Requisitos não funcionais
-### Requisitos funcionais
 ### [Épicos e desenho da UX](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX)
 ### [Releases](https://github.com/agespucrs/susquare/wiki/Releases)
 ## Conheça nosso time!
