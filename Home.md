@@ -2,45 +2,41 @@
 
 O Projeto SUSquare nasceu de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software da Faculdade de Informática da PUC-RS.
 
-Ele tem continuidade no segundo semestre de 2016, na disciplina de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
+Ele tem continuidade no segundo semestre de 2016, nas disciplinas de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
 
 Além de cumprir os objetivos da disciplina, a motivação para o desenvolvimento do projeto SUSquare foi a possibilidade de aplicar a tecnologia na melhoria de algum processo de gestão pública, criando canais de comunicação diretos entre o cidadão e o governo, permitindo o controle social da atividade pública.
 
-Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Alegre, um aplicativo para auxiliar os cidadãos a localizar postos de saúde, serviços de urgência, hospitais e clínicas, entre outros estabelecimentos de saúde, públicos ou privados, de qualquer município do Brasil
+Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Alegre, um aplicativo para auxiliar os cidadãos a ter acesso a postos de saúde, serviços de urgência, hospitais e clínicas, entre outros estabelecimentos de saúde, públicos ou privados, de qualquer município do Brasil. Os cidadãos também podem avaliar a qualidade do atendimento recebido, auxiliando os gestores a melhor seus processos.
 
 ## Quem demandou o projeto?
 
-O projeto foi concebido em parceria pela [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/), por meio da [AGES](http://www.ages.pucrs.br/) e o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
+O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2) do Curso de Bacharelado em Engenharia de Software da [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/), por meio da [AGES](http://www.ages.pucrs.br/), e pelo [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
-Além de produzir uma ferramenta extremamente útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software.
+Além de produzir uma ferramenta útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software, ou seja, processos e tecnologias atualmente utilizados por empresas de Tecnologia da Informação realmente inovadoras.
 
-Baseada em tecnologia de computação na nuvem, a arquitetura do software contempla uma API baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
+Baseada em tecnologia de computação na nuvem, a arquitetura do projeto SUSquare contempla uma API baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
 
-Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido.
-
-O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
+Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido. O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
 
 ## O que o aplicativo fará?
 
 Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!!
 
-Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX. Acompanhe nosso cronograma por [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX.
 
 # Entenda como estamos tocando o projeto
 
-[Nosso processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento)
+Entenda um pouco mais o nosso [processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento) de software.
 
-Embora as tarefas do nosso cronograma mudem bastante, já que reagimos MUITO rapidamente à mudança, temos um deadline bem definido: 02/12/2016!!!
-
-Veja nosso cronograma [aqui](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
+Embora as tarefas do nosso cronograma mudem bastante, já que reagimos MUITO rapidamente à mudança, temos um deadline bem definido: 02/12/2016!!! Veja nosso [cronograma de projeto](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 E acompanhe nosso progresso:
 - [Waffle](https://waffle.io/agespucrs/susquare): o nosso scrum board (somos 100% digitais!!!)
 - [GitHub](https://github.com/agespucrs/susquare/): o hospedeiro do nosso repositório (dã).
 
-Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar os mitos Marcus Kuquert ou Gabriel Machado.
+Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar, os mitos Marcus Kuquert ou Gabriel Machado.
 
 E nossa comunicação acontece via:
 - [Slack](https://susquare.slack.com/messages): um cliente de chat multiplataforma integrado com o GitHub.
