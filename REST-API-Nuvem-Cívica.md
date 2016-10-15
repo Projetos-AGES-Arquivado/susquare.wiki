@@ -44,7 +44,14 @@ GET postagens/1681
 ```json
 POST /postagens/1681/conteudos
 {
-  "JSON": "{\"codUnidade\": \"4314902237601\"}"
+  "JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
+}
+```
+
+```json
+POST /postagens/1681/conteudos
+{
+  "JSON": "{\"codUnidade\": \"4314902265052\"}" // Hospital Fêmina
 }
 ```
 
