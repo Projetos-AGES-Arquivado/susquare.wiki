@@ -6,7 +6,7 @@
   <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-desafioappscivicos.png?raw=true" alt="Desafio de Aplicativos Físicos 2016"/>
 </p>
 <p align="center">
-  <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-tcu.png?raw=true" alt="Tribunal de Contas da União"/>
+  <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-tcu.png?raw=true" alt="Tribunal de Contas da União" width="120"/>
 </p>
 ---
 # Apresentação
