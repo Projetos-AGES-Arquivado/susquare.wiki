@@ -1,10 +1,14 @@
 Um "esboço" da UX foi realizado pelo time em duas sessões de brainstorm.
 
-Inicialmente, desenvolvemos *mocks* na ferramenta [Moqups](https://moqups.com):  
-[Épicos "Registrar usuário", "Localizar posto" e "Fazer checkin"](https://app.moqups.com/mattes8e7@gmail.com/bbOUKJIadb/view/page/adb75cae6)  
-[Épico "Registrar atendimento"](https://app.moqups.com/maxzorzetti@gmail.com/NHJXgPKeaz/view/page/ab454c09c)  
-Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pencil.evolus.vn/) (esses *mocks* estão disponíveis abaixo).  
-Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [aqui](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060).  
+Inicialmente, desenvolvemos *mocks* na ferramenta [Moqups](https://moqups.com):
+- [Épicos "Registrar usuário", "Localizar posto" e "Fazer checkin"](https://app.moqups.com/mattes8e7@gmail.com/bbOUKJIadb/view/page/adb75cae6)
+- [Épico "Registrar atendimento"](https://app.moqups.com/maxzorzetti@gmail.com/NHJXgPKeaz/view/page/ab454c09c)
+
+Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pencil.evolus.vn/) (esses *mocks* estão disponíveis aqui).
+
+Finalmente nossas telas passaram pelas mãos de um designer muito top, o [Alexandre Zettermann Cunha](http://alexandre.esy.es/), que se dispôs a nos dar essa baita mão! Valeu, Alexandre!!!
+
+Elas estão [disponíveis online](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060) e abaixo, junto com a user stories de cada épico.
 
 ## Loader
 
@@ -17,10 +21,10 @@ Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [a
 
 - A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 - Para isso:
-1 Ele informa seu número de telefone
-2 O usuário recebe uma mensagem com o código de ativação
-3.A O aplicativo le a mensagem recebida e realizada o cadastro automaticamente
-3.B O usuário insere o código recebido no campo designado
+
+1. Ele informa seu número de telefone
+2. Recebe uma mensagem com o código de ativação
+3. Insere o código recebido no campo designado
 
 ## Épico: autenticar acesso de usuário
 
