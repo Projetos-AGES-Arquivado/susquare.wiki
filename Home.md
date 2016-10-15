@@ -17,8 +17,8 @@ O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e 
 <p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-observatoriosocial.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
 <p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
 <p align="center">
-<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="20%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="10%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="10%"/>
 </p>
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
