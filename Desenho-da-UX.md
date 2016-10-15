@@ -179,3 +179,13 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
     3. Algumas perguntas são "pontos de saída opcionais": o usuário pode optar por continuar ou encerrar o questionário.
     4. Algumas perguntas são "finais": o usuário responde e encerra o questionário.
 4. Quando o usuário chegua à pergunta final ou encerra o questionário antes da pergunta final as respostas são registradas.
+
+## About
+
+![About 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png)
+![About 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png)
+![About 3](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png)
+![About 4](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png)
+![About 5](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png)
+![About 6](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png)
+![About 7](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png)
