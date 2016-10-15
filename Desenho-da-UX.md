@@ -8,7 +8,7 @@ Após outra sessão de *brainstorm*, unificamos os *mocks* no [Pencil](http://pe
 
 Finalmente nossas telas passaram pelas mãos de um designer muito top, o [Alexandre Zettermann Cunha](http://alexandre.esy.es/), que se dispôs a nos dar essa baita mão! Valeu, Alexandre!!!
 
-Elas estão [disponíveis online](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060) e abaixo, junto com a user stories de cada épico.
+Elas estão [disponíveis online](https://projects.invisionapp.com/share/RM8SVLP6K#/screens/193778060) e abaixo, junto com as user stories de cada épico.
 
 ## Loader
 
@@ -28,30 +28,21 @@ Elas estão [disponíveis online](https://projects.invisionapp.com/share/RM8SVLP
 
 ## Épico: autenticar acesso de usuário
 
-Usar OAUTH2.
-Detalhar...
+Utilizaremos autenticação OAUTH2 provida pela [API Digits do Twitter](https://get.digits.com/), do Twitter, integrada à autenticação provida pela [REST API da Nuvem Cívica](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs#!/pessoas/autenticarUsingGET) do TCU.
 
 ## Épico: localizar posto
 ![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_foco_no_mapa.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_filtros.png)
 
-	- O usuário deve ser capaz localizar os postos mais pertos da sua posição atual (GPS) OU através de um ponto de referencia que eu indicar.
-	
-	- Os postos devem aparecer destacados no mapa do aplicativo.
-	
-	- Quando o usuário clica em um posto atravéz do mapa do aplicativo devem ser exibida a tela de informaçoes e foto do posto.
-		
-	- O usuário deve ser capaz de realizar a "entrada" no posto através da tela de informações do posto ou pelo mapa.
-	
-	- O aplicativo deve ser capaz de indicar o caminho do ponto de referencia (GPS/indicado pelo usuário) até o posto selecionado.
-		- Pode ser cancelado
-	
-	- Caso o usuário não estiver com o GPS ligado quando abrir o aplicativo deve ser enviado um pop-up pergunta se ele deseja ligar o GPS/indicado (Estilo Google Maps).
-	
-	- O usuário deve ser capaz de "favoritar" um posto.
-	
-	- Deve ser possível filtrar quais postos devem ser mostrados (unimed/sus/ipe)
-	
-	- O usuário deve poder procurar por um posto atravéz de palavras chaves
+- O usuário deve ser capaz localizar os postos mais perto da sua posição atual (GPS) OU através de um ponto de referencia que eu indicar.
+- Os postos devem aparecer destacados no mapa do aplicativo.
+- Quando o usuário clica em um posto através do mapa do aplicativo devem ser exibida a tela de informações e foto do posto.
+- O usuário deve ser capaz de realizar a "entrada" no posto através da tela de informações do posto ou pelo mapa.
+- O aplicativo deve ser capaz de indicar o caminho do ponto de referência (GPS/indicado pelo usuário) até o posto selecionado.
+- Pode ser cancelado
+- Caso o usuário não estiver com o GPS ligado quando abrir o aplicativo deve ser enviado um pop-up pergunta se ele deseja ligar o GPS/indicado (Estilo Google Maps).
+- O usuário deve ser capaz de "favoritar" um posto.
+- Deve ser possível filtrar quais postos devem ser mostrados por diversos critérios: categorias, especialidades, serviços especializados e, futuramente, convênios (SUS, UNIMED etc.) e outros.
+- O usuário deve poder procurar por um posto através de palavras chaves
 
 ## Épico: realizar checkin
 ![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_posto_selecionado.png)
