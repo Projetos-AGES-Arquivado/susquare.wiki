@@ -34,7 +34,32 @@ Para conferir a quantas andam nossos requisitos, é melhor dar uma olhada na des
 
 E veja abaixo nossas principais telas, que surgiram de discussões em nossos brainstorms, foram rabiscadas no quadro branco, evoluíram para mockups e finalmente receberam um tratamento de design.
 
-<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true" alt="Loader" width=15%"></a>
+<p align="center">
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true" alt="Loader" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png?raw=true" alt="Registrar usuário 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png?raw=true" alt="Registrar usuário 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png?raw=true" alt="Localizar estabelecimento 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png?raw=true" alt="Localizar estabelecimento 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.png?raw=true" alt="Localizar estabelecimento 3" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.png?raw=true" alt="Registrar atendimento 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png?raw=true" alt="Registrar atendimento 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png?raw=true" alt="Registrar atendimento 3" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png?raw=true" alt="Registrar atendimento 4" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png?raw=true" alt="Registrar feedback 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png?raw=true" alt="Registrar feedback 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png?raw=true" alt="Registrar checkout 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png?raw=true" alt="Registrar checkout 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png?raw=true" alt="Avaliar atendimento 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png?raw=true" alt="Avaliar atendimento 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png?raw=true" alt="Avaliar atendimento 3" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png?raw=true" alt="About 1" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png?raw=true" alt="About 2" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png?raw=true" alt="About 3" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png?raw=true" alt="About 4" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png?raw=true" alt="About 5" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png?raw=true" alt="About 6" width=15%"/></a>
+<a href="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png?raw=true"><img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png?raw=true" alt="About 7" width=15%"/></a>
+</p>
 
 Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX.
 
