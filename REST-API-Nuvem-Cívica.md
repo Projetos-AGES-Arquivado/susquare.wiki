@@ -8,8 +8,6 @@ POST /rest/postagens
   "autor": {
     "codPessoa": 1744 // código do usuário na nuvem cívica
   },
-  "codObjetoDestino": 4314902237601, // código do estabelecimento de saúde (codUnidade)
-  "codTipoObjetoDestino": 85,
   "latitude": -30.036588,
   "longitude": -51.209567,
   "tipo": {
@@ -138,32 +136,7 @@ DELETE /postagens/1681
 
 ### Pré-Requisitos
 
-#### Cadastro de um tipo de objeto
-
-```json
-POST /tipos-objeto
-{
-  "descricao": "estabelecimento-favorito",
-  "ownerTabelaObjeto": "susquare",
-  "tabelaObjeto": "estabelecimento"
-}
-```
-
-```json
-GET /tipos-objeto/85
-{
-  "cod": 85,
-  "descricao": "estabelecimento-favorito",
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-objeto/85"
-    }
-  ]
-}
-```
-
-#### Cadastro de um tipo de postagem associada a esse tipo de objeto
+#### Cadastro de um tipo de postagem
 
 ```json
 POST /tipos-postagem
