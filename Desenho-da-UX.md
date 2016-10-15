@@ -85,7 +85,8 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ### Detalhamento
 
-- Usuário sinaliza sua chegada.
+1. Usuário sinaliza sua chegada clicando no botão de checkin.
+2. Quando o usuário clicar neste botão, são coletados os dados de georreferenciamento (GPS) e timestamp.
 
 ## Épico: Registrar atendimento
 
@@ -106,7 +107,7 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ### Detalhamento
 
-1. O aplicativo possuirá uma barra de progresso no estilo timeline para que as etapas realizadas pelo usuário sejam registradas junto com suas timestamps.
+1. O aplicativo possuirá uma barra de progresso no estilo timeline para que as etapas realizadas pelo usuário sejam registradas junto com seus timestamps e dados de georreferenciamento (GPS), para conferência se o usuário está mesmo no estabelecimento.
 2. A primeira etapa da barra de progresso sempre é o checkin no estabelecimento.
 3. O usuário pode selecionar diversas etapas de uma lista de etapas (pré cadastradas no banco de dados) para serem adicionadas à sua barra de progresso.
 4. O usuário pode cancelar qualquer etapa entre o checkin e o checkout da sua barra de progresso, mas não pode remover nem o checkin, nem o checkout.
@@ -116,7 +117,7 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ## Épico: Registrar feedback
 
-![Registrar feedback 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-feedback-01.png)
+![Registrar feedback](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-feedback-01.png)
 
 ### Descrição
 
@@ -134,6 +135,24 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 3. Deve surgir um popup na tela onde ele irá selecionar a categoria de seu elogio/reclamação e escrever.
 4. As categorias do popup de elogio/reclamação devem ser pré-cadastradas. 
 
+## Épico: Registrar checkout
+
+![Registrar checkout](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png)
+
+### Descrição
+
+- Eu, como um paciente ou acompanhante de paciente, quero poder registrar minha saída do estabelecimento de saúde.
+
+### Pré-condições
+
+- Usuário registrado no aplicativo.
+- Usuário realizou checkin em um estabelecimento.
+
+### Detalhamento
+
+1. A qualquer momento durante a visualização da tela de progresso, o usuário pode registrar a saída ("checkout") do estabelecimento.
+2. Quando o usuário clicar neste botão, são coletados os dados de georreferenciamento (GPS) e timestamp.
+
 ## Épico: Avaliar atendimento
 
 ![10-avaliar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_pesquisa.png)
@@ -141,18 +160,20 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ### Descrição
 
+- Eu, como paciente ou acompanhante de paciente, recebo um questionário de avaliação de atendimento.
+
 ### Pré-condições
+
 - Usuário registrado no aplicativo
-- Usuário finalizou um atendimento
-- Usuário aceita avaliar atendimentos (preferências do usuário)
+- Usuário registrou o checkout
 
-### Descrição
-- Eu como usuário do aplicativo recebo uma solicitação de avaliação de atendimento
+### Detalhamento
 
-###Detalhamento
-1. Ao finalizar o atendimento, de acordo com o valor de alguns atributos do atendimento prestado (@TODO: detalhar) e seleciona um questionário de avaliação a ser respondido.
-2. O questionário a ser respondido é recuperado pelo frontend e a primeira pergunta é exibida para mim
-3. Eu respondo a pergunta
-3.1. Algumas perguntas são "pontos de saída": o usuário pode optar por continuar ou encerrar
-3.2. Algumas perguntas são "finais": o usuário responde e encerra o questionário
-4. Caso o usuário chegue à pergunta final ou encerre o questionário antes de finalizar, as respostas são enviadas para o backend
+1. Ao finalizar o atendimento, de acordo com o valor de alguns atributos do atendimento prestado, recebo um questionário de avaliação selecionado pelo aplicativo.
+2. O questionário a ser respondido é recuperado e a primeira pergunta é exibida para mim.
+3. Eu respondo a pergunta:
+    1. Algumas perguntas são "sequenciais": devem ser respondidas uma após a outra.
+    2. Algumas perguntas são "condicionais": de acordo com a respostam, determinam a próxima pergunta.
+    3. Algumas perguntas são "pontos de saída opcionais": o usuário pode optar por continuar ou encerrar o questionário.
+    4. Algumas perguntas são "finais": o usuário responde e encerra o questionário.
+4. Quando o usuário chegua à pergunta final ou encerra o questionário antes da pergunta final as respostas são registradas.
