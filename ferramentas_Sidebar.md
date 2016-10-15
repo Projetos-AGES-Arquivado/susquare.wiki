@@ -26,7 +26,7 @@
 ### Como usar
 ### Como instalar, configurar e testar
 ## Camada de lógica
-### [REST API Núvem Cívica](https://github.com/agespucrs/susquare/wiki/REST-API-Nuvem-C%C3%ADvica)
+### [REST API Nuvem Cívica](https://github.com/agespucrs/susquare/wiki/REST-API-Nuvem-C%C3%ADvica)
 ### [REST API SUSquare](https://github.com/agespucrs/susquare/wiki/REST-API)
 ### [Node.js](https://github.com/agespucrs/susquare/wiki/Node.js)
 ### Como usar
