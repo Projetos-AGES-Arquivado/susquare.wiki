@@ -15,7 +15,7 @@ Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Aleg
 O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2), em parceria com o [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br/). Seu desenvolvimento ocorre na [Agência Experimental de Engenharia de Software - AGES](http://www.ages.pucrs.br/) da [Faculdade de Informática](http://www.pucrs.br/facin/)/[PUCRS](http://www.pucrs.br/).
 
 <p align="center"><a href="http://portoalegre.osbrasil.org.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-observatoriosocial.png?raw=true" alt="Vamos Saúde!" width="30%"/></a></p>
-<p align="center"><a href="http://www.ages.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="30%"/></a></p>
+<p align="center"><a href="http://www.ages.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-ages.png?raw=true" alt="Vamos Saúde!" width="20%"/></a></p>
 <p align="center">
 <a href="http://www.pucrs.br/facin/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>
 <a href="http://www.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>
