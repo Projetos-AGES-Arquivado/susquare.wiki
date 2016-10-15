@@ -36,18 +36,18 @@ Utilizaremos autenticação OAUTH2 provida pela [API Digits do Twitter](https://
 ![Localizar estabelecimento 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png)
 ![Localizar estabelecimento 3](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.png)
 
-- O usuário deve ser capaz localizar os postos mais perto da sua posição atual (GPS) OU através de um ponto de referencia que eu indicar.
-- Os postos devem aparecer destacados no mapa do aplicativo.
-- Quando o usuário clica em um posto através do mapa do aplicativo devem ser exibida a tela de informações e foto do posto.
-- O usuário deve ser capaz de realizar a "entrada" no posto através da tela de informações do posto ou pelo mapa.
-- O aplicativo deve ser capaz de indicar o caminho do ponto de referência (GPS/indicado pelo usuário) até o posto selecionado.
-- Pode ser cancelado
-- Caso o usuário não estiver com o GPS ligado quando abrir o aplicativo deve ser enviado um pop-up pergunta se ele deseja ligar o GPS/indicado (Estilo Google Maps).
-- O usuário deve ser capaz de "favoritar" um posto.
+- O usuário deve ser capaz localizar os estabelecimentos de saúde mais próximos da sua posição atual (GPS) OU através de um ponto de referência (endereço) que ele indicar.
+- Caso o usuário não esteja com o GPS ligado quando abrir o aplicativo, deve ser exibida uma mensagem perguntando se ele deseja ligar o GPS.
+- Deve ser possível procurar por um estabelecimento através de busca por texto livre.
 - Deve ser possível filtrar quais postos devem ser mostrados por diversos critérios: categorias, especialidades, serviços especializados e, futuramente, convênios (SUS, UNIMED etc.) e outros.
-- O usuário deve poder procurar por um posto através de palavras chaves
+- Os estabelecimentos devem aparecer destacados no mapa do aplicativo.
+- Quando o usuário clica em um estabelecimento através do mapa do aplicativo, deve ser exibida a tela de informações com a foto e dados do estabelecimento.
+- O aplicativo deve ser capaz de indicar o caminho do ponto de referência (GPS ou indicado pelo usuário) até o estabelecimento selecionado.
+- O usuário deve ser capaz de "favoritar" um estabelecimento.
+- O usuário deve ser capaz de registrar a entrada ("checkin") no estabelecimento através da tela de informações do posto ou pelo mapa. Isto é importante para a contagem do tempo de espera.
 
 ## Épico: realizar checkin
+
 ![05-realizar-checkin](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_posto_selecionado.png)
 
 ##Épico: Registrar atendimento
