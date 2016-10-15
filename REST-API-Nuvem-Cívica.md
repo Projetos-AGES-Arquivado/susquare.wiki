@@ -124,6 +124,18 @@ GET /postagens/1681/conteudos/1561
 }
 ```
 
+## Exclusão de um favorito
+
+```json
+DELETE /postagens/1681/conteudos/1561
+```
+
+## Exclusão de todos os favoritos
+
+```json
+DELETE /postagens/1681
+```
+
 ### Pré-Requisitos
 
 #### Cadastro de um tipo de objeto
