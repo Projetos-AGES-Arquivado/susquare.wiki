@@ -2,6 +2,7 @@
 ---
 **NOVIDADE**!!! O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)!!!
 ![Desafio de Aplicativos Físicos 2016 do TCU](https://github.com/agespucrs/susquare-front/blob/master/img/logo-desafioappscivicos.png)
+![Tribunal de Contas da União](https://github.com/agespucrs/susquare-front/blob/master/img/logo-tcu.png)
 ---
 # Apresentação
 ## Entenda o que estamos fazendo!
