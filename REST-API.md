@@ -1,4 +1,4 @@
-Inicialmente a REST API do projeto SUSQuare seria criada sobre camada de persistência em esquema lógico relacional implementado no PostgreSQL, a partir de um esquema conceitual ER desenvolvido durante o semestre 2016/1, pela turma 127 da disciplina 46520-04 - Modelagem e Projeto de Banco de Dados.
+Inicialmente a REST API do projeto SUSquare seria criada sobre camada de persistência em esquema lógico relacional implementado no PostgreSQL, a partir de um esquema conceitual ER desenvolvido durante o semestre 2016/1, pela turma 127 da disciplina 46520-04 - Modelagem e Projeto de Banco de Dados.
 
 Posteriormente, quando o time tomou conhecimento da existência do [repositório do Git da REST API do TCU](https://github.com/AppCivicoPlataforma/AppCivico/blob/master/EstabelecimentosAPI.md#especialidades-habilitadas-disponíveis) e do [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU), acabou-se por definir que a REST API operaria como um gateway para a API do TCU e implementaria somente as rotas que tratassem de funcionalidades específicas do SUSquare.
 
