@@ -13,6 +13,7 @@ Leia mais sobre o desafio [aqui](http://portal.tcu.gov.br/desafio-aplicativos-ci
 - [Edital do Concurso](http://portal.tcu.gov.br/lumis/portal/file/fileDownload.jsp?fileId=8A8182A2561DF3F5015695395F263C64)
 - [Cadastro do Vamos Saúde! na Nuvem Cívica](http://mobile-aceite.tcu.gov.br/appCivicoWeb/web/externo/#/login)
 - [REST API dos dados abertos](https://github.com/AppCivicoPlataforma/AppCivico)
+- [Documentação Swagger do Metamodelo](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs)
 - [Documentação Swagger dos dados abertos de saúde](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/mapa-da-saude/v2/api-docs#!)
 
 ## Dados de cadastro do nosso aplicativo
