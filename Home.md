@@ -27,30 +27,31 @@ Além disso, a turma terá um desafio adicional: usar toda sua criatividade para
 ## O que o aplicativo fará?
 
 Hmmm... essa pergunta é difícil! Os requisitos iniciais do projeto estão definidos [aqui](https://github.com/agespucrs/susquare/wiki/Requisitos), mas estão sempre evoluindo, pois, vocês sabem, né... o mundo gira!!! Mas veja algumas telas:
+
 <p align="center">
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png?raw=true" alt="Vamos Saúde!" width="20%"/>
-<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png?raw=true" alt="Vamos Saúde!" width="20%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/loader.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-01.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-02.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-03.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-04.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-05.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-06.png?raw=true" alt="Vamos Saúde!" width="15%"/>
+<img src="https://github.com/agespucrs/susquare-front/blob/master/ux/pages/about-07.png?raw=true" alt="Vamos Saúde!" width="15%"/>
 </p>
 
 Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX.
