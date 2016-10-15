@@ -1,8 +1,10 @@
-# Bem-vindos à wiki do SUSquare!
+# Bem-vindos à wiki do Vamos Saúde!
 
-O Projeto SUSquare nasceu de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software da Faculdade de Informática da PUC-RS.
+![Vamos Saúde!](https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png)
 
-Ele tem continuidade no segundo semestre de 2016, nas disciplinas de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
+O aplicativo Vamos Saúde! nasceu com o nome de SUSquare (nosso atual codinome) de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software do Curso de Bacharelado em Engenharia de Software da [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/).
+
+Ele teve continuidade no segundo semestre de 2016, nas disciplinas de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
 
 Além de cumprir os objetivos da disciplina, a motivação para o desenvolvimento do projeto SUSquare foi a possibilidade de aplicar a tecnologia na melhoria de algum processo de gestão pública, criando canais de comunicação diretos entre o cidadão e o governo, permitindo o controle social da atividade pública.
 
@@ -10,7 +12,7 @@ Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Aleg
 
 ## Quem demandou o projeto?
 
-O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2) do Curso de Bacharelado em Engenharia de Software da [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/), por meio da [AGES](http://www.ages.pucrs.br/), e pelo [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
+O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e Projeto de Banco de Dados (em 2016/1) e Prática na Agência Experimental I e II (em 2016/2) , por meio da [AGES](http://www.ages.pucrs.br/), e pelo [Observatório Social de Porto Alegre](http://portoalegre.osbrasil.org.br).
 
 ## Qual o resultado esperado com o desenvolvimento deste projeto?
 
