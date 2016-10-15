@@ -94,7 +94,6 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 ![Registrar atendimento 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-02.png)
 ![Registrar atendimento 3](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-03.png)
 ![Registrar atendimento 4](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-04.png)
-![Registrar atendimento 5](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/atendimento-05.png)
 
 ### Descrição
 
@@ -117,7 +116,8 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ## Épico: Registrar feedback
 
-![Registrar feedback](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-feedback-01.png)
+![Registrar feedback 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-01.png)
+![Registrar feedback 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/feedback-02.png)
 
 ### Descrição
 
@@ -137,7 +137,8 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ## Épico: Registrar checkout
 
-![Registrar checkout](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png)
+![Registrar checkout 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-01.png)
+![Registrar checkout 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/checkout-02.png)
 
 ### Descrição
 
@@ -155,8 +156,9 @@ Como um paciente ou acompanhante de paciente, desejo registrar minha chegada ("c
 
 ## Épico: Avaliar atendimento
 
-![10-avaliar-atendimento-01](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_pesquisa.png)
-![10-avaliar-atendimento-02](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_pesquisa_abstrato.png)
+![Avaliar atendimento 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-01.png)
+![Avaliar atendimento 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-02.png)
+![Avaliar atendimento 3](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/avaliar-03.png)
 
 ### Descrição
 
