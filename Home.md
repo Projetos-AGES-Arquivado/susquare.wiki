@@ -6,7 +6,7 @@ Ele tem continuidade no segundo semestre de 2016, na disciplina de Prática na A
 
 Além de cumprir os objetivos da disciplina, a motivação para o desenvolvimento do projeto SUSquare foi a possibilidade de aplicar a tecnologia na melhoria de algum processo de gestão pública, criando canais de comunicação diretos entre o cidadão e o governo, permitindo o controle social da atividade pública.
 
-Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Alegre, um aplicativo objetivo é desenvolver um aplicativo que permita ao cidadão avaliar a qualidade do atendimento prestado por estabelecimentos de saúde, além de auxiliá-lo a cuidar de sua saúde.
+Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Alegre, um aplicativo para auxiliar os cidadãos a localizar postos de saúde, serviços de urgência, hospitais e clínicas, entre outros estabelecimentos de saúde, públicos ou privados, de qualquer município do Brasil
 
 ## Quem demandou o projeto?
 
