@@ -12,8 +12,8 @@ Agora, temos telas feitas por um designer muito top! Elas estão disponíveis [a
 
 ## Épico: registrar usuário
 
-![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial.png)
-![01-registrar-usuario](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_inicial_2.png)
+![Registrar usuário 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-01.png)
+![Registrar usuário 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/registrar-usuario-02.png)
 
 - A primeira vez que um usuário se conectar ao aplicativo ele deve realizar o Registro.
 - Para isso:
