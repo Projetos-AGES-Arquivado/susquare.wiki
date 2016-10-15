@@ -1,7 +1,7 @@
 # Bem-vindos à wiki do Vamos Saúde!
 
 <p align="center">
-  <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente-pequeno.png?raw=true" alt="Vamos Saúde!"/>
+  <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" alt="Vamos Saúde!" width="30%"/>
 </p>
 
 O aplicativo Vamos Saúde! nasceu com o nome de SUSquare (nosso atual codinome) de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software do Curso de Bacharelado em Engenharia de Software da [FACIN](http://www.pucrs.br/)/[PUCRS](http://www.pucrs.br/).
