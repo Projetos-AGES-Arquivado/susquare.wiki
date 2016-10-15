@@ -1,10 +1,12 @@
 # Bem-vindos à wiki do SUSquare!
 
-O Projeto SUSquare nasceu no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados e teve continuidade na disciplina de Prática na Agência Experimental II.
+O Projeto SUSquare nasceu de uma forma bastante singela no primeiro semestre de 2016, na disciplina de Modelagem e Projeto de Banco de Dados do Curso de Bacharelado em Engenharia de Software da Faculdade de Informática da PUC-RS.
 
-A motivação para o desenvolvimento do projeto SUSquare é de usar tecnologia para melhorar a gestão pública através da criação de canais de comunicação diretos entre o cidadão e o governo.
+Ele tem continuidade no segundo semestre de 2016, na disciplina de Prática na Agência Experimental II, que tem por objetivo permitir aos alunos vivenciar uma experiência real de desenvolvimento de software, emulando, em alguns aspectos, o ambiente de uma startup.
 
-Seu objetivo é desenvolver um aplicativo que permita ao cidadão avaliar a qualidade do atendimento prestado por estabelecimentos de saúde, além de auxiliá-lo a cuidar de sua saúde.
+Além de cumprir os objetivos da disciplina, a motivação para o desenvolvimento do projeto SUSquare foi a possibilidade de aplicar a tecnologia na melhoria de algum processo de gestão pública, criando canais de comunicação diretos entre o cidadão e o governo, permitindo o controle social da atividade pública.
+
+Para isso, a turma concebeu, juntamente com o Observatório Social de Porto Alegre, um aplicativo objetivo é desenvolver um aplicativo que permita ao cidadão avaliar a qualidade do atendimento prestado por estabelecimentos de saúde, além de auxiliá-lo a cuidar de sua saúde.
 
 ## Quem demandou o projeto?
 
