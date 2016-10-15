@@ -30,8 +30,11 @@ Elas estão [disponíveis online](https://projects.invisionapp.com/share/RM8SVLP
 
 Utilizaremos autenticação OAUTH2 provida pela [API Digits do Twitter](https://get.digits.com/), do Twitter, integrada à autenticação provida pela [REST API da Nuvem Cívica](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs#!/pessoas/autenticarUsingGET) do TCU.
 
-## Épico: localizar posto
-![02-exibir-mapa.png](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa.png) ![03-localizar-posto](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_foco_no_mapa.png) ![04-filtrar-mapa](https://github.com/agespucrs/susquare/blob/master/doc/ux/pages/tela_de_mapa_filtros.png)
+## Épico: localizar estabelecimento
+
+![Localizar estabelecimento 1](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-01.png)
+![Localizar estabelecimento 2](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-02.png)
+![Localizar estabelecimento 3](https://github.com/agespucrs/susquare-front/blob/master/ux/pages/localizar-estabelecimento-03.png)
 
 - O usuário deve ser capaz localizar os postos mais perto da sua posição atual (GPS) OU através de um ponto de referencia que eu indicar.
 - Os postos devem aparecer destacados no mapa do aplicativo.
