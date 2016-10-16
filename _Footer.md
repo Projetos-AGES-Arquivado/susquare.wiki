@@ -1,1 +1,1 @@
-<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" width=50>©2016 AGES/FACIN/PUCRS - Vamos Saúde! Um projeto da AGES/FACIN/PUC-RS e do Observatório Social de Porto Alegre
+<img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" width=50><br />©2016 AGES/FACIN/PUCRS - Vamos Saúde! Um projeto da AGES/FACIN/PUC-RS e do Observatório Social de Porto Alegre
