@@ -24,7 +24,7 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ## [Kanban](https://waffle.io/agespucrs/susquare)
 ## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 # Comunique-se!
-## [Slack](https://susquare.slack.com/messages)
+## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="30"/>[Slack](https://susquare.slack.com/messages)
 ---
 # Conheça nosso time!
 ## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
