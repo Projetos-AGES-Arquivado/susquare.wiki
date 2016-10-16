@@ -40,7 +40,7 @@ Realizar a confirmação e recuperar informações.
 - Response headers:
     - appToken: ??? // token de autorização de acesso para utilização em todas as requisições que requeiram
 
-# Estabelecimentos
+# Localização de estabelecimentos
 
 ## Consulta de estabelecimentos por coordenadas e texto livre
 
@@ -622,11 +622,13 @@ Cadastrar:
 
 ## Criação da postagem de feedback positivo (elogio)
 
-Esta postagem deve estar relacionada à postagem de atendimento.
+- Esta postagem deve estar relacionada à postagem de atendimento.
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
 ## Criação da postagem de feedback negativo (reclamação)
 
-Esta postagem deve estar relacionada à postagem de atendimento.
+- Esta postagem deve estar relacionada à postagem de atendimento.
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
 ## Pré-Requisitos
 
@@ -724,6 +726,8 @@ Esta postagem deve estar relacionada à postagem de atendimento.
 
 ## Registro das respostas a um questionário de avaliação de atendimento em estabelecimento de saúde
 
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
 ## Pré-requisitos
 
 ### Cadastro de questionários de avaliação
@@ -737,6 +741,8 @@ Cadastrar
 # Agendamento de consultas
 
 ## Registro das solicitações de agendamento de consultas
+
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
 ## Pré-requisitos
 
