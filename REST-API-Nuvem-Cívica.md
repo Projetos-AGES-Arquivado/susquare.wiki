@@ -1,15 +1,25 @@
+[Documentação da REST API do Metamodelo da Nuvem Cívica](https://github.com/AppCivicoPlataforma/AppCivico)
+- [Documentação Swagger do Metamodelo](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs)
+- [Documentação Swagger dos dados abertos de saúde](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/mapa-da-saude/v2/api-docs#!)
+
 # Registro de usuário
 
 ## Cadastro de pessoa na Nuvem Cívica
 
 - Endpoint: POST /pessoas
-- Request:
+- Request headers:
+    - Nenhum
+- Request body:
 ```json
 {
 	"nomeUsuario": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383", // sha1 do número do telefone do usuário
 	"email": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br", // idem + @vamossaude.com.br
 	"senha": "???" // senha gerada a partir de algum dado retornado pelo Digits
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 ## Confirmação do telefone na API Digits do Twitter
@@ -23,6 +33,10 @@ Realizar a confirmação e recuperar informações.
     - appIdentifier: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383 // sha1 do número do telefone do usuário
     - email: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br // idem + @vamossaude.com.br
     - senha: ??? // senha gerada a partir de algum dado retornado pelo Digits
+- Request body:
+    - Nenhum
+- Response body:
+    - Nenhum
 - Response headers:
     - appToken: ??? // token de autorização de acesso para utilização em todas as requisições que requeiram
 
@@ -48,7 +62,13 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
   - campos=<lista de campos a retornar>
   - pagina=<pagina>
   - quantidade=<quantidade>
-- Response:
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 [
 	{
@@ -92,8 +112,15 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 ## Consulta de estabelecimentos por código
 
 - Endpoint: GET /estabelecimentos/{codUnidade}
-- Query parameters: não
-- Response:
+- Query parameters:
+    - Nenhum
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 {
 	"codCnes": 2778718,
@@ -132,8 +159,15 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 ## Consulta de profissionais do estabelecimento
 
 - Endpoint: GET /profissionais/unidade/{codUnidade}
-- Query parameters: não
-- Response:
+- Query parameters:
+    - Nenhum
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 [
 	{
@@ -153,8 +187,15 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 ## Consulta de especialidades do estabelecimento
 
 - Endpoint: GET /especialidades/unidade/{codUnidade}
-- Query parameters: não
-- Response:
+- Query parameters:
+    - Nenhum
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 [
 	{
@@ -174,8 +215,15 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 ## Consulta de serviços especializados oferecidos pelo estabelecimento
 
 - Endpoint: GET /servicos/unidade/{codUnidade}
-- Query parameters: não
-- Response:
+- Query parameters:
+    - Nenhum
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 [
 	{
@@ -196,21 +244,30 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
  ]
 ```
 
-# FAVORITOS
+# Favoritos
 
 ## Criação da postagem
 
 - Endpoint: POST /postagens
-- Request:
+- Request headers
+    - appToken: ???
+    - appIdentifier: 348
+- Request body:
 ```json
 {
-  "autor": {
-    "codPessoa": 1744 // código do usuário na nuvem cívica
-  },
-  "tipo": {
-    "codTipoPostagem": 211
-  }
+	"autor":
+	{
+		"codPessoa": 1744 // código do usuário na nuvem cívica
+	},
+	"tipo":
+	{
+		"codTipoPostagem": 211
+	}
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 ## Criação do conteúdo da postagem
@@ -218,24 +275,30 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 No exemplo, definindo 2 favoritos.
 
 - Endpoint: POST /postagens/1694/conteudos
-- Request 1:
+- Request headers:
+    - appToken: ???
+- Request body 1:
 ```json
 {
-  "JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
+	"JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
 }
 ```
 
 - Endpoint: POST /postagens/1681/conteudos
-- Request 2:
+- Request headers:
+    - appToken: ???
+- Request body 2:
 ```json
 {
-  "JSON": "{\"codUnidade\": \"4314902265052\"}" // Hospital Fêmina
+	"JSON": "{\"codUnidade\": \"4314902265052\"}" // Hospital Fêmina
 }
 ```
 
 ## Consulta da postagem
 
 - Endpoint: GET postagens/1694
+- Request headers:
+    - appToken: ???
 - Response:
 ```json
 {
@@ -276,31 +339,12 @@ No exemplo, definindo 2 favoritos.
 }
 ```
 
-## Consulta das postagens recuperando os favoritos de um usuário
-
-```json
-GET /postagens/1681
-{
-  "codPostagem": 1681,
-  "dataHoraPostagem": "2016-10-15T14:32:38BRT",
-  "codAutor": 1744,
-  "conteudos": [],
-  "codObjetoDestino": 4314902237601,
-  "codTipoObjetoDestino": 85,
-  "codTipoPostagem": 211,
-  "latitude": -30.036588,
-  "longitude": -51.209567,
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681"
-    }
-  ]
-}
-```
+## Consulta dos conteúdos da postagem
 
 - Endpoint: GET /postagens/1694/conteudos/1570
-- Response 1:
+- Request headers:
+    - appToken: ???
+- Response body 1:
 ```json
 {
     "codConteudoPost": 1569,
@@ -324,7 +368,9 @@ GET /postagens/1681
 ```
 
 - Endpoint: GET /postagens/1694/conteudos/1570
-- Response 1:
+- Request headers:
+    - appToken: ???
+- Response body 1:
 ```json
 {
     "codConteudoPost": 1570,
@@ -350,17 +396,23 @@ GET /postagens/1681
 ## Exclusão de um favorito
 
 - Endpoint: DELETE /postagens/1694/conteudos/1569
+- Request headers:
+    - appToken: ???
 
 ## Exclusão de todos os favoritos
 
 - Endpoint: DELETE /postagens/1681
+- Request headers:
+    - appToken: ???
 
 ## Pré-Requisitos
 
 ### Cadastro do tipo de postagem
 
 - Endpoint: POST /tipos-postagem
-- Request:
+- Request headers:
+    - appToken: ???
+- Request body:
 ```json
 {
   "codAplicativo": 348,
@@ -370,8 +422,12 @@ GET /postagens/1681
 }
 ```
 
+### Consulta de tipo de postagem
+
 - Endpoint: GET /tipos-postagem/211
-- Response:
+- Request headers:
+    - Nenhum
+- Response body:
 ```json
 {
   "cod": 211,
