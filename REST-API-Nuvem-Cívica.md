@@ -439,6 +439,47 @@ No exemplo, definindo 2 favoritos.
 
 ## Pré-Requisitos
 
+### Cadastro do tipo de objeto pessoa
+
+- Endpoint: POST /tipos-objeto
+- Request headers:
+    - appToken: ???
+- Request body:
+```json
+{
+  "descricao": "pessoa",
+  "ownerTabelaObjeto": "app_civico",
+  "tabelaObjeto": "pessoa"
+}
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+```
+
+### Consulta do tipo de objeto pessoa
+
+- Endpoint: GET /tipos-objeto/87
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
+```json
+{
+  "cod": 87,
+  "descricao": "pessoa",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-objeto/87"
+    }
+  ]
+}
+```
+
 ### Cadastro do tipo de postagem de estabelecimento favorito
 
 - Endpoint: POST /tipos-postagem
@@ -448,7 +489,8 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "codAplicativo": 348,
-  "descricao": "estabelecimento-favorito",
+  "codTipoObjetoDestino": 87,
+  "descricao": "estabelecimento de saúde favorito",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
 }
 - Response headers:
@@ -459,21 +501,25 @@ No exemplo, definindo 2 favoritos.
 
 ### Consulta de tipo de postagem
 
-- Endpoint: GET /tipos-postagem/211
+- Endpoint: GET /tipos-postagem/220
 - Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
     - Nenhum
 - Response body:
 ```json
 {
-  "cod": 211,
-  "descricao": "estabelecimento-favorito",
+  "cod": 220,
+  "descricao": "estabelecimento de saúde favorito",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}",
-  "dataHoraCriacao": "2016-10-15T14:26:18BRT",
-  "codTipoObjetoDestino": 85,
+  "dataHoraCriacao": "2016-10-16T03:10:45BRST",
+  "codTipoObjetoDestino": 87,
   "links": [
     {
       "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/211"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/220"
     },
     {
       "rel": "aplicativo",
@@ -495,6 +541,28 @@ No exemplo, definindo 2 favoritos.
 
 ## Pré-Requisitos
 
+### Consulta de tipo de objeto estabelecimento de saúde
+
+- Endpoint: GET /tipos-objeto/100
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
+```json
+{
+  "cod": 100,
+  "descricao": "Estabelecimento de saúde",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-objeto/100"
+    }
+  ]
+}
+
 ### Cadastro do tipo de postagem de atendimento
 
 - Endpoint: POST /tipos-postagem
@@ -504,8 +572,67 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "codAplicativo": 348,
-  "descricao": "atendimento",
+  "codTipoObjetoDestino": 100,
+  "descricao": "atendimento em estabelecimento de saúde",
   "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}"
+}
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+```
+
+### Consulta de tipo de postagem
+
+- Endpoint: GET /tipos-postagem/221
+- Request headers:
+    - Nenhum
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
+```json
+{
+  "cod": 221,
+  "descricao": "atendimento em estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-16T03:12:09BRST",
+  "codTipoObjetoDestino": 100,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/221"
+    },
+    {
+      "rel": "aplicativo",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+    }
+  ]
+}
+```
+
+### Cadastro de Etapas de atendimentos
+
+# Feedbacks
+
+## Criação da postagem de feedback positivo (elogio)
+
+## Criação da postagem de feedback negativo (reclamação)
+
+## Pré-Requisitos
+
+### Cadastro do tipo de postagem de feedback positivo
+
+- Endpoint: POST /tipos-postagem
+- Request headers:
+    - appToken: ???
+- Request body:
+```json
+{
+  "codAplicativo": 348,
+  "descricao": "feedback-positivo",
+  "textoFormatoJson": "Armazena os feedbacks positivos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
 }
 - Response headers:
     - Location: URI do objeto criado
@@ -537,5 +664,4 @@ No exemplo, definindo 2 favoritos.
   ]
 }
 ```
-
 
