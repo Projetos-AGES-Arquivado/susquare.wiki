@@ -1,82 +1,245 @@
-## Marcação de um estabelecimento favorito
+# AUTENTICAÇÃO
 
-### Criação da postagem
+# ESTABELECIMENTOS
 
+## Consulta de estabelecimentos por coordenadas
+
+- Endpoint: GET /estabelecimentos/latitude/{latitude}/longitude/{longitude}/raio/{raio}
+- Query parameters:
+  - texto=<text> // Campo a ser utilizado para busca textual livre em cima dos dados contidos na descrição completa do estabelecimento, como por exemplo: especialidades, serviços e profissionais.
+  - categoria=<categoria> // Campo utilizado para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
+  - campos=<lista de campos a retornar>
+  - pagina=<pagina>
+  - quantidade=<quantidade>
+- Response:
 ```json
-POST /rest/postagens
+[
+	{
+		"codCnes": 2778718,
+		"codUnidade": "4314902778718",
+		"codIbge": 431490,
+		"cnpj": "00000000000000",
+		"nomeFantasia": "HPS",
+		"natureza": "Administração Direta da Saúde",
+		"tipoUnidade": "PRONTO SOCORRO",
+		"esferaAdministrativa": "Municipal",
+		"vinculoSus": "Sim",
+		"retencao": "Unidade Pública",
+		"fluxoClientela": "Atendimento de demanda espontânea e referenciada",
+		"origemGeografica": "CNES_GEO",
+		"temAtendimentoUrgencia": "Sim",
+		"temAtendimentoAmbulatorial": "Sim",
+		"temCentroCirurgico": "Sim",
+		"temObstetra": "Não",
+		"temNeoNatal": "Não",
+		"temDialise": "Não",
+		"descricaoCompleta": "HPS  ADMINISTRACAO DIRETA DA SAUDE (MS,SES e SMS) TERAPIA NUTRICIONAL QUEIMADOS UNIDADE TERAPIA INTENSIVA TERAPIA NUTRICIONAL TRANSPLANTES UNIDADE TERAPIA INTENSIVA UNIDADE TERAPIA INTENSIVA TRANSPLANTES QUEIMADOS TRANSPLANTES TRAUMATO-ORTOPEDIA VIDEOCIRURGIAS   DIAGNOSTICA EXAMES IMUNOHEMATOLOGICOS OPM QUEIMADOS  FISIOTERAPEUTICANEUROLOGIA  FISIOTERAPEUTICA QUEIMADOS ENTERAL  PARENTERAL  PSICOSSOCIAL DOACAO CAPTACAO ORGAOS TECIDOS FARMACIA HOSPITALAR ENTERAL DO APARELHO DIGESTIVO EXAMES MICROBIOLOGICOS EXAMES HORMONAIS EXAME  ELETROCARDIOGRAFICO DO APARELHO RESPIRATORIO  DOENCAS DAS VIAS AEREAS INFERIORES  UROANALISE MEDICINA TRANSFUSIONAL  FISIOTERAPEUTICA CARDIOVASCULARES PNEUMOFUNCI  CIRURGICOAPARELHO VISAO  FISIOTERAPEUTICA OFTALMOLOGIA CIRURGICA  FISIOTERAPEUTICA ALTERACOES ONCOLOGICAS  QUEIMADOS  OPM ODONTOLOGIA TOMOGRAFIA COMPUTADORIZADA FISTULA ARTERIOVENOSA COM ENXERTO  CIRURGIA BUCOMAXILOFACIAL  FISIOTERAPEUTICA NAS DISFUNCOES MUSCULO ESQUELET EXAMES COPROLOGICOS  TRAUMATOLOGIA ORTOPEDIA URGENCIA EXAMES SOROLOGICOS IMUNOLOGICOS EXAMES BIOQUIMICOS FISTULA ARTERIOVENOSA SEM ENXERTO EXAMES TOXICOLOGICOS MONITORIZACAO TERAPEUTICA  CLINICOAPARELHO VISAO ULTRASONOGRAFIA OFTALMOLOGIA RADIOLOGIA ABORDAGEM  FUMANTE   HEMOTERAPIA ENTERAL  PARENTERAL HEMOTERAPIA EXAMES HEMATOLOGICOS HEMOSTASIA    MEDICO NEUROLOGISTA  MEDICO EM RADIOLOGIA E DIAGNOSTICO POR IMAGEM  MEDICO DO TRABALHO  MEDICO INFECTOLOGISTA  CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL  MEDICO CARDIOLOGISTA  ENFERMEIRO  MEDICO CLINICO  MEDICO FISIATRA  MEDICO NEUROCIRURGIAO  MEDICO EM ENDOSCOPIA  002231 ENFERMEIRO DE TERAPIA INTENSIVA  MEDICO OFTALMOLOGISTA  MEDICO HEMOTERAPEUTA  MEDICO EM CIRURGIA VASCULAR  MEDICO CIRURGIAO CARDIOVASCULAR  MEDICO OTORRINOLARINGOLOGISTA  FISIOTERAPEUTA GERAL  MEDICO ORTOPEDISTA E TRAUMATOLOGISTA  FISIOTERAPEUTA OSTEOPATA  FARMACEUTICO  MEDICO PEDIATRA  MEDICO ANESTESIOLOGISTA  MEDICO EM MEDICINA INTENSIVA  MEDICO NEFROLOGISTA  NUTRICIONISTA  MEDICO PSIQUIATRA  MEDICO CIRURGIAO PLASTICO  MEDICO PNEUMOLOGISTA  FARMACEUTICO ANALISTA CLINICO  MEDICO CIRURGIAO GERAL  ",
+		"tipoUnidadeCnes": "PRONTO SOCORRO GERAL",
+		"categoriaUnidade": "URGÊNCIA",
+		"logradouro": "LARGO THEODORO HERLTZ",
+		"numero": "S/N",
+		"bairro": "BOM FIM",
+		"cidade": "PORTO ALEGRE",
+		"uf": "RS",
+		"cep": "90040194",
+		"turnoAtendimento": "Atendimento contínuo de 24 horas/ dia (plantão: inclui sábados, domingos e feriados).",
+		"lat": -30.0277,
+		"long": -51.22873
+	},
+	{
+		...
+	}
+]
+```
+
+## Consulta de estabelecimentos por código
+
+- Endpoint: GET /estabelecimentos/{codUnidade}
+- Query parameters: não
+- Response:
+```json
+{
+	"codCnes": 2778718,
+	"codUnidade": "4314902778718",
+	"codIbge": 431490,
+	"cnpj": "00000000000000",
+	"nomeFantasia": "HPS",
+	"natureza": "Administração Direta da Saúde",
+	"tipoUnidade": "PRONTO SOCORRO",
+	"esferaAdministrativa": "Municipal",
+	"vinculoSus": "Sim",
+	"retencao": "Unidade Pública",
+	"fluxoClientela": "Atendimento de demanda espontânea e referenciada",
+	"origemGeografica": "CNES_GEO",
+	"temAtendimentoUrgencia": "Sim",
+	"temAtendimentoAmbulatorial": "Sim",
+	"temCentroCirurgico": "Sim",
+	"temObstetra": "Não",
+	"temNeoNatal": "Não",
+	"temDialise": "Não",
+	"descricaoCompleta": "HPS  ADMINISTRACAO DIRETA DA SAUDE (MS,SES e SMS) TERAPIA NUTRICIONAL QUEIMADOS UNIDADE TERAPIA INTENSIVA TERAPIA NUTRICIONAL TRANSPLANTES UNIDADE TERAPIA INTENSIVA UNIDADE TERAPIA INTENSIVA TRANSPLANTES QUEIMADOS TRANSPLANTES TRAUMATO-ORTOPEDIA VIDEOCIRURGIAS   DIAGNOSTICA EXAMES IMUNOHEMATOLOGICOS OPM QUEIMADOS  FISIOTERAPEUTICANEUROLOGIA  FISIOTERAPEUTICA QUEIMADOS ENTERAL  PARENTERAL  PSICOSSOCIAL DOACAO CAPTACAO ORGAOS TECIDOS FARMACIA HOSPITALAR ENTERAL DO APARELHO DIGESTIVO EXAMES MICROBIOLOGICOS EXAMES HORMONAIS EXAME  ELETROCARDIOGRAFICO DO APARELHO RESPIRATORIO  DOENCAS DAS VIAS AEREAS INFERIORES  UROANALISE MEDICINA TRANSFUSIONAL  FISIOTERAPEUTICA CARDIOVASCULARES PNEUMOFUNCI  CIRURGICOAPARELHO VISAO  FISIOTERAPEUTICA OFTALMOLOGIA CIRURGICA  FISIOTERAPEUTICA ALTERACOES ONCOLOGICAS  QUEIMADOS  OPM ODONTOLOGIA TOMOGRAFIA COMPUTADORIZADA FISTULA ARTERIOVENOSA COM ENXERTO  CIRURGIA BUCOMAXILOFACIAL  FISIOTERAPEUTICA NAS DISFUNCOES MUSCULO ESQUELET EXAMES COPROLOGICOS  TRAUMATOLOGIA ORTOPEDIA URGENCIA EXAMES SOROLOGICOS IMUNOLOGICOS EXAMES BIOQUIMICOS FISTULA ARTERIOVENOSA SEM ENXERTO EXAMES TOXICOLOGICOS MONITORIZACAO TERAPEUTICA  CLINICOAPARELHO VISAO ULTRASONOGRAFIA OFTALMOLOGIA RADIOLOGIA ABORDAGEM  FUMANTE   HEMOTERAPIA ENTERAL  PARENTERAL HEMOTERAPIA EXAMES HEMATOLOGICOS HEMOSTASIA    MEDICO NEUROLOGISTA  MEDICO EM RADIOLOGIA E DIAGNOSTICO POR IMAGEM  MEDICO DO TRABALHO  MEDICO INFECTOLOGISTA  CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL  MEDICO CARDIOLOGISTA  ENFERMEIRO  MEDICO CLINICO  MEDICO FISIATRA  MEDICO NEUROCIRURGIAO  MEDICO EM ENDOSCOPIA  002231 ENFERMEIRO DE TERAPIA INTENSIVA  MEDICO OFTALMOLOGISTA  MEDICO HEMOTERAPEUTA  MEDICO EM CIRURGIA VASCULAR  MEDICO CIRURGIAO CARDIOVASCULAR  MEDICO OTORRINOLARINGOLOGISTA  FISIOTERAPEUTA GERAL  MEDICO ORTOPEDISTA E TRAUMATOLOGISTA  FISIOTERAPEUTA OSTEOPATA  FARMACEUTICO  MEDICO PEDIATRA  MEDICO ANESTESIOLOGISTA  MEDICO EM MEDICINA INTENSIVA  MEDICO NEFROLOGISTA  NUTRICIONISTA  MEDICO PSIQUIATRA  MEDICO CIRURGIAO PLASTICO  MEDICO PNEUMOLOGISTA  FARMACEUTICO ANALISTA CLINICO  MEDICO CIRURGIAO GERAL  ",
+	"tipoUnidadeCnes": "PRONTO SOCORRO GERAL",
+	"categoriaUnidade": "URGÊNCIA",
+	"logradouro": "LARGO THEODORO HERLTZ",
+	"numero": "S/N",
+	"bairro": "BOM FIM",
+	"cidade": "PORTO ALEGRE",
+	"uf": "RS",
+	"cep": "90040194",
+	"turnoAtendimento": "Atendimento contínuo de 24 horas/ dia (plantão: inclui sábados, domingos e feriados).",
+	"lat": -30.0277,
+	"long": -51.22873
+}
+```
+
+## Consulta de profissionais do estabelecimento
+
+- Endpoint: GET /profissionais/unidade/{codUnidade}
+- Query parameters: não
+- Response:
+```json
+[
+	{
+		"descricaoAtividadeProfissional": "MEDICO ANESTESIOLOGISTA ",
+		"quantidadeProfissionais": 24
+	},
+	{
+		"descricaoAtividadeProfissional": "MEDICO CARDIOLOGISTA ",
+		"quantidadeProfissionais": 13
+	},
+	{
+		...
+	}
+]
+```
+
+## Consulta de especialidades do estabelecimento
+
+- Endpoint: GET /especialidades/unidade/{codUnidade}
+- Query parameters: não
+- Response:
+```json
+[
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - MEDIA COMPLEXIDADE"
+	},
+	{
+		"descricaoHabilitacao": "QUEIMADOS",
+		"descricaoGrupo": "CENTRO DE REFERENCIA EM ASSISTENCIA A QUEIMADOS - ALTA COMPLEXIDADE"
+	},
+	{
+		...
+	}
+]
+```
+
+## Consulta de serviços especializados oferecidos pelo estabelecimento
+
+- Endpoint: GET /servicos/unidade/{codUnidade}
+- Query parameters: não
+- Response:
+```json
+[
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA SEM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "CIRURGIA VASCULAR",
+		"descricao": "FISTULA ARTERIOVENOSA COM ENXERTO"
+	},
+	{
+		"descricaoClassificacaoServico": "SERVICO DE ATENCAO EM SAUDE BUCAL",
+		"descricao": "CIRURGIA BUCOMAXILOFACIAL"
+	},
+	{
+		...
+	}
+ ]
+```
+
+# FAVORITOS
+
+## Criação da postagem
+
+- Endpoint: POST /postagens
+- Request:
+```json
 {
   "autor": {
     "codPessoa": 1744 // código do usuário na nuvem cívica
   },
-  "latitude": -30.036588,
-  "longitude": -51.209567,
   "tipo": {
     "codTipoPostagem": 211
   }
 }
 ```
 
-```json
-GET postagens/1681
-{
-  "codPostagem": 1681,
-  "dataHoraPostagem": "2016-10-15T14:32:38BRT",
-  "codAutor": 1744,
-  "conteudos": [],
-  "codObjetoDestino": 4314902237601,
-  "codTipoObjetoDestino": 85,
-  "codTipoPostagem": 211,
-  "latitude": -30.036588,
-  "longitude": -51.209567,
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681"
-    }
-  ]
-}
-```
+## Criação do conteúdo da postagem
 
-### Criação do conteúdo da postagem
+No exemplo, definindo 2 favoritos.
 
+- Endpoint: POST /postagens/1694/conteudos
+- Request 1:
 ```json
-POST /postagens/1681/conteudos
 {
   "JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
 }
 ```
 
+- Endpoint: POST /postagens/1681/conteudos
+- Request 2:
 ```json
-POST /postagens/1681/conteudos
 {
   "JSON": "{\"codUnidade\": \"4314902265052\"}" // Hospital Fêmina
 }
 ```
 
+## Consulta da postagem
+
+- Endpoint: GET postagens/1694
+- Response:
 ```json
-GET /conteudos/1561
 {
-  "codConteudoPost": 1561,
-  "postagem": {
-    "codPostagem": 1681,
+    "codPostagem": 1694,
+    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
+    "codAutor": 1744,
+    "conteudos": [
+        {
+            "codConteudoPostagem": 1569,
+            "links": [
+                {
+                    "rel": "detalhe",
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+                }
+            ]
+        },
+        {
+            "codConteudoPostagem": 1570,
+            "links": [
+                {
+                    "rel": "detalhe",
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1570"
+                }
+            ]
+        }
+    ],
+    "codObjetoDestino": 4314902237601,
+    "codTipoObjetoDestino": 85,
+    "codTipoPostagem": 211,
+    "latitude": -30.036588,
+    "longitude": -51.209567,
     "links": [
-      {
-        "rel": "self",
-        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681"
-      }
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+        }
     ]
-  },
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681/conteudos/1561"
-    }
-  ],
-  "JSON": "{\"codUnidade\": \"4314902237601\"}"
 }
 ```
 
-### Consulta das postagens recuperando os favoritos de um usuário
+## Consulta das postagens recuperando os favoritos de um usuário
 
 ```json
 GET /postagens/1681
@@ -99,47 +262,69 @@ GET /postagens/1681
 }
 ```
 
+- Endpoint: GET /postagens/1694/conteudos/1570
+- Response 1:
 ```json
-GET /postagens/1681/conteudos/1561
 {
-  "codConteudoPost": 1561,
-  "postagem": {
-    "codPostagem": 1681,
+    "codConteudoPost": 1569,
+    "postagem": {
+        "codPostagem": 1694,
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+            }
+        ]
+    },
     "links": [
-      {
-        "rel": "self",
-        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681"
-      }
-    ]
-  },
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1681/conteudos/1561"
-    }
-  ],
-  "JSON": "{\"codUnidade\": \"4314902237601\"}"
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+        }
+    ],
+    "JSON": "{\"codUnidade\": \"4314902237601\"}"
+}
+```
+
+- Endpoint: GET /postagens/1694/conteudos/1570
+- Response 1:
+```json
+{
+    "codConteudoPost": 1570,
+    "postagem": {
+        "codPostagem": 1694,
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+            }
+        ]
+    },
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1570"
+        }
+    ],
+    "JSON": "{\"codUnidade\": \"4314902265052\"}"
 }
 ```
 
 ## Exclusão de um favorito
 
-```json
-DELETE /postagens/1681/conteudos/1561
-```
+- Endpoint: DELETE /postagens/1694/conteudos/1569
 
 ## Exclusão de todos os favoritos
 
+- Endpoint: DELETE /postagens/1681
+
+## Pré-Requisitos
+
+### Cadastro do tipo de postagem
+
+- Endpoint: POST /tipos-postagem
+- Request:
 ```json
-DELETE /postagens/1681
-```
-
-### Pré-Requisitos
-
-#### Cadastro de um tipo de postagem
-
-```json
-POST /tipos-postagem
 {
   "codAplicativo": 348,
   "codTipoObjetoDestino": 85,
@@ -148,8 +333,9 @@ POST /tipos-postagem
 }
 ```
 
+- Endpoint: GET /tipos-postagem/211
+- Response:
 ```json
-GET /tipos-postagem
 {
   "cod": 211,
   "descricao": "estabelecimento-favorito",
