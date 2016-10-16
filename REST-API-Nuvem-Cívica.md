@@ -6,9 +6,9 @@
 - Request:
 ```json
 {
-  "nomeUsuario": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383", // sha1 do número do telefone do usuário
-  "email": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br", // idem + @vamossaude.com.br
-  "senha": "???" // senha gerada a partir de algum dado retornado pelo Digits
+	"nomeUsuario": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383", // sha1 do número do telefone do usuário
+	"email": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br", // idem + @vamossaude.com.br
+	"senha": "???" // senha gerada a partir de algum dado retornado pelo Digits
 }
 ```
 
@@ -18,7 +18,7 @@ Realizar a confirmação e recuperar informações.
 
 # Autenticação de acesso
 
-- Endpoint: 
+- Endpoint: GET /pessoas/autenticar
 - Request headers:
     - appIdentifier: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383 // sha1 do número do telefone do usuário
     - email: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br // idem + @vamossaude.com.br
