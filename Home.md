@@ -90,17 +90,15 @@ Nossos meetings ocorrem todas as quartas e sextas-feiras, nas aulas da disciplin
 
 Mas como todos somos 100% pilhados, acabamos nos reunindo em muitas outras oportunidades para fazermos o Vamos Saúde! se tornar uma realidade. Veja abaixo alguns registros desses meetings!
 
-Data | Imagem | Descrição
---- | --- | ---
-15/10/2016 | <img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-video-01.png?raw=true" width="100"/>(https://www.facebook.com/eduardo.h.p.arruda/videos/10205545349073344/) | Vídeo da 3a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-08/10/2016] | img | (https://www.facebook.com/eduardo.h.p.arruda/videos/10205499063796241/) - Vídeo da 2a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-
-
-- [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205455914077525/) - Vídeo com resultados da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-- [01/10/2016](https://www.facebook.com/cassiowt/posts/1211972432193438?pnref=story) - Pizza na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-- [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205454389479411/) - Vídeo da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-- [01/10/2016](https://www.facebook.com/engenhariadesoftware.pucrs/posts/1172209799525359?pnref=story) - Visita dos calouros e de suas famílias a AGES durante nossa Hackatona, após café da manhã na FACIN
-- [01/10/2016](https://www.facebook.com/photo.php?fbid=1211837998873548&set=a.234171143306910.61281.100001420779882) - Time do projeto SUSquare em pleno coding na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+Quando? | Dá para ver? | O que rolou?
+:---:|:---:| ---
+15/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-01.png?raw=true" width="100"/>](https://www.facebook.com/eduardo.h.p.arruda/videos/10205545349073344/) | Vídeo da 3a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+08/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-08-01.png?raw=true" width="100"/>](https://www.facebook.com/eduardo.h.p.arruda/videos/10205499063796241/) | Vídeo da 2a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+01/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-05.png?raw=true" width="100"/>](https://www.facebook.com/eduardo.h.p.arruda/videos/10205455914077525/) | Vídeo com resultados da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+01/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-04.png?raw=true" width="100"/>](https://www.facebook.com/cassiowt/posts/1211972432193438?pnref=story) | Pizza na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+01/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-03.png?raw=true" width="100"/>](https://www.facebook.com/eduardo.h.p.arruda/videos/10205454389479411/) | Vídeo da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+01/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-02.png?raw=true" width="100"/>](https://www.facebook.com/engenhariadesoftware.pucrs/posts/1172209799525359?pnref=story) | Visita dos calouros e de suas famílias a AGES durante nossa Hackatona, após café da manhã na FACIN
+01/10/2016 | [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-01.png?raw=true" width="100"/>](https://www.facebook.com/photo.php?fbid=1211837998873548&set=a.234171143306910.61281.100001420779882) | Time do projeto SUSquare em pleno coding na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
 
 Outros estão registrados [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
 
