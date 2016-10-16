@@ -49,8 +49,8 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ---
 # Ferramentas auxiliares
 ## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-github.png?raw=true" width="30"/>&nbsp;[Git](https://github.com/agespucrs/susquare/wiki/Git)
-### Guia de principais comandos
-### Como configurar
+### [Referência de comandos](https://git-scm.com/docs)
+### [Download Git Bash](https://git-scm.com/downloads)
 ## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;[Waffle](https://waffle.io/agespucrs/susquare)
 ### Como usar
 ### Como integrar com o Github
