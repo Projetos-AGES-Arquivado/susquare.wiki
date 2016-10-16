@@ -614,11 +614,19 @@ No exemplo, definindo 2 favoritos.
 
 ### Cadastro de Etapas de atendimentos
 
+Cadastrar:
+- Tipo de objeto: etapa de atendimento em estabelecimento de saúde
+- Tipo de postagem: etapa de atendimento em estabelecimento de saúde
+
 # Feedbacks
 
 ## Criação da postagem de feedback positivo (elogio)
 
+Esta postagem deve estar relacionada à postagem de atendimento.
+
 ## Criação da postagem de feedback negativo (reclamação)
+
+Esta postagem deve estar relacionada à postagem de atendimento.
 
 ## Pré-Requisitos
 
@@ -641,7 +649,7 @@ No exemplo, definindo 2 favoritos.
     - Nenhum
 ```
 
-### Consulta de tipo de postagem
+### Consulta de tipo de postagem de feedback positivo
 
 - Endpoint: GET /tipos-postagem/218
 - Request headers:
@@ -686,7 +694,7 @@ No exemplo, definindo 2 favoritos.
     - Nenhum
 ```
 
-### Consulta de tipo de postagem
+### Consulta de tipo de postagem de feedback negativo
 
 - Endpoint: GET /tipos-postagem/218
 - Request headers:
@@ -712,3 +720,49 @@ No exemplo, definindo 2 favoritos.
 }
 ```
 
+# Avaliações de atendimentos
+
+## Registro das respostas a um questionário de avaliação de atendimento em estabelecimento de saúde
+
+## Pré-requisitos
+
+### Cadastro de questionários de avaliação
+
+Cadastrar
+- Tipo de objeto: questionário de avaliação de atendimento em estabelecimento de saúde
+- Tipo de postagem: questionário de avaliação de atendimento em estabelecimento de saúde
+- Postagem: questionário de avaliação de atendimento em estabelecimento de saúde
+- Conteúdos de postagens: perguntas do questionário 
+
+# Agendamento de consultas
+
+## Registro das solicitações de agendamento de consultas
+
+## Pré-requisitos
+
+### Cadastro de horários disponíveis para agendamento de consultas
+
+- Estas postagens estarão a cargo dos gestores dos estabelecimentos.
+- Os horários podem estar relacionados às especialidades.
+
+Cadastrar
+- Tipo de objeto: 100 - estabelecimento de saúde
+- Tipo de postagem: horários disponíveis para agendamento de consulta
+- Postagem: horários disponíveis para agendamento de consulta por especialidade
+- Conteúdos de postagens: horários disponíveis para agendamento de consulta naquela especialidade
+
+### Cadastro de solicitações de agendamento de consultas
+
+Cadastrar
+- Tipo de objeto: 100 - estabelecimento de saúde
+- Tipo de postagem: solicitação de agendamento de consulta em estabelecimento de saúde
+- Postagem: solicitação de agendamento de consulta em estabelecimento de saúde
+- Conteúdos de postagens: solicitação de agendamento de consulta em estabelecimento de saúde
+
+### Cadastro de resposta a solicitações de agendamento de consultas
+
+Cadastrar
+- Tipo de objeto: 100 - estabelecimento de saúde
+- Tipo de postagem: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
+- Postagem: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
+- Conteúdos de postagens: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
