@@ -76,12 +76,15 @@ Entenda um pouco mais o nosso [processo de desenvolvimento](https://github.com/a
 Embora as tarefas do nosso cronograma mudem bastante, já que reagimos MUITO rapidamente à mudança, temos um deadline bem definido: 02/12/2016!!! Veja nosso [cronograma de projeto](https://github.com/agespucrs/susquare/wiki/Cronograma-do-projeto).
 
 E acompanhe nosso progresso:
+
 <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;[Waffle](https://waffle.io/agespucrs/susquare): o nosso scrum board (somos 100% digitais!!!)
+
 <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-github.png?raw=true" width="30"/>&nbsp;[GitHub](https://github.com/agespucrs/susquare/): o hospedeiro do nosso repositório (dã).
 
 Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model/) para o git. Esse [link](https://gist.github.com/jbenet/ee6c9ac48068889b0912) mostra um pouco mais sobre esse modelo. Qualquer dúvida sobre isso contatar, os mitos Marcus Kuquert ou Gabriel Machado.
 
 E nossa comunicação acontece via:
+
 <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>&nbsp;[Slack](https://susquare.slack.com/messages): um cliente de chat multiplataforma integrado com o GitHub.
 
 ## Meetings
