@@ -28,9 +28,20 @@ Realizar a confirmação e recuperar informações.
 
 # Estabelecimentos
 
-## Consulta de estabelecimentos por coordenadas
+## Consulta de estabelecimentos por coordenadas e texto livre
 
-- Endpoint: GET /estabelecimentos/latitude/{latitude}/longitude/{longitude}/raio/{raio}
+Esta consulta será a utilizada para todas as recuperações de estabelecimentos, incluindo:
+- Consulta pelo path:
+    - Consulta por coordenadas, incluindo latitude, longitude e raio no path
+- Consulta no campo "texto" na query string:
+    - Consulta por texto livre
+    - Consulta por especialidades
+    - Consulta por outras tags
+- Consulta no campo "categoria" na query string:
+    - Consulta por categoria
+Todos esses critérios serão aplicados sobre o campo de busca por texto livre "texto" na query string.
+
+- Endpoint: GET /estabelecimentos/latitude/{latitude}/longitude/{longitude}/raio/{raio}?texto="<query string>
 - Query parameters:
   - texto=<text> // Campo a ser utilizado para busca textual livre em cima dos dados contidos na descrição completa do estabelecimento, como por exemplo: especialidades, serviços e profissionais.
   - categoria=<categoria> // Campo utilizado para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
