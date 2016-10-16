@@ -1,1 +1,1 @@
-Viva Saúde! - Um projeto da AGES/FACIN/PUC-RS e do Observatório Social de Porto Alegre
+©2016 AGES/FACIN/PUCRS - Vamos Saúde! Um projeto da AGES/FACIN/PUC-RS e do Observatório Social de Porto Alegre
