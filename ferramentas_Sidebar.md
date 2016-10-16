@@ -13,20 +13,21 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 # Apresentação
 ## Entenda o que estamos fazendo!
 ### [Requisitos funcionais iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
-### Requisitos não funcionais
 ### [Épicos e desenho da UX](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX)
 # Releases
-## [Release v0.1](https://github.com/agespucrs/susquare/wiki/Releases)
-## [Release v0.2](https://github.com/agespucrs/susquare/wiki/Releases)
-## Conheça nosso time!
-### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
-## Comunique-se!
-### [Slack](https://susquare.slack.com/messages) (link externo)
-## Acompanhe o projeto!
-### [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
-### [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
-### [Kanban](https://waffle.io/agespucrs/susquare) (link externo)
-### [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
+## [Release v0.1](https://github.com/agespucrs/susquare/wiki/Release-v0.1)
+## [Release v0.2](https://github.com/agespucrs/susquare/wiki/Release-v0.2)
+---
+# Acompanhe o projeto!
+## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
+## [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
+## [Kanban](https://waffle.io/agespucrs/susquare) (link externo)
+## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
+# Comunique-se!
+## [Slack](https://susquare.slack.com/messages) (link externo)
+---
+# Conheça nosso time!
+## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 ---
 # Arquitetura do projeto
 ## Desenho da arquitetura
