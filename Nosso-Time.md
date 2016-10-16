@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" alt="Vamos Saúde!" width="30%"/></p>
+<p align="center"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-vamosaude-completo-transparente.png?raw=true" alt="Vamos Saúde!" width="40%"/></p>
 
 <p align="center"><b><span style="color:DarkGray">Desenvolvedores</span></b></p>
 <p align="center">Carlos Henrique Arype Ilha</p>
@@ -73,7 +73,7 @@
 <p align="center">André Farias Botelho</p>
 <p align="center">Matheus Mello Vaccaro</p>
 
-<p align="center"><a href="http://www.pucrs.br/facin/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="FACIN" width="30%"/></a><br />Faculdade de Informática</p>
+<p align="center"><a href="http://www.pucrs.br/facin/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="FACIN" width="20%"/></a><br />Faculdade de Informática</p>
 
 <p align="center"><b><span style="color:DarkGray">Diretor</span></b></p>
 <p align="center">Prof. Dr. Fernando Luís Dotti</p>
@@ -99,4 +99,4 @@
 <p align="center"><b><span style="color:DarkGray">Coordenador do Programa de Pós-Graduação em Ciência da Computação</span></b></p>
 <p align="center">Prof. Dr. Luiz Gustavo Leão Fernandes</p>
 
-<p align="center"><a href="http://www.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="PUC-RS" width="30%"/></a></p>
+<p align="center"><a href="http://www.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="PUC-RS" width="20%"/></a></p>
