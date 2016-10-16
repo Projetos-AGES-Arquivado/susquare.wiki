@@ -1,1 +1,1 @@
-SUSquare - Um projeto da AGES
+Viva Saúde! - Um projeto da AGES/FACIN/PUC-RS e do Observatório Social de Porto Alegre
