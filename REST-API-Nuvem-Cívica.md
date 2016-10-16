@@ -448,7 +448,6 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "codAplicativo": 348,
-  "codTipoObjetoDestino": 85,
   "descricao": "estabelecimento-favorito",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
 }
@@ -496,7 +495,7 @@ No exemplo, definindo 2 favoritos.
 
 ## Pré-Requisitos
 
-### Cadastro do tipo de postagem de estabelecimento favorito
+### Cadastro do tipo de postagem de atendimento
 
 - Endpoint: POST /tipos-postagem
 - Request headers:
@@ -505,12 +504,38 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "codAplicativo": 348,
-  "codTipoObjetoDestino": 85,
-  "descricao": "estabelecimento-favorito",
-  "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
+  "descricao": "atendimento",
+  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}"
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 ### Consulta de tipo de postagem
+
+- Endpoint: GET /tipos-postagem/218
+- Request headers:
+    - Nenhum
+- Response body:
+```json
+{
+  "cod": 218,
+  "descricao": "atendimento",
+  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-16T02:48:14BRST",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/218"
+    },
+    {
+      "rel": "aplicativo",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+    }
+  ]
+}
+```
 
 
