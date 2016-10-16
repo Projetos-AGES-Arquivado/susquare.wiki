@@ -21,10 +21,10 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 # Acompanhe o projeto!
 ## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
 ## [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
-## [Kanban](https://waffle.io/agespucrs/susquare) (link externo)
+## [Kanban](https://waffle.io/agespucrs/susquare)
 ## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 # Comunique-se!
-## [Slack](https://susquare.slack.com/messages) (link externo)
+## [Slack](https://susquare.slack.com/messages)
 ---
 # Conheça nosso time!
 ## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
@@ -51,7 +51,7 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ## [Git](https://github.com/agespucrs/susquare/wiki/Git)
 ### Guia de principais comandos
 ### Como configurar
-## [Waffle](https://waffle.io/agespucrs/susquare) (link externo)
+## [Waffle](https://waffle.io/agespucrs/susquare)
 ### Como usar
 ### Como integrar com o Github
 ## [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
