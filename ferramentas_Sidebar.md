@@ -15,7 +15,9 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ### [Requisitos funcionais iniciais](https://github.com/agespucrs/susquare/wiki/Requisitos)
 ### Requisitos não funcionais
 ### [Épicos e desenho da UX](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX)
-### [Releases](https://github.com/agespucrs/susquare/wiki/Releases)
+# Releases
+## [Release v0.1](https://github.com/agespucrs/susquare/wiki/Releases)
+## [Release v0.2](https://github.com/agespucrs/susquare/wiki/Releases)
 ## Conheça nosso time!
 ### [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
 ## Comunique-se!
