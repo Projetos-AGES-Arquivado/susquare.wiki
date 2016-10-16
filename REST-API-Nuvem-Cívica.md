@@ -480,7 +480,7 @@ No exemplo, definindo 2 favoritos.
 }
 ```
 
-### Cadastro do tipo de postagem de estabelecimento favorito
+### Cadastro do tipo de postagem de estabelecimento de saúde favorito
 
 - Endpoint: POST /tipos-postagem
 - Request headers:
@@ -499,7 +499,7 @@ No exemplo, definindo 2 favoritos.
     - Nenhum
 ```
 
-### Consulta de tipo de postagem
+### Consulta de tipo de postagem de estabelecimento de saúde favorito
 
 - Endpoint: GET /tipos-postagem/220
 - Request headers:
@@ -512,7 +512,7 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "cod": 220,
-  "descricao": "estabelecimento de saúde favorito",
+  "descricao": "estabelecimentos de saúde favoritos",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}",
   "dataHoraCriacao": "2016-10-16T03:10:45BRST",
   "codTipoObjetoDestino": 87,
@@ -563,7 +563,7 @@ No exemplo, definindo 2 favoritos.
   ]
 }
 
-### Cadastro do tipo de postagem de atendimento
+### Cadastro do tipo de postagem de atendimento em estabelecimento de saúde
 
 - Endpoint: POST /tipos-postagem
 - Request headers:
@@ -582,7 +582,7 @@ No exemplo, definindo 2 favoritos.
     - Nenhum
 ```
 
-### Consulta de tipo de postagem
+### Consulta de tipo de postagem de atendimento em estabelecimento de saúde
 
 - Endpoint: GET /tipos-postagem/221
 - Request headers:
@@ -631,7 +631,8 @@ No exemplo, definindo 2 favoritos.
 ```json
 {
   "codAplicativo": 348,
-  "descricao": "feedback-positivo",
+  "codTipoObjetoDestino": 100,
+  "descricao": "feedback positivo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks positivos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
 }
 - Response headers:
@@ -648,14 +649,60 @@ No exemplo, definindo 2 favoritos.
 - Response body:
 ```json
 {
-  "cod": 218,
-  "descricao": "atendimento",
-  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}",
-  "dataHoraCriacao": "2016-10-16T02:48:14BRST",
+  "cod": 222,
+  "descricao": "feedback positivo para estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os feedbacks positivos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-16T03:15:38BRST",
+  "codTipoObjetoDestino": 100,
   "links": [
     {
       "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/218"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/222"
+    },
+    {
+      "rel": "aplicativo",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+    }
+  ]
+}
+```
+
+### Cadastro do tipo de postagem de feedback negativo
+
+- Endpoint: POST /tipos-postagem
+- Request headers:
+    - appToken: ???
+- Request body:
+```json
+{
+  "codAplicativo": 348,
+  "codTipoObjetoDestino": 100,
+  "descricao": "feedback negativo para estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
+}
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+```
+
+### Consulta de tipo de postagem
+
+- Endpoint: GET /tipos-postagem/218
+- Request headers:
+    - Nenhum
+- Response body:
+```json
+{
+  "cod": 223,
+  "descricao": "feedback negativo para estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-16T03:17:31BRST",
+  "codTipoObjetoDestino": 100,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/223"
     },
     {
       "rel": "aplicativo",
