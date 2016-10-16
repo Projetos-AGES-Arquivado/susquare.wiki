@@ -90,8 +90,12 @@ Nossos meetings ocorrem todas as quartas e sextas-feiras, nas aulas da disciplin
 
 Mas como todos somos 100% pilhados, acabamos nos reunindo em muitas outras oportunidades para fazermos o Vamos Saúde! se tornar uma realidade. Veja abaixo alguns registros desses meetings!
 
-- [<img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-video-01.png?raw=true" width="100"/>15/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205545349073344/) - Vídeo da 3a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
-- [08/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205499063796241/) - Vídeo da 2a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+Data | Imagem | Descrição
+--- | --- | ---
+15/10/2016 | <img src="https://github.com/agespucrs/susquare/blob/master/doc/meetings/2016-10-15-video-01.png?raw=true" width="100"/>(https://www.facebook.com/eduardo.h.p.arruda/videos/10205545349073344/) | Vídeo da 3a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+08/10/2016] | img | (https://www.facebook.com/eduardo.h.p.arruda/videos/10205499063796241/) - Vídeo da 2a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+
+
 - [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205455914077525/) - Vídeo com resultados da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
 - [01/10/2016](https://www.facebook.com/cassiowt/posts/1211972432193438?pnref=story) - Pizza na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
 - [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205454389479411/) - Vídeo da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
