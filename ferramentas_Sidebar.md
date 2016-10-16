@@ -48,7 +48,7 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ### Como instalar, configurar e testar
 ---
 # Ferramentas auxiliares
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-git.png?raw=true" width="30"/>&nbsp;[Git](https://github.com/agespucrs/susquare/wiki/Git)
+## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-github.png?raw=true" width="30"/>&nbsp;[Git](https://github.com/agespucrs/susquare/wiki/Git)
 ### Guia de principais comandos
 ### Como configurar
 ## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;[Waffle](https://waffle.io/agespucrs/susquare)
