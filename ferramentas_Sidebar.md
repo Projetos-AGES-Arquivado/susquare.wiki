@@ -21,7 +21,7 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 # Acompanhe o projeto!
 ## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
 ## [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="20"/>[Kanban](https://waffle.io/agespucrs/susquare)
+## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>[Kanban](https://waffle.io/agespucrs/susquare)
 ## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 # Comunique-se!
 ## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>[Slack](https://susquare.slack.com/messages)
