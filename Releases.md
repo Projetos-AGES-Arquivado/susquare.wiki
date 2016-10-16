@@ -1,11 +1,17 @@
 # v.0.1 (MVP) - 08/10/2016
 - Splashscreen (logotipo estático)
-- Tela de registro de usuário (com SMS simulado)
-- Tela de localização de estabelecimento (mapa e lista separados)
+- Registrar usuário
+- Localizar estabelecimento
   - Mapa
-  - Lista de proximidade
+  - Lista com proximidade
   - Pesquisa textual
 - Detalhes do estabelecimento (com fotos *placeholder*)
-- Sobre
+- About
 
-v.0.2 - TBD
+# v.0.2 - 17/10/2016
+- Marcar estabelecimentos favoritos
+- Registrar checkin
+- Registrar etapas do atendimento
+- Registrar checkout
+- Realizar avaliação
+- Agendar consulta
