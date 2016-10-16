@@ -1,6 +1,32 @@
-# AUTENTICAÇÃO
+# Registro de usuário
 
-# ESTABELECIMENTOS
+## Cadastro de pessoa na Nuvem Cívica
+
+- Endpoint: POST /pessoas
+- Request:
+```json
+{
+  "nomeUsuario": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383", // sha1 do número do telefone do usuário
+  "email": "0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br", // idem + @vamossaude.com.br
+  "senha": "???" // senha gerada a partir de algum dado retornado pelo Digits
+}
+```
+
+## Confirmação do telefone na API Digits do Twitter
+
+Realizar a confirmação e recuperar informações.
+
+# Autenticação de acesso
+
+- Endpoint: 
+- Request headers:
+    - appIdentifier: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383 // sha1 do número do telefone do usuário
+    - email: 0e99e77ab5a265bbcbed6df555cebdb92fa8e383@vamossaude.com.br // idem + @vamossaude.com.br
+    - senha: ??? // senha gerada a partir de algum dado retornado pelo Digits
+- Response headers:
+    - appToken: ??? // token de autorização de acesso para utilização em todas as requisições que requeiram
+
+# Estabelecimentos
 
 ## Consulta de estabelecimentos por coordenadas
 
