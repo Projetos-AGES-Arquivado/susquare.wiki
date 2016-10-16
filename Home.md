@@ -20,14 +20,6 @@ O projeto foi concebido em parceria pelos alunos das disciplinas de Modelagem e 
 <a href="http://www.pucrs.br/facin/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-facin.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>&nbsp;&nbsp;<a href="http://www.pucrs.br/"><img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-pucrs.png?raw=true" alt="Vamos Saúde!" width="10%"/></a>
 </p>
 
-## Qual o resultado esperado com o desenvolvimento deste projeto?
-
-Além de produzir uma ferramenta útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software, ou seja, processos e tecnologias atualmente utilizados por empresas de Tecnologia da Informação realmente inovadoras.
-
-Baseada em tecnologia de computação na nuvem, a arquitetura do projeto SUSquare contempla uma API baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
-
-Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido. O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
-
 ## O que o aplicativo fará?
 
 Hmmm... essa pergunta é difícil!
@@ -69,7 +61,15 @@ E veja abaixo nossas principais telas, que surgiram de discussões em nossos bra
 
 Na nossa Sprint#5 detalhamos [épicos](https://github.com/agespucrs/susquare/wiki/Desenho-da-UX) a partir da análise e projeto da UX.
 
-# Entenda como estamos tocando o projeto
+## Qual o resultado esperado com o desenvolvimento deste projeto?
+
+Além de produzir uma ferramenta útil para sociedade, o projeto permitirá aos alunos trabalhar com o que há de mais moderno em desenvolvimento de software, ou seja, processos e tecnologias atualmente utilizados por empresas de Tecnologia da Informação realmente inovadoras.
+
+Baseada em tecnologia de computação na nuvem, a arquitetura do projeto SUSquare contempla uma API baseada em RESTful services, banco de dados NoSQL, desenvolvimento mobile multi-plataforma com interface responsiva e tecnologia de georreferenciamento.
+
+Além disso, a turma terá um desafio adicional: usar toda sua criatividade para desenvolver um chatbot capaz de “conversar” com o cidadão e saber como ele se sente em relação ao atendimento recebido. O uso de chatbots não chega a ser uma novidade na computação, mas a aplicação de modernas técnicas de inteligência artificial os torna uma forte tendência, já que têm a capacidade de “humanizar” nossa relação com a tecnologia.
+
+## Entenda como estamos tocando o projeto
 
 Entenda um pouco mais o nosso [processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-Desenvolvimento) de software.
 
@@ -84,9 +84,21 @@ Vamos ~~tentar~~ seguir o [successful-git-branching-model](http://nvie.com/posts
 E nossa comunicação acontece via:
 - [Slack](https://susquare.slack.com/messages): um cliente de chat multiplataforma integrado com o GitHub.
 
-# Meetings
+## Meetings
 
-Nossas meetings estão registradas [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
+Nossos meetings ocorrem todas as quartas e sextas-feiras, nas aulas da disciplina de Prática na Agência Experimental II, com o professor Eduardo Arruda e o Arquiteto de Software Cássio André Wailer Trindade.
+
+Mas como todos somos 100% pilhados, acabamos nos reunindo em muitas outras oportunidades para fazermos o Vamos Saúde! se tornar uma realidade. Veja abaixo alguns registros desses meetings!
+
+- [15/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205545349073344/) - Vídeo da 3a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+- [08/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205499063796241/) - Vídeo da 2a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+- [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205455914077525/) - Vídeo com resultados da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+- [01/10/2016](https://www.facebook.com/cassiowt/posts/1211972432193438?pnref=story) - Pizza na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+- [01/10/2016](https://www.facebook.com/eduardo.h.p.arruda/videos/10205454389479411/) - Vídeo da 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+- [01/10/2016](https://www.facebook.com/engenhariadesoftware.pucrs/posts/1172209799525359?pnref=story) - Visita dos calouros e de suas famílias a AGES durante nossa Hackatona, após café da manhã na FACIN
+- [01/10/2016](https://www.facebook.com/photo.php?fbid=1211837998873548&set=a.234171143306910.61281.100001420779882) - Time do projeto SUSquare em pleno coding na 1a etapa da Hackatona do projeto SUSquare / Vamos Saúde!
+
+Outros estão registrados [aqui](https://github.com/agespucrs/susquare/wiki/Meetings).
 
 # Tecnologias que estamos usando
 
