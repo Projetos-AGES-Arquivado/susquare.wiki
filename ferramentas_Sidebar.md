@@ -1,6 +1,7 @@
 # [Home](https://github.com/agespucrs/susquare/wiki)
 ---
 **NOVIDADE!!!**
+
 O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplicativos Cívicos do TCU](https://github.com/agespucrs/susquare/wiki/Desafio-de-Aplicativos-C%C3%ADvicos-do-TCU)!!!
 
 <p align="center">
