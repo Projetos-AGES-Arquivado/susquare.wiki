@@ -1,4 +1,4 @@
-[Documentação da REST API do Metamodelo da Nuvem Cívica](https://github.com/AppCivicoPlataforma/AppCivico)
+- [Documentação da REST API do Metamodelo da Nuvem Cívica](https://github.com/AppCivicoPlataforma/AppCivico)
 - [Documentação Swagger do Metamodelo](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs)
 - [Documentação Swagger dos dados abertos de saúde](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/mapa-da-saude/v2/api-docs#!)
 
@@ -282,6 +282,10 @@ No exemplo, definindo 2 favoritos.
 {
 	"JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 - Endpoint: POST /postagens/1681/conteudos
@@ -292,6 +296,10 @@ No exemplo, definindo 2 favoritos.
 {
 	"JSON": "{\"codUnidade\": \"4314902265052\"}" // Hospital Fêmina
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 ## Consulta da postagem
@@ -299,7 +307,11 @@ No exemplo, definindo 2 favoritos.
 - Endpoint: GET postagens/1694
 - Request headers:
     - appToken: ???
-- Response:
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
 ```json
 {
     "codPostagem": 1694,
@@ -344,6 +356,10 @@ No exemplo, definindo 2 favoritos.
 - Endpoint: GET /postagens/1694/conteudos/1570
 - Request headers:
     - appToken: ???
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
 - Response body 1:
 ```json
 {
@@ -370,6 +386,10 @@ No exemplo, definindo 2 favoritos.
 - Endpoint: GET /postagens/1694/conteudos/1570
 - Request headers:
     - appToken: ???
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
 - Response body 1:
 ```json
 {
@@ -398,16 +418,28 @@ No exemplo, definindo 2 favoritos.
 - Endpoint: DELETE /postagens/1694/conteudos/1569
 - Request headers:
     - appToken: ???
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
+    - Nenhum
 
 ## Exclusão de todos os favoritos
 
 - Endpoint: DELETE /postagens/1681
 - Request headers:
     - appToken: ???
+- Request body:
+    - Nenhum
+- Response headers:
+    - Nenhum
+- Response body:
+    - Nenhum
 
 ## Pré-Requisitos
 
-### Cadastro do tipo de postagem
+### Cadastro do tipo de postagem de estabelecimento favorito
 
 - Endpoint: POST /tipos-postagem
 - Request headers:
@@ -420,6 +452,10 @@ No exemplo, definindo 2 favoritos.
   "descricao": "estabelecimento-favorito",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
 }
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
 ```
 
 ### Consulta de tipo de postagem
@@ -447,3 +483,34 @@ No exemplo, definindo 2 favoritos.
   ]
 }
 ```
+
+# Atendimentos
+
+## Criação da postagem de atendimento
+
+## Criação do conteúdo da postagem de checkin
+
+## Criação do conteúdo da postagem de etapa
+
+## Criação do conteúdo da postagem de checkout
+
+## Pré-Requisitos
+
+### Cadastro do tipo de postagem de estabelecimento favorito
+
+- Endpoint: POST /tipos-postagem
+- Request headers:
+    - appToken: ???
+- Request body:
+```json
+{
+  "codAplicativo": 348,
+  "codTipoObjetoDestino": 85,
+  "descricao": "estabelecimento-favorito",
+  "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
+}
+```
+
+### Consulta de tipo de postagem
+
+
