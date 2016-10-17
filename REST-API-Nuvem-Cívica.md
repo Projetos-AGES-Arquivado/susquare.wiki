@@ -7,6 +7,10 @@ URL do Mapa-da-saúde: http://mobile-aceite.tcu.gov.br/mapa-da-saude/rest/
 
 # Registro de usuário
 
+## Confirmação do telefone na API Digits do Twitter
+
+Realizar a confirmação e recuperar informações.
+
 ## Cadastro de pessoa na Nuvem Cívica
 
 - Endpoint: POST /pessoas
@@ -24,10 +28,6 @@ URL do Mapa-da-saúde: http://mobile-aceite.tcu.gov.br/mapa-da-saude/rest/
 - Response body:
     - Nenhum
 ```
-
-## Confirmação do telefone na API Digits do Twitter
-
-Realizar a confirmação e recuperar informações.
 
 # Autenticação de acesso
 
