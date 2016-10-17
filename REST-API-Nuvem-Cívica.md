@@ -305,9 +305,9 @@ No exemplo, definindo 2 favoritos.
     - Nenhum
 ```
 
-## Consulta da postagem
+## Consulta da postagem dos favoritos contendo os ids dos favoritos
 
-- Endpoint: GET postagens/1694
+- Endpoint: GET postagens?codAplicativo=348&codAutor=2087&codTiposPostagem=220
 - Request headers:
     - appToken: ???
 - Request body:
@@ -317,46 +317,42 @@ No exemplo, definindo 2 favoritos.
 - Response body:
 ```json
 {
-    "codPostagem": 1694,
-    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
+    "codPostagem": 2087,
+    "dataHoraPostagem": "2016-10-17T19:00:55BRST",
     "codAutor": 1744,
     "conteudos": [
         {
-            "codConteudoPostagem": 1569,
+            "codConteudoPostagem": 1928,
             "links": [
                 {
                     "rel": "detalhe",
-                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087/conteudos/1928"
                 }
             ]
         },
         {
-            "codConteudoPostagem": 1570,
+            "codConteudoPostagem": 1934,
             "links": [
                 {
                     "rel": "detalhe",
-                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1570"
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087/conteudos/1934"
                 }
             ]
         }
     ],
-    "codObjetoDestino": 4314902237601,
-    "codTipoObjetoDestino": 85,
-    "codTipoPostagem": 211,
-    "latitude": -30.036588,
-    "longitude": -51.209567,
+    "codTipoPostagem": 220,
     "links": [
         {
             "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087"
         }
     ]
 }
 ```
 
-## Consulta dos conteúdos da postagem
+## Consulta dos conteúdos da postagem contendo os ids dos favoritos
 
-- Endpoint: GET /postagens/1694/conteudos/1570
+- Endpoint: GET /postagens/2087/conteudos/1928
 - Request headers:
     - appToken: ???
 - Request body:
@@ -366,27 +362,27 @@ No exemplo, definindo 2 favoritos.
 - Response body 1:
 ```json
 {
-    "codConteudoPost": 1569,
-    "postagem": {
-        "codPostagem": 1694,
-        "links": [
-            {
-                "rel": "self",
-                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
-            }
-        ]
-    },
+  "codConteudoPost": 1928,
+  "postagem": {
+    "codPostagem": 2087,
     "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
-        }
-    ],
-    "JSON": "{\"codUnidade\": \"4314902237601\"}"
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087/conteudos/1928"
+    }
+  ],
+  "JSON": "{\"codUnidade\": \"4314902265052\"}"
 }
 ```
 
-- Endpoint: GET /postagens/1694/conteudos/1570
+- Endpoint: GET /postagens/2087/conteudos/1934
 - Request headers:
     - appToken: ???
 - Request body:
@@ -396,20 +392,20 @@ No exemplo, definindo 2 favoritos.
 - Response body 1:
 ```json
 {
-    "codConteudoPost": 1570,
+    "codConteudoPost": 1934,
     "postagem": {
-        "codPostagem": 1694,
+        "codPostagem": 2087,
         "links": [
             {
                 "rel": "self",
-                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087"
             }
         ]
     },
     "links": [
         {
             "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1570"
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/2087/conteudos/1934"
         }
     ],
     "JSON": "{\"codUnidade\": \"4314902265052\"}"
@@ -418,7 +414,7 @@ No exemplo, definindo 2 favoritos.
 
 ## Exclusão de um favorito
 
-- Endpoint: DELETE /postagens/1694/conteudos/1569
+- Endpoint: DELETE /postagens/2087/conteudos/1934
 - Request headers:
     - appToken: ???
 - Request body:
@@ -430,7 +426,7 @@ No exemplo, definindo 2 favoritos.
 
 ## Exclusão de todos os favoritos
 
-- Endpoint: DELETE /postagens/1681
+- Endpoint: DELETE /postagens/2087
 - Request headers:
     - appToken: ???
 - Request body:
