@@ -264,7 +264,7 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
 	},
 	"tipo":
 	{
-		"codTipoPostagem": 211
+		"codTipoPostagem": 220
 	}
 }
 - Response headers:
