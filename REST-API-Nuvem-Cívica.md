@@ -625,6 +625,114 @@ Cadastrar:
 
 ## Criação da postagem de feedback positivo (elogio)
 
+Endpoint: POST /postagens
+Request headers
+appToken: ???
+appIdentifier: 348
+Request body:
+```json
+{
+    "autor":
+    {
+        "codPessoa": 1744
+    },
+    "tipo":
+    {
+        "codTipoPostagem": 222
+    }
+}
+```
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+
+Criação do conteúdo da postagem de elogio
+
+Endpoint: POST /postagens/???/conteudos
+Request headers:
+appToken: ???
+Request body:
+```json
+{
+    "JSON": "{\"comentario\": \"Excelente posto de saúde! Parabéns\",\"timestampComentario\": "2016-10-17 18:45:00"}"
+}
+```
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+
+Endpoint: GET postagens/???
+Request headers:
+appToken: ???
+Request body:
+Nenhum
+Response headers:
+Nenhum
+Response body:
+```json
+{
+    "codPostagem": 1694,
+    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
+    "codAutor": 1744,
+    "conteudos": [
+        {
+            "codConteudoPostagem": 1569,
+            "links": [
+                {
+                    "rel": "detalhe",
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+                }
+            ]
+        }
+    ],
+    "codObjetoDestino": 4314902237601,
+    "codTipoObjetoDestino": 85,
+    "codTipoPostagem": 211,
+    "latitude": -30.036588,
+    "longitude": -51.209567,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+        }
+    ]
+}
+```
+
+Consulta dos conteúdos da postagem
+
+Endpoint: GET /postagens/???/conteudos/???
+Request headers:
+appToken: ???
+Request body:
+Nenhum
+Response headers:
+Nenhum
+Response body:
+```json
+{
+    "codConteudoPost": 1569,
+    "postagem": {
+        "codPostagem": 1694,
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+            }
+        ]
+    },
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+        }
+    ],
+    "JSON": "{\"codUnidade\": \"4314902237601\"}"
+}
+```
+
 - Esta postagem deve estar relacionada à postagem de atendimento.
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
