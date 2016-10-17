@@ -561,7 +561,7 @@ No exemplo, definindo 2 favoritos.
     }
   ]
 }
-
+```
 ### Cadastro do tipo de postagem de atendimento em estabelecimento de saúde
 
 - Endpoint: POST /tipos-postagem
@@ -575,11 +575,11 @@ No exemplo, definindo 2 favoritos.
   "descricao": "atendimento em estabelecimento de saúde",
   "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}"
 }
+```
 - Response headers:
     - Location: URI do objeto criado
 - Response body:
     - Nenhum
-```
 
 ### Consulta de tipo de postagem de atendimento em estabelecimento de saúde
 
@@ -828,11 +828,11 @@ Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Reques
   "descricao": "feedback positivo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks positivos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
 }
+```
 - Response headers:
     - Location: URI do objeto criado
 - Response body:
     - Nenhum
-```
 
 ### Consulta de tipo de postagem de feedback positivo
 
@@ -873,11 +873,11 @@ Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Reques
   "descricao": "feedback negativo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
 }
+```
 - Response headers:
     - Location: URI do objeto criado
 - Response body:
     - Nenhum
-```
 
 ### Consulta de tipo de postagem de feedback negativo
 
