@@ -2,8 +2,7 @@
 - [Documentação Swagger do Metamodelo](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/appCivicoRS/v2/api-docs)
 - [Documentação Swagger dos dados abertos de saúde](http://mobile-aceite.tcu.gov.br/appCivicoRS/swagger/index.html?url=/mapa-da-saude/v2/api-docs#!)
 
-URL do Metamodelo: http://mobile-aceite.tcu.gov.br/appCivicoRS/rest
-
+URL do Metamodelo: http://mobile-aceite.tcu.gov.br/appCivicoRS/rest  
 URL do Mapa-da-saúde: http://mobile-aceite.tcu.gov.br/mapa-da-saude/rest/
 
 # Registro de usuário
