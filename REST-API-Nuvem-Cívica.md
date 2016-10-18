@@ -620,8 +620,11 @@ Cadastrar:
 # Feedbacks
 
 ## Criação da postagem de feedback negativo (reclamação)
-///////////////semi-placeholder
-Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier: 348 Request body:
+///////////////arrumar formatação de request
+
+Endpoint: POST /postagens/conteudos
+ Request headers appToken: ??? appIdentifier: 348
+ Request body:
 ```json
 {
   "conteudo": {
@@ -651,7 +654,10 @@ Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier:
 * Response body:
     * Nenhum
 
-Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+Endpoint: GET postagens/??? Request headers: appToken: ???
+Request body: Nenhum
+Response headers: Nenhum 
+Response body:
 ```json
 {
     "codPostagem": ????????????,
@@ -682,7 +688,11 @@ Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum 
 }
 ```
 Consulta dos conteúdos da postagem
-Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+Endpoint: GET /postagens/???/conteudos/??? 
+Request headers: appToken: ???
+Request body: Nenhum 
+Response headers: Nenhum 
+Response body:
 ```json
 {
     "codConteudoPost": ???????????????,
@@ -704,7 +714,7 @@ Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Reques
     "JSON": "{\"codUnidade\": \"4314902237601\"}"
 }
 ```
-//////////////fim semi-placeholder
+
 
 - Esta postagem deve estar relacionada à postagem de atendimento.
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
