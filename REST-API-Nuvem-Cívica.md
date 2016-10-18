@@ -619,6 +619,91 @@ Cadastrar:
 
 # Feedbacks
 
+## Criação da postagem de feedback negativo (reclamação)
+///////////////semi-placeholder
+Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier: 348 Request body:
+{
+  "conteudo": {
+    "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui da próxima vez que tiver infarto.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": 1744
+    },
+    "codGrupoDestino": 0,
+    "codObjetoDestino": 0, ///////////algum atendimento?
+    "codPessoaDestino": 0,
+    "codTipoObjetoDestino": 0, //////////cod atendimentos???????
+    "latitude": 0,
+    "longitude": 0,
+    "postagemRelacionada": {
+      "codPostagem": 0???????//alguma de atendimentos
+    },
+    "tipo": {
+      "codTipoPostagem": 233
+    }
+  }
+}
+* Response headers:
+    * Location: URI do objeto criado
+* Response body:
+    * Nenhum
+
+Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+{
+    "codPostagem": ????????????,
+    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
+    "codAutor": 1744,
+    "conteudos": [
+        {
+            "codConteudoPostagem": ??????????,
+            "links": [
+                {
+                    "rel": "detalhe",
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+                }
+            ]
+        }
+    ],
+    "codObjetoDestino": 4314902237601,
+    "codTipoObjetoDestino": 85,
+    "codTipoPostagem": 223,
+    "latitude": -30.036588,
+    "longitude": -51.209567,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????”
+        }
+    ]
+}
+Consulta dos conteúdos da postagem
+Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+{
+    "codConteudoPost": ???????????????,
+    "postagem": {
+        "codPostagem": ?????????????,
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????????”
+            }
+        ]
+    },
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/??????????/conteudos/?????????”
+        }
+    ],
+    "JSON": "{\"codUnidade\": \"4314902237601\"}"
+}
+
+//////////////fim semi-placeholder
+
+- Esta postagem deve estar relacionada à postagem de atendimento.
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
 ## Criação da postagem de feedback positivo (elogio)
 ////////////////////////semi-placeholder, adaptar para post postagens/conteudo
 Endpoint: POST /postagens
@@ -732,90 +817,6 @@ Response body:
 - Esta postagem deve estar relacionada à postagem de atendimento.
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
-## Criação da postagem de feedback negativo (reclamação)
-///////////////semi-placeholder
-Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier: 348 Request body:
-{
-  "conteudo": {
-    "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui da próxima vez que tiver infarto.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
-  },
-  "postagem": {
-    "autor": {
-      "codPessoa": 1744
-    },
-    "codGrupoDestino": 0,
-    "codObjetoDestino": 0, ///////////algum atendimento?
-    "codPessoaDestino": 0,
-    "codTipoObjetoDestino": 0, //////////cod atendimentos???????
-    "latitude": 0,
-    "longitude": 0,
-    "postagemRelacionada": {
-      "codPostagem": 0???????//alguma de atendimentos
-    },
-    "tipo": {
-      "codTipoPostagem": 233
-    }
-  }
-}
-* Response headers:
-    * Location: URI do objeto criado
-* Response body:
-    * Nenhum
-
-Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
-{
-    "codPostagem": ????????????,
-    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
-    "codAutor": 1744,
-    "conteudos": [
-        {
-            "codConteudoPostagem": ??????????,
-            "links": [
-                {
-                    "rel": "detalhe",
-                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
-                }
-            ]
-        }
-    ],
-    "codObjetoDestino": 4314902237601,
-    "codTipoObjetoDestino": 85,
-    "codTipoPostagem": 223,
-    "latitude": -30.036588,
-    "longitude": -51.209567,
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????”
-        }
-    ]
-}
-Consulta dos conteúdos da postagem
-Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
-{
-    "codConteudoPost": ???????????????,
-    "postagem": {
-        "codPostagem": ?????????????,
-        "links": [
-            {
-                "rel": "self",
-                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????????”
-            }
-        ]
-    },
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/??????????/conteudos/?????????”
-        }
-    ],
-    "JSON": "{\"codUnidade\": \"4314902237601\"}"
-}
-
-//////////////fim semi-placeholder
-
-- Esta postagem deve estar relacionada à postagem de atendimento.
-- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
 ## Pré-Requisitos
 
