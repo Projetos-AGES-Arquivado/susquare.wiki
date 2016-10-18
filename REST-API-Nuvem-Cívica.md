@@ -622,26 +622,21 @@ Cadastrar:
 ## Criação da postagem de feedback negativo (reclamação)
 ///////////////arrumar formatação de request
 
+Criação da postagem de feedback negativo com conteúdo inicial 
 Endpoint: POST /postagens/conteudos
  Request headers appToken: ??? appIdentifier: 348
  Request body:
 ```json
 {
   "conteudo": {
-    "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui da próxima vez que tiver infarto.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
+    "JSON": "{\"comentario\": \”Posto de saúde extremamente ruim. Espero não morrer aqui da próxima vez que tiver infarto (vai acontecer daqui 23 dias).\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
   },
   "postagem": {
     "autor": {
       "codPessoa": 1744
     },
-    "codGrupoDestino": 0,
-    "codObjetoDestino": 0, ///////////algum atendimento?
-    "codPessoaDestino": 0,
-    "codTipoObjetoDestino": 0, //////////cod atendimentos???????
-    "latitude": 0,
-    "longitude": 0,
     "postagemRelacionada": {
-      "codPostagem": 0???????//alguma de atendimentos
+      "codPostagem": ??? //alguma de atendimentos
     },
     "tipo": {
       "codTipoPostagem": 233
@@ -660,12 +655,12 @@ Response headers: Nenhum
 Response body:
 ```json
 {
-    "codPostagem": ????????????,
+    "codPostagem": ???,
     "dataHoraPostagem": "2016-10-15T15:06:32BRT",
     "codAutor": 1744,
     "conteudos": [
         {
-            "codConteudoPostagem": ??????????,
+            "codConteudoPostagem": ???,
             "links": [
                 {
                     "rel": "detalhe",
@@ -695,9 +690,9 @@ Response headers: Nenhum
 Response body:
 ```json
 {
-    "codConteudoPost": ???????????????,
+    "codConteudoPost": ???,
     "postagem": {
-        "codPostagem": ?????????????,
+        "codPostagem": ???,
         "links": [
             {
                 "rel": "self",
@@ -720,44 +715,35 @@ Response body:
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
 
 ## Criação da postagem de feedback positivo (elogio)
-////////////////////////semi-placeholder, adaptar para post postagens/conteudo
-Endpoint: POST /postagens
-Request headers
-appToken: ???
-appIdentifier: 348
-Request body:
+
+Criação de postagem de feedback positivo com conteúdo inicial
+Endpoint: POST /postagens/conteudos
+ Request headers
+ appToken: ??? 
+ appIdentifier: 348
+ Request body:
 ```json
 {
-    "autor":
-    {
-        "codPessoa": 1744
-    },
-    "tipo":
-    {
-        "codTipoPostagem": 222
-    }
-}
-```
-- Response headers:
-    - Location: URI do objeto criado
-- Response body:
-    - Nenhum
-
-Criação do conteúdo da postagem de elogio
-
-Endpoint: POST /postagens/???/conteudos
-Request headers:
-appToken: ???
-Request body:
-```json
-{
+  "conteudo": {
     "JSON": "{\"comentario\": \"Excelente posto de saúde! Parabéns\",\"timestampComentario\": "2016-10-17 18:45:00"}"
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": 1744
+    },
+    "postagemRelacionada": {
+      "codPostagem": ??? //alguma de atendimentos
+    },
+    "tipo": {
+      "codTipoPostagem": 233
+    }
+  }
 }
 ```
-- Response headers:
-    - Location: URI do objeto criado
-- Response body:
-    - Nenhum
+* Response headers:
+    * Location: URI do objeto criado
+* Response body:
+    * Nenhum
 
 Endpoint: GET postagens/???
 Request headers:
@@ -831,7 +817,6 @@ Response body:
 
 - Esta postagem deve estar relacionada à postagem de atendimento.
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
-
 
 ## Pré-Requisitos
 
