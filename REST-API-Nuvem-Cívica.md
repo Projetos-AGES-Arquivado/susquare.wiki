@@ -622,6 +622,7 @@ Cadastrar:
 ## Criação da postagem de feedback negativo (reclamação)
 ///////////////semi-placeholder
 Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier: 348 Request body:
+```json
 {
   "conteudo": {
     "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui da próxima vez que tiver infarto.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
@@ -644,12 +645,14 @@ Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier:
     }
   }
 }
+```
 * Response headers:
     * Location: URI do objeto criado
 * Response body:
     * Nenhum
 
 Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+```json
 {
     "codPostagem": ????????????,
     "dataHoraPostagem": "2016-10-15T15:06:32BRT",
@@ -677,8 +680,10 @@ Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum 
         }
     ]
 }
+```
 Consulta dos conteúdos da postagem
 Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
+```json
 {
     "codConteudoPost": ???????????????,
     "postagem": {
@@ -698,7 +703,7 @@ Endpoint: GET /postagens/???/conteudos/??? Request headers: appToken: ??? Reques
     ],
     "JSON": "{\"codUnidade\": \"4314902237601\"}"
 }
-
+```
 //////////////fim semi-placeholder
 
 - Esta postagem deve estar relacionada à postagem de atendimento.
