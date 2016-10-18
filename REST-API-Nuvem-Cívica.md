@@ -624,8 +624,10 @@ Cadastrar:
 
 Criação da postagem de feedback negativo com conteúdo inicial 
 Endpoint: POST /postagens/conteudos
- Request headers appToken: ??? appIdentifier: 348
- Request body:
+- Request headers: 
+     - appToken: ???
+     - appIdentifier: 348
+- Request body:
 ```json
 {
   "conteudo": {
@@ -650,9 +652,11 @@ Endpoint: POST /postagens/conteudos
     * Nenhum
 
 Endpoint: GET postagens/??? Request headers: appToken: ???
-Request body: Nenhum
-Response headers: Nenhum 
-Response body:
+- Request body: 
+     - Nenhum
+- Response headers: 
+     - Nenhum 
+- Response body:
 ```json
 {
     "codPostagem": ???,
@@ -684,10 +688,13 @@ Response body:
 ```
 Consulta dos conteúdos da postagem
 Endpoint: GET /postagens/???/conteudos/??? 
-Request headers: appToken: ???
-Request body: Nenhum 
-Response headers: Nenhum 
-Response body:
+- Request headers:
+     - appToken: ???
+- Request body:
+     - Nenhum 
+- Response headers:
+     - Nenhum 
+- Response body:
 ```json
 {
     "codConteudoPost": ???,
@@ -718,10 +725,10 @@ Response body:
 
 Criação de postagem de feedback positivo com conteúdo inicial
 Endpoint: POST /postagens/conteudos
- Request headers
- appToken: ??? 
- appIdentifier: 348
- Request body:
+- Request headers
+     - appToken: ??? 
+     - appIdentifier: 348
+- Request body:
 ```json
 {
   "conteudo": {
@@ -746,13 +753,13 @@ Endpoint: POST /postagens/conteudos
     * Nenhum
 
 Endpoint: GET postagens/???
-Request headers:
-appToken: ???
-Request body:
-Nenhum
-Response headers:
-Nenhum
-Response body:
+- Request headers:
+     - appToken: ???
+- Request body:
+     - Nenhum
+- Response headers:
+     - Nenhum
+- Response body:
 ```json
 {
     "codPostagem": 1694,
@@ -786,13 +793,13 @@ Response body:
 Consulta dos conteúdos da postagem
 
 Endpoint: GET /postagens/???/conteudos/???
-Request headers:
-appToken: ???
-Request body:
-Nenhum
-Response headers:
-Nenhum
-Response body:
+- Request headers:
+     - appToken: ???
+- Request body:
+     - Nenhum
+- Response headers:
+     - Nenhum
+- Response body:
 ```json
 {
     "codConteudoPost": 1569,
