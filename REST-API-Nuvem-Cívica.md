@@ -620,7 +620,7 @@ Cadastrar:
 # Feedbacks
 
 ## Criação da postagem de feedback positivo (elogio)
-
+////////////////////////semi-placeholder, adaptar para post postagens/conteudo
 Endpoint: POST /postagens
 Request headers
 appToken: ???
@@ -734,30 +734,34 @@ Response body:
 
 ## Criação da postagem de feedback negativo (reclamação)
 ///////////////semi-placeholder
-Endpoint: POST /postagens Request headers appToken: ??? appIdentifier: 348 Request body:
+Endpoint: POST /postagens/conteudos Request headers appToken: ??? appIdentifier: 348 Request body:
 {
-    "autor":
-    {
-        "codPessoa": 1744
+  "conteudo": {
+    "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui da próxima vez que tiver infarto.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": 1744
     },
-    "tipo":
-    {
-        "codTipoPostagem": 223
+    "codGrupoDestino": 0,
+    "codObjetoDestino": 0, ///////////algum atendimento?
+    "codPessoaDestino": 0,
+    "codTipoObjetoDestino": 0, //////////cod atendimentos???????
+    "latitude": 0,
+    "longitude": 0,
+    "postagemRelacionada": {
+      "codPostagem": 0???????//alguma de atendimentos
+    },
+    "tipo": {
+      "codTipoPostagem": 233
     }
+  }
 }
 * Response headers:
     * Location: URI do objeto criado
 * Response body:
     * Nenhum
-Criação do conteúdo da postagem de elogio
-Endpoint: POST /postagens/???/conteudos Request headers: appToken: ??? Request body:
-{
-    "JSON": "{\"comentario\": \”Posto de saúde bem ruim. Espero não morrer aqui na próxima vez.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
-}
-* Response headers:
-    * Location: URI do objeto criado
-* Response body:
-    * Nenhum
+
 Endpoint: GET postagens/??? Request headers: appToken: ??? Request body: Nenhum Response headers: Nenhum Response body:
 {
     "codPostagem": ????????????,
