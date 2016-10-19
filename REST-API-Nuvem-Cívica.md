@@ -640,7 +640,7 @@ Endpoint: POST /postagens/conteudos
       "codPostagem": ??? //alguma de atendimentos
     },
     "tipo": {
-      "codTipoPostagem": 233
+      "codTipoPostagem": 223
     }
   }
 }
@@ -741,7 +741,7 @@ Endpoint: POST /postagens/conteudos
       "codPostagem": ??? //alguma de atendimentos
     },
     "tipo": {
-      "codTipoPostagem": 233
+      "codTipoPostagem": 222
     }
   }
 }
