@@ -620,7 +620,6 @@ Cadastrar:
 # Feedbacks
 
 ## Criação da postagem de feedback negativo (reclamação)
-///////////////arrumar formatação de request
 
 Criação da postagem de feedback negativo com conteúdo inicial 
 Endpoint: POST /postagens/conteudos
@@ -824,6 +823,26 @@ Endpoint: GET /postagens/???/conteudos/???
 
 - Esta postagem deve estar relacionada à postagem de atendimento.
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
+### Cadastrar imagem em conteúdo postagem (máximo 4MB)
+
+
+## Criação da postagem de feedback negativo (reclamação)
+
+Criação da postagem de feedback negativo com conteúdo inicial 
+Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
+- Request headers: 
+     - appToken: ???
+- Request body:
+```json
+ /////////codConteudo
+////codPostagem
+/////colocar imagem (unknown yet)
+```
+* Response headers:
+    * Location: URI do objeto criado
+* Response body:
+    * Nenhum
 
 ## Pré-Requisitos
 
