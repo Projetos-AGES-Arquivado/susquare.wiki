@@ -22,10 +22,10 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 # Acompanhe o projeto!
 ## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
 ## [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
-## [Kanban](https://waffle.io/agespucrs/susquare)<img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;
+## [Kanban](https://waffle.io/agespucrs/susquare) <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;
 ## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 # Comunique-se!
-## [Slack](https://susquare.slack.com/messages)<img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>&nbsp;
+## [Slack](https://susquare.slack.com/messages) <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>&nbsp;
 ---
 # Conheça nosso time!
 ## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
@@ -49,10 +49,10 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 ### Como instalar, configurar e testar
 ---
 # Ferramentas auxiliares
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-github.png?raw=true" width="30"/>&nbsp;[Git](https://github.com/agespucrs/susquare/wiki/Git)
+## [Git](https://github.com/agespucrs/susquare/wiki/Git) <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-github.png?raw=true" width="30"/>&nbsp;
 ### [Referência de comandos](https://git-scm.com/docs)
 ### [Download do Git Bash e Git GUI](https://git-scm.com/downloads)
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;[Waffle](https://waffle.io/agespucrs/susquare)
+## [Waffle](https://waffle.io/agespucrs/susquare) <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;
 ### Como usar
 ### Como integrar com o Github
 ## [Intel XDK](https://github.com/agespucrs/susquare/wiki/Intel-XDK)
