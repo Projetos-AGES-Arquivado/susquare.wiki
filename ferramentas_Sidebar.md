@@ -22,10 +22,10 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 # Acompanhe o projeto!
 ## [Processo de desenvolvimento](https://github.com/agespucrs/susquare/wiki/Processo-de-desenvolvimento)
 ## [Sprints](https://github.com/agespucrs/susquare/wiki/Sprints)
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;[Kanban](https://waffle.io/agespucrs/susquare)
+## [Kanban](https://waffle.io/agespucrs/susquare)<img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-waffle.png?raw=true" width="30"/>&nbsp;
 ## [Meetings](https://github.com/agespucrs/susquare/wiki/Meetings)
 # Comunique-se!
-## <img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>&nbsp;[Slack](https://susquare.slack.com/messages)
+## [Slack](https://susquare.slack.com/messages)<img src="https://github.com/agespucrs/susquare/blob/master/doc/img/logo-slack.png?raw=true" width="20"/>&nbsp;
 ---
 # Conheça nosso time!
 ## [Nosso time](https://github.com/agespucrs/susquare/wiki/Time)
