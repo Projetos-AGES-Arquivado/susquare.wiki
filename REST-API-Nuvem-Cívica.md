@@ -954,6 +954,66 @@ Cadastrar
 
 # Agendamento de consultas
 
+## //////////////// Para primeira versão ////////////////
+
+### Criar agendamento (vincula um cliente com um estabelecimento)
+- Endpoint: POST /postagens  (No Postman está como "criar agendamento" na pasta "agendamentos")
+- Request headers:
+    - appToken: Token de autenticação (criado em pessoas/autenticar)
+    - appIdentifier: 348
+
+- Request body:
+```json
+{
+  "autor": {
+    "codPessoa": 1744 // cod do cliente
+  },
+  "codObjetoDestino": 999, // id do estabelecimento (codUnidade)
+  "codTipoObjetoDestino": 100, // estabelecimento = 100
+  "latitude": -30.036588,
+  "longitude": -51.209567,
+  "tipo": {
+    "codTipoPostagem": 230 // tipo requisição de agendamento = 230
+  }
+}
+```
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+
+### Criar requisição de agendamento (Cliente informa o tipo e especialidade do atendimento, conteúdo do postagem anterior)
+
+- Endpoint: POST /postagens/{idPostagem}/conteudos <br>
+(idPostagem é o id da postagem criado para o cliente naquele estabelecimento em "criar agendamento") <br>
+(No Postman está como "criar requisição de agendamento" na pasta "agendamentos")
+
+- Request headers:
+    - appToken: Token de autenticação (criado em pessoas/autenticar)
+
+- Request body:
+
+Detalhes: Ao selecionar o tipo de atendimento:<br>
+&nbsp;- se for consulta:<br>
+&nbsp; &nbsp; - GET {{url-mapadasaude}}/profissionais/unidade/{codUnidade} (cod do estabelecimento)<br>
+&nbsp; &nbsp; - tratar para pegar as especialidades dos médicos, psicologos, nutricionistas, etc.<br>
+&nbsp; - se for exame:<br>
+&nbsp; &nbsp; - GET {{url-mapadasaude}}/servicos/unidade/{codUnidade} (cod do estabelecimento)<br>
+&nbsp; &nbsp; - tratar para pegar os serviços que o estabelecimento oferece<br>
+&nbsp; - colocar as opções para o cliente selecionar, que irá em "especialidadeAtendimento".<br>
+
+```json
+{
+  "JSON": "{\"tipoAtendimento\": \"consulta|exame\",\"especialidadeAtendimento\": \"Nutricionista\"}"
+}
+```
+- Response headers:
+    - Location: URI do objeto criado
+- Response body:
+    - Nenhum
+
+## //////////////// Até aqui ////////////////
+
 ## Registro das solicitações de agendamento de consultas
 
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
