@@ -518,7 +518,6 @@ Endpoints do TCU utilizados nesse endpoint SUSquare:
 		},
 		...
 	]
-	"timestampComentario": string
 }
 ```
 - Response:
