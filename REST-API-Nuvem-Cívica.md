@@ -5,13 +5,13 @@
 URL do Metamodelo: http://mobile-aceite.tcu.gov.br/appCivicoRS/rest  
 URL do Mapa-da-saúde: http://mobile-aceite.tcu.gov.br/mapa-da-saude/rest/
 
-# Registro de usuário
+# REGISTRO DE NOVO USUÁRIO
 
-## Confirmação do telefone na API Digits do Twitter
+## Validação do telefone utilizando API gratuita
 
-Realizar a confirmação e recuperar informações.
+A confirmação do número do telefone permite garantir a real existência do usuário sem, contudo, comprometer sua privacidade.
 
-## Cadastro de pessoa na Nuvem Cívica
+## Cadastro da pessoa na Nuvem Cívica
 
 - Endpoint: POST /pessoas
 - Request headers:
@@ -29,7 +29,7 @@ Realizar a confirmação e recuperar informações.
     - Nenhum
 ```
 
-# Autenticação de acesso
+# AUTENTICAÇÃO DE ACESSO
 
 - Endpoint: GET /pessoas/autenticar
 - Request headers:
@@ -43,7 +43,7 @@ Realizar a confirmação e recuperar informações.
 - Response headers:
     - appToken: ??? // token de autorização de acesso para utilização em todas as requisições que requeiram
 
-# Localização de estabelecimentos
+# LOCALIZAÇÃO DE ESTABELECIMENTOS DE SAÚDE
 
 ## Consulta de estabelecimentos por coordenadas e texto livre
 
@@ -247,7 +247,7 @@ Todos esses critérios serão aplicados sobre o campo de busca por texto livre "
  ]
 ```
 
-# Favoritos
+# ESTABELECIMENTO DE SAÚDE FAVORITO
 
 ## Criação da postagem
 
@@ -528,7 +528,7 @@ No exemplo, definindo 2 favoritos.
 }
 ```
 
-# Atendimentos
+# ATENDIMENTO EM ESTABELECIMENTO DE SAÚDE
 
 ## Criação da postagem de atendimento
 
@@ -1008,11 +1008,249 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 }
 ```
 
-# Avaliações de atendimentos
+# AVALIAÇÕES
 
 ## Registro das respostas a um questionário de avaliação de atendimento em estabelecimento de saúde
 
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
+## Recuperar um questionário de avaliação para um atendimento
+
+- Endpoint: GET /atendimentos/{idAtendimento}/questionario
+- Requer autenticação: sim
+- Response:
+```json
+{
+	"idQuestionario": int,
+	"perguntas":
+	[
+		{
+			"idPergunta":17,
+			"enunciado":"string",
+			"tipo":"ES|EM|TL|EV", // ES=Escolha Simples, EM=Escolha Múltipla, TL=Texto Livre, EV=Escala de Valores
+			"proximasPerguntas":
+			[
+				{
+					"condicao":true,
+					"idProximaPergunta":18
+				}
+			]
+		},
+		{
+			"idPergunta":18,
+			"enunciado":"De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre as condições de limpeza do estabelecimento",
+			"tipo":"EV",
+			"minimo":1,
+			"maximo":5,
+			"proximasPerguntas": // As condições são avaliadas na sequência, logo, a última sendo true funciona como "else" ou "default"
+			[
+				{
+					"idCondicao":1,
+					"condicao":"resposta<3",
+					"idProximaPergunta":19
+				},
+				{
+					"idCondicao":2,
+					"condicao":"resposta>3",
+					"idProximaPergunta":20
+				},
+				{
+					"idCondicao":3,
+					"condicao":true,
+					"idProximaPergunta":26
+				}
+			]
+		},
+		{
+			"idPergunta":19,
+			"enunciado":"Indique a especialidade do médico que o atendeu",
+			"tipo":"ES",
+			"opcoes":
+			[
+				{
+					"idOpcao":1,
+					"rotulo":"1",
+					"descricao":"MEDICO DO TRABALHO"
+				},
+				{
+					"idOpcao":2,
+					"rotulo":"2",
+					"descricao":"MEDICO INFECTOLOGISTA"
+				},
+				{
+					"idOpcao":3,
+					"rotulo":"3",
+					"descricao":"CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL"
+				},
+				{
+					"idOpcao":4,
+					"rotulo":"4",
+					"descricao":"MEDICO CARDIOLOGISTA"
+				},
+				{
+					"idOpcao":5,
+					"rotulo":"5",
+					"descricao":"MEDICO CLINICO"
+				},
+				{
+					"idOpcao":6,
+					"rotulo":"6",
+					"descricao":"MEDICO FISIATRA"
+				},
+				{
+					"idOpcao":7,
+					"rotulo":"7",
+					"descricao":"MEDICO NEUROCIRURGIAO"
+				},
+				{
+					"idOpcao":8,
+					"rotulo":"8",
+					"descricao":"MEDICO EM ENDOSCOPIA" 
+				}
+			],
+			"proximasPerguntas":
+			[
+				{
+					"condicao":"resposta=2",
+					"idProximaPergunta":22
+				},
+				{
+					"condicao":"resposta=7",
+					"idProximaPergunta":23
+				},
+				{
+					"condicao":true,
+					"idProximaPergunta":24
+				}
+			]
+		},
+		{
+			"idPergunta":20,
+			"enunciado":"Indique as 3 coisas que você mais gostou no estabelecimento",
+			"tipo":"EM",
+			"maxOpcoes":3,
+			"opcoes":
+			[
+				{
+					"idOpcao":1,
+					"rotulo":"1",
+					"descricao":"Limpeza"
+				},
+				{
+					"idOpcao":2,
+					"rotulo":"2",
+					"descricao":"Localização"
+				},
+				{
+					"idOpcao":3,
+					"rotulo":"3",
+					"descricao":"Equipe médica"
+				},
+				{
+					"idOpcao":4,
+					"rotulo":"4",
+					"descricao":"Equipe de enfermagem"
+				},
+				{
+					"idOpcao":5,
+					"rotulo":"5",
+					"descricao":"Triagem"
+				},
+				{
+					"idOpcao":6,
+					"rotulo":"6",
+					"descricao":"Equipamentos"
+				},
+				{
+					"idOpcao":7,
+					"rotulo":"7",
+					"descricao":"Exames"
+				}
+			],
+			"proximasPerguntas":
+			[
+				{
+					"condicao":"resposta=5",
+					"idProximaPergunta":25
+				},
+				{
+					"condicao":true,
+					"idProximaPergunta":26
+				}
+			]
+		},
+		{
+			"idPergunta":22,
+			...
+		},
+		{
+			"idPergunta":23,
+			...
+		},
+		{
+			"idPergunta":24,
+			...
+		},
+		{
+			"idPergunta":25,
+			...
+		},
+		{
+			"idPergunta":26,
+			"enunciado":"Dê sua opinião geral sobre o atendimento",
+			"tipo":"TL",
+			"maxTexto":300,
+			"proximasPerguntas":
+			[
+			]
+		}
+	]
+}
+```
+
+## Salvar as respostas a um questionário de avaliação para um atendimento
+
+- Endpoint: POST /atendimentos/{idAtendimento}/avaliacoes
+- Requer autenticação: sim
+- Response:
+```json
+{
+	"idQuestionario": int,
+	"respostas":
+	[
+		{
+			"idPergunta":16,
+			...
+		}
+	]
+}
+```
+
+- Response:
+```json
+{
+	"idAvaliacao": int,
+	"timestampAvaliacao":"string",
+	"idQuestionario": int,
+	"respostas":
+	[
+		{
+			"idPergunta":16,
+			...
+		}
+	]
+}
+```
+
+## Recuperar as avaliações de um atendimento pelo idAtendimento
+
+- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes
+- Requer autenticação: sim
+
+## Recuperar uma avaliação de um atendimento pelo idAtendimento e idAvaliacao
+
+- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes/{idAvaliacao}
+- Requer autenticação: sim
 
 ## Pré-requisitos
 
