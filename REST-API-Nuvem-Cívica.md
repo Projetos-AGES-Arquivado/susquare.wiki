@@ -923,308 +923,719 @@ Endpoint: GET {{url-metamodelo}}/postagens/{{codPostagemFeedback}}/conteudos/{{c
 
 # QUESTIONÁRIOS DE AVALIAÇÃO DE ATENDIMENTOS
 
-## Registro das respostas a um questionário de avaliação de atendimento em estabelecimento de saúde
-
-- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
-
-## Recuperar um questionário de avaliação para um atendimento
-
-- Endpoint: GET /atendimentos/{idAtendimento}/questionario
-- Requer autenticação: sim
-- Response:
-```json
-{
-  "idQuestionario": int,
-  "perguntas":
-  [
-    {
-      "idPergunta":17,
-      "enunciado":"string",
-      "tipo":"ES|EM|TL|EV", // ES=Escolha Simples, EM=Escolha Múltipla, TL=Texto Livre, EV=Escala de Valores
-      "proximasPerguntas":
-      [
-        {
-          "condicao":true,
-          "idProximaPergunta":18
-        }
-      ]
-    },
-    {
-      "idPergunta":18,
-      "enunciado":"De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre as condições de limpeza do estabelecimento",
-      "tipo":"EV",
-      "minimo":1,
-      "maximo":5,
-      "proximasPerguntas": // As condições são avaliadas na sequência, logo, a última sendo true funciona como "else" ou "default"
-      [
-        {
-          "idCondicao":1,
-          "condicao":"resposta<3",
-          "idProximaPergunta":19
-        },
-        {
-          "idCondicao":2,
-          "condicao":"resposta>3",
-          "idProximaPergunta":20
-        },
-        {
-          "idCondicao":3,
-          "condicao":true,
-          "idProximaPergunta":26
-        }
-      ]
-    },
-    {
-      "idPergunta":19,
-      "enunciado":"Indique a especialidade do médico que o atendeu",
-      "tipo":"ES",
-      "opcoes":
-      [
-        {
-          "idOpcao":1,
-          "rotulo":"1",
-          "descricao":"MEDICO DO TRABALHO"
-        },
-        {
-          "idOpcao":2,
-          "rotulo":"2",
-          "descricao":"MEDICO INFECTOLOGISTA"
-        },
-        {
-          "idOpcao":3,
-          "rotulo":"3",
-          "descricao":"CIRURGIAO DENTISTA - TRAUMATOLOGISTA BUCOMAXILOFACIAL"
-        },
-        {
-          "idOpcao":4,
-          "rotulo":"4",
-          "descricao":"MEDICO CARDIOLOGISTA"
-        },
-        {
-          "idOpcao":5,
-          "rotulo":"5",
-          "descricao":"MEDICO CLINICO"
-        },
-        {
-          "idOpcao":6,
-          "rotulo":"6",
-          "descricao":"MEDICO FISIATRA"
-        },
-        {
-          "idOpcao":7,
-          "rotulo":"7",
-          "descricao":"MEDICO NEUROCIRURGIAO"
-        },
-        {
-          "idOpcao":8,
-          "rotulo":"8",
-          "descricao":"MEDICO EM ENDOSCOPIA" 
-        }
-      ],
-      "proximasPerguntas":
-      [
-        {
-          "condicao":"resposta=2",
-          "idProximaPergunta":22
-        },
-        {
-          "condicao":"resposta=7",
-          "idProximaPergunta":23
-        },
-        {
-          "condicao":true,
-          "idProximaPergunta":24
-        }
-      ]
-    },
-    {
-      "idPergunta":20,
-      "enunciado":"Indique as 3 coisas que você mais gostou no estabelecimento",
-      "tipo":"EM",
-      "maxOpcoes":3,
-      "opcoes":
-      [
-        {
-          "idOpcao":1,
-          "rotulo":"1",
-          "descricao":"Limpeza"
-        },
-        {
-          "idOpcao":2,
-          "rotulo":"2",
-          "descricao":"Localização"
-        },
-        {
-          "idOpcao":3,
-          "rotulo":"3",
-          "descricao":"Equipe médica"
-        },
-        {
-          "idOpcao":4,
-          "rotulo":"4",
-          "descricao":"Equipe de enfermagem"
-        },
-        {
-          "idOpcao":5,
-          "rotulo":"5",
-          "descricao":"Triagem"
-        },
-        {
-          "idOpcao":6,
-          "rotulo":"6",
-          "descricao":"Equipamentos"
-        },
-        {
-          "idOpcao":7,
-          "rotulo":"7",
-          "descricao":"Exames"
-        }
-      ],
-      "proximasPerguntas":
-      [
-        {
-          "condicao":"resposta=5",
-          "idProximaPergunta":25
-        },
-        {
-          "condicao":true,
-          "idProximaPergunta":26
-        }
-      ]
-    },
-    {
-      "idPergunta":22,
-      ...
-    },
-    {
-      "idPergunta":23,
-      ...
-    },
-    {
-      "idPergunta":24,
-      ...
-    },
-    {
-      "idPergunta":25,
-      ...
-    },
-    {
-      "idPergunta":26,
-      "enunciado":"Dê sua opinião geral sobre o atendimento",
-      "tipo":"TL",
-      "maxTexto":300,
-      "proximasPerguntas":
-      [
-      ]
-    }
-  ]
-}
-```
-
-## Salvar as respostas a um questionário de avaliação para um atendimento
-
-- Endpoint: POST /atendimentos/{idAtendimento}/avaliacoes
-- Requer autenticação: sim
-- Response:
-```json
-{
-  "idQuestionario": int,
-  "respostas":
-  [
-    {
-      "idPergunta":16,
-      ...
-    }
-  ]
-}
-```
-
-- Response:
-```json
-{
-  "idAvaliacao": int,
-  "timestampAvaliacao":"string",
-  "idQuestionario": int,
-  "respostas":
-  [
-    {
-      "idPergunta":16,
-      ...
-    }
-  ]
-}
-```
-
-## Recuperar as avaliações de um atendimento pelo idAtendimento
-
-- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes
-- Requer autenticação: sim
-
-## Recuperar uma avaliação de um atendimento pelo idAtendimento e idAvaliacao
-
-- Endpoint: GET /atendimentos/{idAtendimento}/avaliacoes/{idAvaliacao}
-- Requer autenticação: sim
-
 ## Pré-requisitos
 
-### Cadastro de questionários de avaliação
+### Cadastro do tipo de postagem de questionário de avaliação
 
-Cadastrar
-- Tipo de objeto: questionário de avaliação de atendimento em estabelecimento de saúde
-- Tipo de postagem: questionário de avaliação de atendimento em estabelecimento de saúde
-- Postagem: questionário de avaliação de atendimento em estabelecimento de saúde
-- Conteúdos de postagens: perguntas do questionário 
-
-### Cadastro do tipo de postagem de feedback negativo
-
-- Endpoint: POST /tipos-postagem
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
 - Request headers:
+  - appIdentifier: {{appIdentifier}}
   - appToken: {{appToken}}
 - Request body:
 ```json
 {
   "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 100,
-  "descricao": "feedback negativo para estabelecimento de saúde",
-  "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
+  "descricao": "questionário de avaliação de atendimento",
+  "textoFormatoJson": "Armazena os diferentes modelos de questionários de avaliação de atendimentoque serão respondidos pelas pessoas. Formato do JSON: {...}"
 }
 ```
 - Response headers:
-  - Location: URI do objeto criado
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
 - Response body:
   - Nenhum
 
-### Consulta de tipo de postagem de feedback negativo
+### Consulta de tipo de postagem de questionário de avaliação
 
-- Endpoint: GET /tipos-postagem/218
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/229
 - Request headers:
+  - Nenhum
+- Request body:
   - Nenhum
 - Response body:
 ```json
 {
-  "cod": 223,
-  "descricao": "feedback negativo para estabelecimento de saúde",
-  "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}",
-  "dataHoraCriacao": "2016-10-16T03:17:31BRST",
+  "cod": 229,
+  "descricao": "questionário de avaliação de atendimento",
+  "textoFormatoJson": "Armazena os diferentes modelos de questionários de avaliação de atendimentoque serão respondidos pelas pessoas. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-18T14:52:06BRST",
+	"codTipoObjetoDestino": 100,
+	"links": [
+		{
+			"rel": "self",
+			"href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/229"
+		},
+		{
+			"rel": "aplicativo",
+			"href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
+		}
+  ]
+}
+```
+
+### Cadastro do tipo de postagem de resposta a questionário de avaliação
+
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
+- Request headers:
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
+- Request body:
+```json
+{
+  "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 100,
+  "descricao": "questionário de avaliação preenchido",
+  "textoFormatoJson": "Armazena as respostas dadas por um usuário após dar check-out em um estabelecimento. Formato do JSON: { \"codQuestao\": codQuestao, \"opcoes\": [codOpcao] }"
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
+- Response body:
+  - Nenhum
+
+### Consulta de tipo de postagem de resposta a questionário de avaliação
+
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/233
+- Request headers:
+  - Nenhum
+- Request body:
+  - Nenhum
+- Response body:
+```json
+{
+  "cod": 233,
+	"descricao": "questionário de avaliação preenchido",
+	"textoFormatoJson": "Armazena as respostas dadas por um usuário após dar check-out em um estabelecimento. Formato do JSON: { \"codQuestao\": codQuestao, \"opcoes\": [codOpcao] }",
+	"dataHoraCriacao": "2016-10-19T18:56:56BRST",
+	"codTipoObjetoDestino": 100,
+	"links": [
+		{
+			"rel": "self",
+			"href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/233"
+		},
+		{
+			"rel": "aplicativo",
+			"href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
+		}
+  ]
+}
+```
+
+## Exemplo de questionário:
+```json
+{
+	"perguntas": 
+	[
+		{
+			"idPergunta": 1,
+			"enunciado": "De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre o estabelecimento?",
+			"tipo": "valor",
+			"minimo": 1,
+			"maximo": 5,
+			"proximasPerguntas": 
+			[
+				{
+					"idCondicao": 1,
+					"condicao": "resposta<3",
+					"idProximaPergunta": 2
+				},
+				{
+					"idCondicao": 2,
+					"condicao": "resposta>3",
+					"idProximaPergunta": 3
+				},
+				{
+					"idCondicao": 3,
+					"condicao": "resposta=3",
+					"idProximaPergunta": 4
+				}
+			]
+		},
+		{
+			"idPergunta": 2,
+			"enunciado": "Explique o que mais lhe desagradou:",
+			"tipo": "texto",
+			"maxTexto": 300,
+			"proximasPerguntas": [
+				{
+					"idCondicao": 1,
+					"condicao": true,
+					"idProximaPergunta": 4
+				}
+			]
+		},
+		{
+			"idPergunta": 3,
+			"enunciado": "Indique as 2 coisas que mais lhe agradaram no estabelecimento:",
+			"tipo": "multi",
+			"maxOpcoes": 3,
+			"opcoes": 
+			[
+				{
+					"idOpcao": 1,
+					"rotulo": "1",
+					"descricao": "Tempo de atendimento"
+				},
+				{
+					"idOpcao": 2,
+					"rotulo": "2",
+					"descricao": "Equipe médica"
+				},
+				{
+					"idOpcao": 3,
+					"rotulo": "3",
+					"descricao": "Equipe de enfermagem"
+				},
+				{
+					"idOpcao": 4,
+					"rotulo": "4",
+					"descricao": "Realização de exames"
+				},
+				{
+					"idOpcao": 5,
+					"rotulo": "5",
+					"descricao": "Equipamentos"
+				},
+				{
+					"idOpcao": 6,
+					"rotulo": "6",
+					"descricao": "Localização"
+				},
+				{
+					"idOpcao": 7,
+					"rotulo": "7",
+					"descricao": "Limpeza"
+				}
+			],
+			"proximasPerguntas": 
+			[
+				{
+					"idCondicao": 1,
+					"condicao": "resposta=2",
+					"idProximaPergunta": 4
+				},
+				{
+					"idCondicao": 2,
+					"condicao": true,
+					"idProximaPergunta": 7
+				}
+			]
+		},
+		{
+			"idPergunta": 4,
+			"enunciado": "Qual a especialidade do médico que lhe atendeu?",
+			"tipo": "simples",
+			"opcoes": 
+			[
+				{
+					"idOpcao": 1,
+					"rotulo": "1",
+					"descricao": "Não fui atendido por um médico"
+				},
+				{
+					"idOpcao": 2,
+					"rotulo": "2",
+					"descricao": "Médico do trabalho"
+				},
+				{
+					"idOpcao": 3,
+					"rotulo": "3",
+					"descricao": "Médico infectologista"
+				},
+				{
+					"idOpcao": 4,
+					"rotulo": "4",
+					"descricao": "Cirurgião dentista - traumatologista bucomaxilofacial"
+				},
+				{
+					"idOpcao": 5,
+					"rotulo": "5",
+					"descricao": "Médico cardiologista"
+				},
+				{
+					"idOpcao": 6,
+					"rotulo": "6",
+					"descricao": "Médico clínico"
+				},
+				{
+					"idOpcao": 7,
+					"rotulo": "7",
+					"descricao": "Médico fisiatra"
+				},
+				{
+					"idOpcao": 8,
+					"rotulo": "8",
+					"descricao": "Médico neurocirurgião"
+				},
+				{
+					"idOpcao": 9,
+					"rotulo": "9",
+					"descricao": "Médico endoscopista" 
+				},
+				{
+					"idOpcao": 10,
+					"rotulo": "10",
+					"descricao": "Outro" 
+				}
+			],
+			"proximasPerguntas":
+			[
+				{
+					"idCondicao": 1,
+					"condicao": "resposta=1",
+					"idProximaPergunta": 5
+				},
+				{
+					"idCondicao": 2,
+					"condicao": "resposta=10",
+					"idProximaPergunta": 6
+				},
+				{
+					"idCondicao": 3,
+					"condicao": true,
+					"idProximaPergunta": 7
+				}
+			]
+		},
+		{
+			"idPergunta": 5,
+			"enunciado": "Explique por que você não foi atendido por um médico:",
+			"tipo": "texto",
+			"maxTexto": 300,
+			"proximasPerguntas": [
+				{
+					"idCondicao": 1,
+					"condicao": true,
+					"idProximaPergunta": 7
+				}
+			]
+		},
+		{
+			"idPergunta": 6,
+			"enunciado": "Qual?",
+			"tipo": "texto",
+			"maxTexto": 300,
+			"proximasPerguntas": [
+				{
+					"idCondicao": 1,
+					"condicao": true,
+					"idProximaPergunta": 7
+				}
+			]
+		},
+		{
+			"idPergunta": 7,
+			"enunciado": "Dê sua opinião geral sobre o atendimento",
+			"tipo": "texto",
+			"maxTexto": 300
+		}
+	]
+}
+```
+
+Lógica dos questionários:
+- tipo de pergunta:
+	- simples = escolha simples
+	- multi = escolha múltipla
+	- texto = texto livre
+	- valor = escala de valores
+- As condições são avaliadas na sequência, logo, a última sendo true funciona como "else" ou "default"
+
+## Cadastro de questionário de avaliação de atendimento em estabelecimento de saúde
+
+- Endpoint: POST {{urlMetamodelo}}/postagens/conteudos
+- Request headers:
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{ \"perguntas\":  [ { \"idPergunta\": 1, \"enunciado\": \"De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre o estabelecimento?\", \"tipo\": \"valor\", \"minimo\": 1, \"maximo\": 5, \"proximasPerguntas\":  [ { \"idCondicao\": 1, \"condicao\": \"resposta<3\", \"idProximaPergunta\": 2 }, { \"idCondicao\": 2, \"condicao\": \"resposta>3\", \"idProximaPergunta\": 3 }, { \"idCondicao\": 3, \"condicao\": \"resposta=3\", \"idProximaPergunta\": 4 } ] }, { \"idPergunta\": 2, \"enunciado\": \"Explique o que mais lhe desagradou:\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 4 } ] }, { \"idPergunta\": 3, \"enunciado\": \"Indique as 2 coisas que mais lhe agradaram no estabelecimento:\", \"tipo\": \"multi\", \"maxOpcoes\": 3, \"opcoes\":  [ { \"idOpcao\": 1, \"rotulo\": \"1\", \"descricao\": \"Tempo de atendimento\" }, { \"idOpcao\": 2, \"rotulo\": \"2\", \"descricao\": \"Equipe médica\" }, { \"idOpcao\": 3, \"rotulo\": \"3\", \"descricao\": \"Equipe de enfermagem\" }, { \"idOpcao\": 4, \"rotulo\": \"4\", \"descricao\": \"Realização de exames\" }, { \"idOpcao\": 5, \"rotulo\": \"5\", \"descricao\": \"Equipamentos\" }, { \"idOpcao\": 6, \"rotulo\": \"6\", \"descricao\": \"Localização\" }, { \"idOpcao\": 7, \"rotulo\": \"7\", \"descricao\": \"Limpeza\" } ], \"proximasPerguntas\":  [ { \"idCondicao\": 1, \"condicao\": \"resposta=2\", \"idProximaPergunta\": 4 }, { \"idCondicao\": 2, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 4, \"enunciado\": \"Qual a especialidade do médico que lhe atendeu?\", \"tipo\": \"simples\", \"opcoes\":  [ { \"idOpcao\": 1, \"rotulo\": \"1\", \"descricao\": \"Não fui atendido por um médico\" }, { \"idOpcao\": 2, \"rotulo\": \"2\", \"descricao\": \"Médico do trabalho\" }, { \"idOpcao\": 3, \"rotulo\": \"3\", \"descricao\": \"Médico infectologista\" }, { \"idOpcao\": 4, \"rotulo\": \"4\", \"descricao\": \"Cirurgião dentista - traumatologista bucomaxilofacial\" }, { \"idOpcao\": 5, \"rotulo\": \"5\", \"descricao\": \"Médico cardiologista\" }, { \"idOpcao\": 6, \"rotulo\": \"6\", \"descricao\": \"Médico clínico\" }, { \"idOpcao\": 7, \"rotulo\": \"7\", \"descricao\": \"Médico fisiatra\" }, { \"idOpcao\": 8, \"rotulo\": \"8\", \"descricao\": \"Médico neurocirurgião\" }, { \"idOpcao\": 9, \"rotulo\": \"9\", \"descricao\": \"Médico endoscopista\"  }, { \"idOpcao\": 10, \"rotulo\": \"10\", \"descricao\": \"Outro\"  } ], \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": \"resposta=1\", \"idProximaPergunta\": 5 }, { \"idCondicao\": 2, \"condicao\": \"resposta=10\", \"idProximaPergunta\": 6 }, { \"idCondicao\": 3, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 5, \"enunciado\": \"Explique por que você não foi atendido por um médico:\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 6, \"enunciado\": \"Qual?\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 7, \"enunciado\": \"Dê sua opinião geral sobre o atendimento\", \"tipo\": \"texto\", \"maxTexto\": 300 } ] }"
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": {{currentUser}}
+    },
+    "tipo": {
+      "codTipoPostagem": 229
+    }
+  }
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemQuestionario}}
+- Response body:
+  - Nenhum
+
+## Consulta de questionário
+
+- Endpoint: GET {{urlMetamodelo}}/postagens/{{codPostagemQuestionario}}
+- Request headers: 
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+  "codPostagem": 4456,
+  "dataHoraPostagem": "2016-11-12T17:00:12BRST",
+  "codAutor": 1744,
+  "conteudos": [
+    {
+      "codConteudoPostagem": 3628,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4456/conteudos/3628"
+        }
+      ]
+    }
+  ],
+  "codTipoPostagem": 229,
   "links": [
     {
       "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/223"
-    },
-    {
-      "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4456"
     }
   ]
 }
 ```
 
+## Consulta de perguntas de questionário
+
+- Endpoint: POST {{url-metamodelo}}/postagens/{{codPostagemQuestionario}}/conteudos/{{codPostagemQuestionarioConteudo}}
+- Request headers: 
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+  "codConteudoPost": 3628,
+  "postagem": {
+    "codPostagem": 4456,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4456"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4456/conteudos/3628"
+    }
+  ],
+  "JSON": "{ \"perguntas\":  [ { \"idPergunta\": 1, \"enunciado\": \"De 1 a 5, sendo 1 muito ruim e 5 muito bom, qual sua opinião sobre o estabelecimento?\", \"tipo\": \"valor\", \"minimo\": 1, \"maximo\": 5, \"proximasPerguntas\":  [ { \"idCondicao\": 1, \"condicao\": \"resposta<3\", \"idProximaPergunta\": 2 }, { \"idCondicao\": 2, \"condicao\": \"resposta>3\", \"idProximaPergunta\": 3 }, { \"idCondicao\": 3, \"condicao\": \"resposta=3\", \"idProximaPergunta\": 4 } ] }, { \"idPergunta\": 2, \"enunciado\": \"Explique o que mais lhe desagradou:\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 4 } ] }, { \"idPergunta\": 3, \"enunciado\": \"Indique as 2 coisas que mais lhe agradaram no estabelecimento:\", \"tipo\": \"multi\", \"maxOpcoes\": 3, \"opcoes\":  [ { \"idOpcao\": 1, \"rotulo\": \"1\", \"descricao\": \"Tempo de atendimento\" }, { \"idOpcao\": 2, \"rotulo\": \"2\", \"descricao\": \"Equipe médica\" }, { \"idOpcao\": 3, \"rotulo\": \"3\", \"descricao\": \"Equipe de enfermagem\" }, { \"idOpcao\": 4, \"rotulo\": \"4\", \"descricao\": \"Realização de exames\" }, { \"idOpcao\": 5, \"rotulo\": \"5\", \"descricao\": \"Equipamentos\" }, { \"idOpcao\": 6, \"rotulo\": \"6\", \"descricao\": \"Localização\" }, { \"idOpcao\": 7, \"rotulo\": \"7\", \"descricao\": \"Limpeza\" } ], \"proximasPerguntas\":  [ { \"idCondicao\": 1, \"condicao\": \"resposta=2\", \"idProximaPergunta\": 4 }, { \"idCondicao\": 2, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 4, \"enunciado\": \"Qual a especialidade do médico que lhe atendeu?\", \"tipo\": \"simples\", \"opcoes\":  [ { \"idOpcao\": 1, \"rotulo\": \"1\", \"descricao\": \"Não fui atendido por um médico\" }, { \"idOpcao\": 2, \"rotulo\": \"2\", \"descricao\": \"Médico do trabalho\" }, { \"idOpcao\": 3, \"rotulo\": \"3\", \"descricao\": \"Médico infectologista\" }, { \"idOpcao\": 4, \"rotulo\": \"4\", \"descricao\": \"Cirurgião dentista - traumatologista bucomaxilofacial\" }, { \"idOpcao\": 5, \"rotulo\": \"5\", \"descricao\": \"Médico cardiologista\" }, { \"idOpcao\": 6, \"rotulo\": \"6\", \"descricao\": \"Médico clínico\" }, { \"idOpcao\": 7, \"rotulo\": \"7\", \"descricao\": \"Médico fisiatra\" }, { \"idOpcao\": 8, \"rotulo\": \"8\", \"descricao\": \"Médico neurocirurgião\" }, { \"idOpcao\": 9, \"rotulo\": \"9\", \"descricao\": \"Médico endoscopista\"  }, { \"idOpcao\": 10, \"rotulo\": \"10\", \"descricao\": \"Outro\"  } ], \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": \"resposta=1\", \"idProximaPergunta\": 5 }, { \"idCondicao\": 2, \"condicao\": \"resposta=10\", \"idProximaPergunta\": 6 }, { \"idCondicao\": 3, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 5, \"enunciado\": \"Explique por que você não foi atendido por um médico:\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 6, \"enunciado\": \"Qual?\", \"tipo\": \"texto\", \"maxTexto\": 300, \"proximasPerguntas\": [ { \"idCondicao\": 1, \"condicao\": true, \"idProximaPergunta\": 7 } ] }, { \"idPergunta\": 7, \"enunciado\": \"Dê sua opinião geral sobre o atendimento\", \"tipo\": \"texto\", \"maxTexto\": 300 } ] }"
+}```
+
+## Criação de um questionário preenchido
+
+- Endpoint: POST {{urlMetamodelo}}/postagens/conteudos
+- Request headers: 
+  - appToken: {{appToken}}
+  - appIdentifier: {{appIdentifier}}
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{ \"idQuestionario\": 4456 }"
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": {{currentUser}}
+    },
+    "tipo": {
+      "codTipoPostagem": 233
+    }
+  }
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemQuestionarioPreenchido}}
+- Response body:
+  - Nenhum
+
+- O primeiro conteúdo da postagem de um questionário preenchido sempre será o identificador do questionário correspondente
+
+## Criação de uma resposta a uma pergunta de um questionário preenchido
+
+- Endpoint: POST {{urlMetamodelo}}/postagens/{{codPostagemQuestionarioPreenchido}}/conteudos
+- Request headers: 
+  - appToken: {{appToken}}
+  - appIdentifier: {{appIdentifier}}
+- Request bodies para 5 perguntas:
+```json
+{
+  "JSON": "{ \"codQuestao\": 1 }",
+  "valor": 2
+}
+```
+```json
+{
+  "JSON": "{ \"codQuestao\": 2 }",
+  "texto": "O que mais me desagradou foi a localização"
+}
+```
+```json
+{
+  "JSON": "{ \"codQuestao\": 3, \"opcoes\": [ 2, 5 ] }"
+}
+```
+```json
+{
+  "JSON": "{ \"codQuestao\": 4 }",
+  "valor": 2
+}
+```
+```json
+{
+  "JSON": "{ \"codQuestao\": 7 }",
+  "texto": "Excelente posto de saúde!"
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemQuestionarioPreenchido}}/conteudos/{{codPostagemQuestionarioPreenchidoResposta}}
+- Response body:
+  - Nenhum
+
+## Recuperar um questionário preenchido
+
+- Endpoint: GET {{url-metamodelo}}/postagens/{{codQuestionarioPreenchido}}
+- Request headers:
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response:
+```json
+{
+  "codPostagem": 4459,
+  "dataHoraPostagem": "2016-11-12T17:15:35BRST",
+  "codAutor": 1744,
+  "conteudos": [
+    {
+      "codConteudoPostagem": 3631,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3631"
+        }
+      ]
+    },
+    {
+      "codConteudoPostagem": 3632,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3632"
+        }
+      ]
+    },
+    {
+      "codConteudoPostagem": 3633,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3633"
+        }
+      ]
+    },
+    {
+      "codConteudoPostagem": 3634,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3634"
+        }
+      ]
+    },
+    {
+      "codConteudoPostagem": 3635,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3635"
+        }
+      ]
+    },
+    {
+      "codConteudoPostagem": 3636,
+      "links": [
+        {
+          "rel": "detalhe",
+          "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3636"
+        }
+      ]
+    }
+  ],
+  "codTipoPostagem": 233,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+    }
+  ]
+}
+```
+
+## Recuperar as respostas de um questionário preenchido
+
+- Endpoint: GET {{url-metamodelo}}/postagens/{{codQuestionarioPreenchido}}
+- Request headers:
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response:
+```json
+{
+  "codConteudoPost": 3631,
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3631"
+    }
+  ],
+  "JSON": "{ \"idQuestionario\": 4456 }"
+}
+```
+```json
+{
+  "codConteudoPost": 3632,
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "valor": 2,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3632"
+    }
+  ],
+  "JSON": "{ \"codQuestao\": 1 }"
+}
+```
+```json
+{
+  "codConteudoPost": 3633,
+  "texto": "O que mais me desagradou foi a localização",
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3633"
+    }
+  ],
+  "JSON": "{ \"codQuestao\": 2 }"
+}
+```
+```json
+{
+  "codConteudoPost": 3634,
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3634"
+    }
+  ],
+  "JSON": "{ \"codQuestao\": 3, \"opcoes\": [ 2, 5 ] }"
+}
+```
+```json
+{
+  "codConteudoPost": 3635,
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "valor": 2,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3635"
+    }
+  ],
+  "JSON": "{ \"codQuestao\": 4 }"
+}
+```
+```json
+{
+  "codConteudoPost": 3636,
+  "texto": "Excelente posto de saúde!",
+  "postagem": {
+    "codPostagem": 4459,
+    "links": [
+      {
+        "rel": "self",
+        "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/4459/conteudos/3636"
+    }
+  ],
+  "JSON": "{ \"codQuestao\": 7 }"
+}
+```
+
 # Agendamento de consultas
 
-## //////////////// Para primeira versão ////////////////
+## Pré-requisitos
 
-### Criar agendamento (vincula um cliente com um estabelecimento)
+### Cadastro de solicitações de agendamento de consultas
+
+Cadastrar
+- Tipo de objeto: 100 - estabelecimento de saúde
+- Tipo de postagem: solicitação de agendamento de consulta em estabelecimento de saúde
+- Postagem: solicitação de agendamento de consulta em estabelecimento de saúde
+- Conteúdos de postagens: solicitação de agendamento de consulta em estabelecimento de saúde
+
+## Criar solicitação de agendamento (vincula um cliente com um estabelecimento)
 - Endpoint: POST /postagens  (No Postman está como "criar agendamento" na pasta "agendamentos")
 - Request headers:
   - appToken: Token de autenticação (criado em pessoas/autenticar)
@@ -1280,37 +1691,4 @@ Detalhes: Ao selecionar o tipo de atendimento:<br>
 - Response body:
   - Nenhum
 
-## //////////////// Até aqui ////////////////
-
-## Registro das solicitações de agendamento de consultas
-
 - Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
-
-## Pré-requisitos
-
-### Cadastro de horários disponíveis para agendamento de consultas
-
-- Estas postagens estarão a cargo dos gestores dos estabelecimentos.
-- Os horários podem estar relacionados às especialidades.
-
-Cadastrar
-- Tipo de objeto: 100 - estabelecimento de saúde
-- Tipo de postagem: horários disponíveis para agendamento de consulta
-- Postagem: horários disponíveis para agendamento de consulta por especialidade
-- Conteúdos de postagens: horários disponíveis para agendamento de consulta naquela especialidade
-
-### Cadastro de solicitações de agendamento de consultas
-
-Cadastrar
-- Tipo de objeto: 100 - estabelecimento de saúde
-- Tipo de postagem: solicitação de agendamento de consulta em estabelecimento de saúde
-- Postagem: solicitação de agendamento de consulta em estabelecimento de saúde
-- Conteúdos de postagens: solicitação de agendamento de consulta em estabelecimento de saúde
-
-### Cadastro de resposta a solicitações de agendamento de consultas
-
-Cadastrar
-- Tipo de objeto: 100 - estabelecimento de saúde
-- Tipo de postagem: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
-- Postagem: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
-- Conteúdos de postagens: resposta a solicitação de agendamento de consulta em estabelecimento de saúde
