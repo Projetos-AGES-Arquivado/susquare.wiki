@@ -21,6 +21,7 @@ As seguintes variáveis são utilizadas nas chamadas dos serviços das APIs:
 - {{categoria}}: query parameter para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
 - {{idTipoObjeto}}
 	 - 87 = Pessoa
+	 - 100 = Estabelecimento de saúde
 - {{idTipoPostagem}}
   - 220 = Estabelecimentos de saúde favoritos
 	- 
@@ -280,11 +281,11 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
   "ownerTabelaObjeto": "app_civico",
   "tabelaObjeto": "pessoa"
 }
+```
 - Response headers:
   - Location: {{urlMetamodelo}}/tipos-objeto/{{idTipoObjeto}}
 - Response body:
   - Nenhum
-```
 
 ### Consulta do tipo de objeto pessoa
 
@@ -318,16 +319,16 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 - Request body:
 ```json
 {
-  "codAplicativo": 348,
+  "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 87,
   "descricao": "estabelecimento de saúde favorito",
   "textoFormatoJson": "Armazena o código dos estabelecimento de saúde que o usuário definiu como favorito. Formato do JSON: {\"codUnidade\": {codUnidade}}"
 }
+```
 - Response headers:
   - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
 - Response body:
   - Nenhum
-```
 
 ### Consulta de tipo de postagem de estabelecimento de saúde favorito
 
@@ -353,7 +354,7 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
     },
     {
       "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
     }
   ]
 }
@@ -377,11 +378,11 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
     "codTipoPostagem": 220
   }
 }
+```
 - Response headers:
   - Location: {{urlMetamodelo}}/postagens/{{idPostagem}}
 - Response body:
   - Nenhum
-```
 
 ## Criação do conteúdo da postagem
 
@@ -394,11 +395,11 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 {
   "JSON": "{\"codUnidade\": \"4314902237601\"}" // Hospital de Clínicas
 }
+```
 - Response headers:
   - Location: {{urlMetamodelo}}/postagens/{{idPostagem}}/conteudo/{{idPostagemConteudo}}
 - Response body:
   - Nenhum
-```
 
 ## Consulta da postagem dos favoritos contendo os ids dos favoritos
 
@@ -507,6 +508,79 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 
 # REGISTRO DE ATENDIMENTOS EM ESTABELECIMENTOS DE SAÚDE
 
+## Pré-Requisitos
+
+### Consulta de tipo de objeto estabelecimento de saúde
+
+- Endpoint: GET /tipos-objeto/100
+- Request headers:
+  - Nenhum
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+  "cod": 100,
+  "descricao": "Estabelecimento de saúde",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-objeto/100"
+    }
+  ]
+}
+```
+### Cadastro do tipo de postagem de atendimento em estabelecimento de saúde
+
+- Endpoint: POST /tipos-postagem
+- Request headers:
+  - appToken: ???
+- Request body:
+```json
+{
+  "codAplicativo": {{appIdentifier}},
+  "codTipoObjetoDestino": 100,
+  "descricao": "atendimento em estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}"
+}
+```
+- Response headers:
+  - Location: URI do objeto criado
+- Response body:
+  - Nenhum
+
+### Consulta de tipo de postagem de atendimento em estabelecimento de saúde
+
+- Endpoint: GET /tipos-postagem/221
+- Request headers:
+  - Nenhum
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+  "cod": 221,
+  "descricao": "atendimento em estabelecimento de saúde",
+  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-16T03:12:09BRST",
+  "codTipoObjetoDestino": 100,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/221"
+    },
+    {
+      "rel": "aplicativo",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
+    }
+  ]
+}
+```
+
 ## Criação da postagem de atendimento
 
 - Endpoint: POST /postagens/conteudos
@@ -587,79 +661,6 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 - Response body:
   - Nenhum
 
-## Pré-Requisitos
-
-### Consulta de tipo de objeto estabelecimento de saúde
-
-- Endpoint: GET /tipos-objeto/100
-- Request headers:
-  - Nenhum
-- Request body:
-  - Nenhum
-- Response headers:
-  - Nenhum
-- Response body:
-```json
-{
-  "cod": 100,
-  "descricao": "Estabelecimento de saúde",
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-objeto/100"
-    }
-  ]
-}
-```
-### Cadastro do tipo de postagem de atendimento em estabelecimento de saúde
-
-- Endpoint: POST /tipos-postagem
-- Request headers:
-  - appToken: ???
-- Request body:
-```json
-{
-  "codAplicativo": 348,
-  "codTipoObjetoDestino": 100,
-  "descricao": "atendimento em estabelecimento de saúde",
-  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}"
-}
-```
-- Response headers:
-  - Location: URI do objeto criado
-- Response body:
-  - Nenhum
-
-### Consulta de tipo de postagem de atendimento em estabelecimento de saúde
-
-- Endpoint: GET /tipos-postagem/221
-- Request headers:
-  - Nenhum
-- Request body:
-  - Nenhum
-- Response headers:
-  - Nenhum
-- Response body:
-```json
-{
-  "cod": 221,
-  "descricao": "atendimento em estabelecimento de saúde",
-  "textoFormatoJson": "Armazena os atendimentos registrados pelas pessoas quando chegam aos estabelecimento de saúde. Formato do JSON: {...}",
-  "dataHoraCriacao": "2016-10-16T03:12:09BRST",
-  "codTipoObjetoDestino": 100,
-  "links": [
-    {
-      "rel": "self",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/221"
-    },
-    {
-      "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
-    }
-  ]
-}
-```
-
 # REGISTRO DE FEEDBACKS SOBRE ESTABELECIMENTOS DE SAÚDE
 
 ## Criação da postagem de feedback negativo (reclamação)
@@ -668,7 +669,7 @@ Criação da postagem de feedback negativo com conteúdo inicial
 Endpoint: POST /postagens/conteudos
 - Request headers: 
      - appToken: ???
-     - appIdentifier: 348
+     - appIdentifier: {{appIdentifier}}
 - Request body:
 ```json
 {
@@ -769,7 +770,7 @@ Criação de postagem de feedback positivo com conteúdo inicial
 Endpoint: POST /postagens/conteudos
 - Request headers
      - appToken: ??? 
-     - appIdentifier: 348
+     - appIdentifier: {{appIdentifier}}
 - Request body:
 ```json
 {
@@ -896,7 +897,7 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 - Request body:
 ```json
 {
-  "codAplicativo": 348,
+  "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 100,
   "descricao": "feedback positivo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks positivos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
@@ -927,7 +928,7 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
     },
     {
       "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
     }
   ]
 }
@@ -941,7 +942,7 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 - Request body:
 ```json
 {
-  "codAplicativo": 348,
+  "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 100,
   "descricao": "feedback negativo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
@@ -972,7 +973,7 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
     },
     {
       "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
     }
   ]
 }
@@ -1240,7 +1241,7 @@ Cadastrar
 - Request body:
 ```json
 {
-  "codAplicativo": 348,
+  "codAplicativo": {{appIdentifier}},
   "codTipoObjetoDestino": 100,
   "descricao": "feedback negativo para estabelecimento de saúde",
   "textoFormatoJson": "Armazena os feedbacks negativos registrados pelas pessoas durante os atendimentos que recebem em um estabelecimento de saúde. Formato do JSON: {...}"
@@ -1271,7 +1272,7 @@ Cadastrar
     },
     {
       "rel": "aplicativo",
-      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/{{appIdentifier}}"
     }
   ]
 }
@@ -1285,7 +1286,7 @@ Cadastrar
 - Endpoint: POST /postagens  (No Postman está como "criar agendamento" na pasta "agendamentos")
 - Request headers:
   - appToken: Token de autenticação (criado em pessoas/autenticar)
-  - appIdentifier: 348
+  - appIdentifier: {{appIdentifier}}
 
 - Request body:
 ```json
