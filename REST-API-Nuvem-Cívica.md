@@ -530,14 +530,86 @@ No exemplo, definindo 2 favoritos.
 
 # Atendimentos
 
+# Atendimentos
+
 ## Criação da postagem de atendimento
+
+- Endpoint: POST /postagens/conteudos
+- Request headers:
+		- appIdentifier: ???
+    - appToken: ???
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{ \"codUnidade\": \"String\", \"dispositivoModelo\": \"SM-G900MD\", \"dispositivoMarca\": \"Samsung\", \"dispositivoSisOp\": \"Android\", \"dispositivoSisOpVersao\": \"6.0.1\" }"
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": {{currentUser}}
+    },
+    "latitude": -30.036588,
+    "longitude": -51.209567,
+    "tipo": {
+      "codTipoPostagem": 221
+    }
+  }
+}
+```
+- Response headers:
+    - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+- Response body:
+		- Nenhum
 
 ## Criação do conteúdo da postagem de checkin
 
+- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Request headers:
+		- appIdentifier: ???
+    - appToken: ???
+- Request body:
+```json
+{
+  "JSON": "{ \"descricao\": \"check-in\", \"checkInMetodo\": \"georef|gps|manual\", \"timestamp\": \"{{currentTime}}\", \"latitude\": -30.036588, \"longitude\": -51.209567 }"
+}
+```
+- Response headers:
+    - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+- Response body:
+		- Nenhum
+
 ## Criação do conteúdo da postagem de etapa
+
+- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Request headers:
+		- appIdentifier: ???
+    - appToken: ???
+- Request body:
+```json
+{
+  "JSON": "{ \"descricao\": \"teste\", \"timestamp\": \"{{currentTime}}\" }"
+}
+```
+- Response headers:
+    - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+- Response body:
+		- Nenhum
 
 ## Criação do conteúdo da postagem de checkout
 
+- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Request headers:
+		- appIdentifier: ???
+    - appToken: ???
+- Request body:
+```json
+{
+  "JSON": "{ \"descricao\": \"check-out\", \"checkOutMetodo\": \"georef|gps|manual\", \"timestamp\": \"{{currentTime}}\", \"latitude\": -30.036588, \"longitude\": -51.209567 }"
+}
+- Response headers:
+    - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+- Response body:
+		- Nenhum
 ## Pré-Requisitos
 
 ### Consulta de tipo de objeto estabelecimento de saúde
