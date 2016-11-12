@@ -58,7 +58,6 @@ Dessa forma:
   - Location: {{urlMetamodelo}}/pessoas/{{idPessoa}}
 - Response body:
   - Nenhum
-```
 
 # AUTENTICAÇÃO DE ACESSO
 
