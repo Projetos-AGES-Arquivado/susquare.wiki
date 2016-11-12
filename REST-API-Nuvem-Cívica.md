@@ -530,13 +530,11 @@ No exemplo, definindo 2 favoritos.
 
 # Atendimentos
 
-# Atendimentos
-
 ## Criação da postagem de atendimento
 
 - Endpoint: POST /postagens/conteudos
 - Request headers:
-		- appIdentifier: ???
+    - appIdentifier: ???
     - appToken: ???
 - Request body:
 ```json
@@ -559,13 +557,13 @@ No exemplo, definindo 2 favoritos.
 - Response headers:
     - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
 - Response body:
-		- Nenhum
+    - Nenhum
 
 ## Criação do conteúdo da postagem de checkin
 
 - Endpoint: POST /postagens/{{codAtendimento}}/conteudos
 - Request headers:
-		- appIdentifier: ???
+    - appIdentifier: ???
     - appToken: ???
 - Request body:
 ```json
@@ -576,13 +574,13 @@ No exemplo, definindo 2 favoritos.
 - Response headers:
     - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
 - Response body:
-		- Nenhum
+    - Nenhum
 
 ## Criação do conteúdo da postagem de etapa
 
 - Endpoint: POST /postagens/{{codAtendimento}}/conteudos
 - Request headers:
-		- appIdentifier: ???
+    - appIdentifier: ???
     - appToken: ???
 - Request body:
 ```json
@@ -593,23 +591,25 @@ No exemplo, definindo 2 favoritos.
 - Response headers:
     - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
 - Response body:
-		- Nenhum
+    - Nenhum
 
 ## Criação do conteúdo da postagem de checkout
 
 - Endpoint: POST /postagens/{{codAtendimento}}/conteudos
 - Request headers:
-		- appIdentifier: ???
+    - appIdentifier: ???
     - appToken: ???
 - Request body:
 ```json
 {
   "JSON": "{ \"descricao\": \"check-out\", \"checkOutMetodo\": \"georef|gps|manual\", \"timestamp\": \"{{currentTime}}\", \"latitude\": -30.036588, \"longitude\": -51.209567 }"
 }
+```
 - Response headers:
     - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
 - Response body:
-		- Nenhum
+    - Nenhum
+
 ## Pré-Requisitos
 
 ### Consulta de tipo de objeto estabelecimento de saúde
