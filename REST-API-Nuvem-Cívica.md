@@ -1306,7 +1306,7 @@ Lógica dos questionários:
 
 ## Consulta de perguntas de questionário
 
-- Endpoint: POST {{url-metamodelo}}/postagens/{{codPostagemQuestionario}}/conteudos/{{codPostagemQuestionarioConteudo}}
+- Endpoint: GET {{url-metamodelo}}/postagens/{{codPostagemQuestionario}}/conteudos/{{codPostagemQuestionarioConteudo}}
 - Request headers: 
   - appToken: {{appToken}}
 - Request body:
@@ -1351,6 +1351,9 @@ Lógica dos questionários:
   "postagem": {
     "autor": {
       "codPessoa": {{currentUser}}
+    },
+    "postagemRelacionada": {
+      "codPostagem": {{codPostagemAtendimento}}
     },
     "tipo": {
       "codTipoPostagem": 233
@@ -1628,32 +1631,107 @@ Lógica dos questionários:
 
 ## Pré-requisitos
 
-### Cadastro de solicitações de agendamento de consultas
+### Cadastro do tipo de postagem de solicitação de agendamento de consulta
 
-Cadastrar
-- Tipo de objeto: 100 - estabelecimento de saúde
-- Tipo de postagem: solicitação de agendamento de consulta em estabelecimento de saúde
-- Postagem: solicitação de agendamento de consulta em estabelecimento de saúde
-- Conteúdos de postagens: solicitação de agendamento de consulta em estabelecimento de saúde
-
-## Criar solicitação de agendamento (vincula um cliente com um estabelecimento)
-- Endpoint: POST /postagens  (No Postman está como "criar agendamento" na pasta "agendamentos")
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
 - Request headers:
-  - appToken: Token de autenticação (criado em pessoas/autenticar)
   - appIdentifier: {{appIdentifier}}
-
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
-  "autor": {
-    "codPessoa": 1744 // cod do cliente
+  "codAplicativo": {{appIdentifier}},
+  "codTipoObjetoDestino": 100,
+  "descricao": "requisição de agendamento de consulta ou exame",
+  "textoFormatoJson": "Armazena as requisições de agendamento de consulta ou exame em um estabelecimento registradas pelas pessoas. Formato do JSON: {...}"
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
+- Response body:
+  - Nenhum
+
+### Consulta de tipo de postagem de estabelecimento de saúde favorito
+
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
+- Request headers:
+  - Nenhum
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+  "cod": 230,
+  "descricao": "requisição de agendamento de consulta ou exame",
+  "textoFormatoJson": "Armazena as requisições de agendamento de consulta ou exame em um estabelecimento registradas pelas pessoas. Formato do JSON: {...}",
+  "dataHoraCriacao": "2016-10-18T17:03:15BRST",
+  "codTipoObjetoDestino": 100,
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/tipos-postagem/230"
+    },
+    {
+      "rel": "aplicativo",
+      "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/aplicativos/348"
+    }
+  ]
+}
+```
+
+## Criar solicitação de agendamento (vincula um cliente com um estabelecimento)
+
+- Na tela de detalhes de estabelecimento, incluir mais um botão além do "Iniciar Atendimento": "Agendar consulta ou exame"
+- O usuário deverá obrigatoriamente informar:
+  - nome
+  - telefone
+  - email
+  - endereco
+- Permitir que o usuário selecione entre 2 opções: consulta ou exame
+- Se for consulta:
+	- Listar e permitir selecionar uma das especialidades dos profissionais que atuam no estabelecimento: GET {{url-mapadasaude}}/profissionais/unidade/{{codUnidade}} (cod do estabelecimento)
+- Se for exame:
+	- Listar e permitir selecionar um dos serviços prestados no estabelecimento: GET {{url-mapadasaude}}/servicos/unidade/{{codUnidade}} (cod do estabelecimento)
+- A opção selecionada irá em "especialidadeAtendimento"
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
+Exemplo de solicitação:
+```json
+{
+	"tipoAtendimento": "consulta|exame",
+	"especialidadeAtendimento": "Nutricionista",
+	"pessoa": {
+		"nome": "???",
+		"telefone": "???",
+		"email": "???",
+		"endereco": "???"
+	}
+}
+```
+
+- Endpoint: POST /postagens
+- Request headers:
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{ \"tipoAtendimento\": \"consulta|exame\", \"especialidadeAtendimento\": \"Nutricionista\", \"pessoa\": {  \"nome\": \"???\",  \"telefone\": \"???\",  \"email\": \"???\",  \"endereco\": \"???\" } }"
   },
-  "codObjetoDestino": 999, // id do estabelecimento (codUnidade)
-  "codTipoObjetoDestino": 100, // estabelecimento = 100
-  "latitude": -30.036588,
-  "longitude": -51.209567,
-  "tipo": {
-    "codTipoPostagem": 230 // tipo requisição de agendamento = 230
+  "postagem": {
+    "autor": {
+      "codPessoa": {{currentUser}}
+    },
+		"codTipoObjetoDestino": 100,
+		"codObjetoDestino": {{codUnidade}},
+		"latitude": -30.036588,
+		"longitude": -51.209567,
+    "tipo": {
+      "codTipoPostagem": 230
+    }
   }
 }
 ```
@@ -1661,35 +1739,3 @@ Cadastrar
   - Location: URI do objeto criado
 - Response body:
   - Nenhum
-
-### Criar requisição de agendamento (Cliente informa o tipo e especialidade do atendimento, conteúdo do postagem anterior)
-
-- Endpoint: POST /postagens/{idPostagem}/conteudos <br>
-(idPostagem é o id da postagem criado para o cliente naquele estabelecimento em "criar agendamento") <br>
-(No Postman está como "criar requisição de agendamento" na pasta "agendamentos")
-
-- Request headers:
-  - appToken: Token de autenticação (criado em pessoas/autenticar)
-
-- Request body:
-
-Detalhes: Ao selecionar o tipo de atendimento:<br>
-&nbsp;- se for consulta:<br>
-&nbsp; &nbsp; - GET {{url-mapadasaude}}/profissionais/unidade/{{codUnidade}} (cod do estabelecimento)<br>
-&nbsp; &nbsp; - tratar para pegar as especialidades dos médicos, psicologos, nutricionistas, etc.<br>
-&nbsp; - se for exame:<br>
-&nbsp; &nbsp; - GET {{url-mapadasaude}}/servicos/unidade/{{codUnidade}} (cod do estabelecimento)<br>
-&nbsp; &nbsp; - tratar para pegar os serviços que o estabelecimento oferece<br>
-&nbsp; - colocar as opções para o cliente selecionar, que irá em "especialidadeAtendimento".<br>
-
-```json
-{
-  "JSON": "{\"tipoAtendimento\": \"consulta|exame\",\"especialidadeAtendimento\": \"Nutricionista\"}"
-}
-```
-- Response headers:
-  - Location: URI do objeto criado
-- Response body:
-  - Nenhum
-
-- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
