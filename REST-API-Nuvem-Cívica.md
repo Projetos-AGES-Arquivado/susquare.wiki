@@ -19,14 +19,18 @@ As seguintes variáveis são utilizadas nas chamadas dos serviços das APIs:
 - {{raio}}: query parameter especificando o raio a partir ponto central da consulta a estabelecimentos de saúde.
 - {{texto}}: query parameter especificando texto para busca textual livre sobre os dados contidos na descrição completa do estabelecimento, como por exemplo: especialidades, serviços e profissionais.
 - {{categoria}}: query parameter para filtrar os estabelecimentos de saúde por categorias específicas. São elas: hospital, posto de saúde, urgência, samu, farmácia, clínica, consultório, laboratório, apoio à saúde, atenção específica, unidade administrativa, atendimento domiciliar. Apenas uma categoria pode ser pesquisada por vez.
-- {{idTipoObjeto}}
+- {{idTipoObjeto}}: identificador do tipo de objeto ao qual estará associada uma postagem
 	 - 87 = Pessoa
 	 - 100 = Estabelecimento de saúde
-- {{idTipoPostagem}}
-  - 220 = Estabelecimentos de saúde favoritos
-	- 
-- {{idPostagem}}
-- {{idPostagemConteudo}}
+- {{idTipoPostagem}}: identificador do tipo de postagem
+   - 220 = Estabelecimentos de saúde favoritos
+   - 221 = Atendimento em estabelecimento de saúde
+   - 222 = Feedback positivo para estabelecimento de saúde
+   - 223 = Feedback negativo para estabelecimento de saúde
+   - 229 = Questionário de avaliação de atendimento
+   - 233 = Questionário de avaliação preenchido
+   - 230 = Requisição de agendamento de consulta ou exame
+- {{idPostagemConteudo}}: identificador do conteúdo da postagem
 
 # REGISTRO DE NOVOS USUÁRIOS
 
@@ -418,7 +422,7 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
     "codAutor": 1744,
     "conteudos": [
         {
-            "codConteudoPostagem": 1928,
+            "codPostagemConteudoPostagem": 1928,
             "links": [
                 {
                     "rel": "detalhe",
@@ -427,7 +431,7 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
             ]
         },
         {
-            "codConteudoPostagem": 1934,
+            "codPostagemConteudoPostagem": 1934,
             "links": [
                 {
                     "rel": "detalhe",
@@ -459,7 +463,7 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 - Response body:
 ```json
 {
-  "codConteudoPost": 1928,
+  "codPostagemConteudoPost": 1928,
   "postagem": {
     "codPostagem": 2087,
     "links": [
@@ -533,9 +537,9 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 ```
 ### Cadastro do tipo de postagem de atendimento em estabelecimento de saúde
 
-- Endpoint: POST /tipos-postagem
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
 - Request headers:
-  - appToken: ???
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -546,13 +550,13 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 }
 ```
 - Response headers:
-  - Location: URI do objeto criado
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
 - Response body:
   - Nenhum
 
 ### Consulta de tipo de postagem de atendimento em estabelecimento de saúde
 
-- Endpoint: GET /tipos-postagem/221
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/221
 - Request headers:
   - Nenhum
 - Request body:
@@ -582,10 +586,10 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 
 ## Criação da postagem de atendimento
 
-- Endpoint: POST /postagens/conteudos
+- Endpoint: POST {{urlMetamodelo}}/postagens/conteudos
 - Request headers:
-  - appIdentifier: ???
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -605,16 +609,16 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 }
 ```
 - Response headers:
-  - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos/{{codPostagemConteudo}}
 - Response body:
   - Nenhum
 
 ## Criação do conteúdo da postagem de checkin
 
-- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Endpoint: POST {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos
 - Request headers:
-  - appIdentifier: ???
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -622,16 +626,16 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 }
 ```
 - Response headers:
-  - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos/{{codPostagemConteudo}}
 - Response body:
   - Nenhum
 
 ## Criação do conteúdo da postagem de etapa
 
-- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Endpoint: POST {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos
 - Request headers:
-  - appIdentifier: ???
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -639,16 +643,16 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 }
 ```
 - Response headers:
-  - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos/{{codPostagemConteudo}}
 - Response body:
   - Nenhum
 
 ## Criação do conteúdo da postagem de checkout
 
-- Endpoint: POST /postagens/{{codAtendimento}}/conteudos
+- Endpoint: POST {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos
 - Request headers:
-  - appIdentifier: ???
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -656,243 +660,20 @@ Esta consulta será a utilizada para todas as recuperações de estabelecimentos
 }
 ```
 - Response headers:
-  - Location: /postagens/{{codAtendimento}}/conteudos/{{codConteudo}}
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemAtendimento}}/conteudos/{{codPostagemConteudo}}
 - Response body:
   - Nenhum
 
 # REGISTRO DE FEEDBACKS SOBRE ESTABELECIMENTOS DE SAÚDE
 
-## Criação da postagem de feedback negativo (reclamação)
-
-Criação da postagem de feedback negativo com conteúdo inicial 
-Endpoint: POST /postagens/conteudos
-- Request headers: 
-     - appToken: ???
-     - appIdentifier: {{appIdentifier}}
-- Request body:
-```json
-{
-  "conteudo": {
-    "JSON": "{\"comentario\": \”Posto de saúde possui diversos problemas de infraestrutura. O tempo de espera é muito longo e as acomodações são muit ruins.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
-  },
-  "postagem": {
-    "autor": {
-      "codPessoa": 1744
-    },
-    "postagemRelacionada": {
-      "codPostagem": ???
-    },
-    "tipo": {
-      "codTipoPostagem": 223
-    }
-  }
-}
-```
-* Response headers:
-    * Location: URI do objeto criado
-* Response body:
-    * Nenhum
-
-Endpoint: GET postagens/??? Request headers: appToken: ???
-- Request body: 
-     - Nenhum
-- Response headers: 
-     - Nenhum 
-- Response body:
-```json
-{
-    "codPostagem": ???,
-    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
-    "codAutor": 1744,
-    "conteudos": [
-        {
-            "codConteudoPostagem": ???,
-            "links": [
-                {
-                    "rel": "detalhe",
-                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
-                }
-            ]
-        }
-    ],
-    "codObjetoDestino": 4314902237601,
-    "codTipoObjetoDestino": 85,
-    "codTipoPostagem": 223,
-    "latitude": -30.036588,
-    "longitude": -51.209567,
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????”
-        }
-    ]
-}
-```
-Consulta dos conteúdos da postagem
-Endpoint: GET /postagens/???/conteudos/??? 
-- Request headers:
-     - appToken: ???
-- Request body:
-     - Nenhum 
-- Response headers:
-     - Nenhum 
-- Response body:
-```json
-{
-    "codConteudoPost": ???,
-    "postagem": {
-        "codPostagem": ???,
-        "links": [
-            {
-                "rel": "self",
-                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/?????????????”
-            }
-        ]
-    },
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/??????????/conteudos/?????????”
-        }
-    ],
-    "JSON": "{\"codUnidade\": \"4314902237601\"}"
-}
-```
-
-
-- Esta postagem deve estar relacionada à postagem de atendimento.
-- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
-
-## Criação da postagem de feedback positivo (elogio)
-
-Criação de postagem de feedback positivo com conteúdo inicial
-Endpoint: POST /postagens/conteudos
-- Request headers
-     - appToken: ??? 
-     - appIdentifier: {{appIdentifier}}
-- Request body:
-```json
-{
-  "conteudo": {
-    "JSON": "{\"comentario\": \"Excelente posto de saúde! Parabéns\",\"timestampComentario\": "2016-10-17 18:45:00"}"
-  },
-  "postagem": {
-    "autor": {
-      "codPessoa": 1744
-    },
-    "postagemRelacionada": {
-      "codPostagem": ??? //alguma de atendimentos
-    },
-    "tipo": {
-      "codTipoPostagem": 222
-    }
-  }
-}
-```
-* Response headers:
-    * Location: URI do objeto criado
-* Response body:
-    * Nenhum
-
-Endpoint: GET postagens/???
-- Request headers:
-     - appToken: ???
-- Request body:
-     - Nenhum
-- Response headers:
-     - Nenhum
-- Response body:
-```json
-{
-    "codPostagem": 1694,
-    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
-    "codAutor": 1744,
-    "conteudos": [
-        {
-            "codConteudoPostagem": 1569,
-            "links": [
-                {
-                    "rel": "detalhe",
-                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
-                }
-            ]
-        }
-    ],
-    "codObjetoDestino": 4314902237601,
-    "codTipoObjetoDestino": 85,
-    "codTipoPostagem": 211,
-    "latitude": -30.036588,
-    "longitude": -51.209567,
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
-        }
-    ]
-}
-```
-
-Consulta dos conteúdos da postagem
-
-Endpoint: GET /postagens/???/conteudos/???
-- Request headers:
-     - appToken: ???
-- Request body:
-     - Nenhum
-- Response headers:
-     - Nenhum
-- Response body:
-```json
-{
-    "codConteudoPost": 1569,
-    "postagem": {
-        "codPostagem": 1694,
-        "links": [
-            {
-                "rel": "self",
-                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
-            }
-        ]
-    },
-    "links": [
-        {
-            "rel": "self",
-            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
-        }
-    ],
-    "JSON": "{\"codUnidade\": \"4314902237601\"}"
-}
-```
-
-- Esta postagem deve estar relacionada à postagem de atendimento.
-- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
-
-### Cadastrar imagem em conteúdo postagem (máximo 4MB)
-
-## Criação da postagem de feedback negativo (reclamação)
-
-Criação da postagem de feedback negativo com conteúdo inicial 
-Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
-- Request headers: 
-     - appToken: ???
-- Request body:
-```json
- /////////codConteudo
-////codPostagem
-/////colocar imagem (unknown yet)
-```
-* Response headers:
-    * Location: URI do objeto criado
-* Response body:
-    * Nenhum
-
 ## Pré-Requisitos
 
 ### Cadastro do tipo de postagem de feedback positivo
 
-- Endpoint: POST /tipos-postagem
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
 - Request headers:
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -903,13 +684,13 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 }
 ```
 - Response headers:
-  - Location: URI do objeto criado
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
 - Response body:
   - Nenhum
 
 ### Consulta de tipo de postagem de feedback positivo
 
-- Endpoint: GET /tipos-postagem/218
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/222
 - Request headers:
   - Nenhum
 - Response body:
@@ -935,9 +716,10 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 
 ### Cadastro do tipo de postagem de feedback negativo
 
-- Endpoint: POST /tipos-postagem
+- Endpoint: POST {{urlMetamodelo}}/tipos-postagem
 - Request headers:
-  - appToken: ???
+  - appIdentifier: {{appIdentifier}}
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
@@ -948,13 +730,13 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
 }
 ```
 - Response headers:
-  - Location: URI do objeto criado
+  - Location: {{urlMetamodelo}}/tipos-postagem/{{idTipoPostagem}}
 - Response body:
   - Nenhum
 
 ### Consulta de tipo de postagem de feedback negativo
 
-- Endpoint: GET /tipos-postagem/218
+- Endpoint: GET {{urlMetamodelo}}/tipos-postagem/223
 - Request headers:
   - Nenhum
 - Response body:
@@ -977,6 +759,167 @@ Endpoint: POST postagens/{codPostagem}/conteudos/{codConteudo}/conteudoBinario
   ]
 }
 ```
+
+## Criação da postagem de feedback positivo (elogio)
+
+- Esta postagem deve estar relacionada à postagem de atendimento.
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
+- Endpoint: POST {{urlMetamodelo}}/postagens/conteudos
+- Request headers
+  - appToken: {{appToken}} 
+  - appIdentifier: {{appIdentifier}}
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{\"comentario\": \"Excelente posto de saúde! Parabéns\",\"timestampComentario\": "2016-10-17 18:45:00"}"
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": 1744
+    },
+    "postagemRelacionada": {
+      "codPostagem": {{codPostagemAtendimento}}
+    },
+    "tipo": {
+      "codTipoPostagem": 222
+    }
+  }
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemFeedback}}
+- Response body:
+  - Nenhum
+
+## Criação da postagem de feedback negativo (reclamação)
+
+- Esta postagem deve estar relacionada à postagem de atendimento.
+- Avaliar a possibilidade de relacionar esse tipo de postagem a um grupo de usuários (gestor do estabelecimento de saúde), com envio de notificação.
+
+- Endpoint: POST {{urlMetamodelo}}/postagens/conteudos
+- Request headers: 
+  - appToken: {{appToken}}
+  - appIdentifier: {{appIdentifier}}
+- Request body:
+```json
+{
+  "conteudo": {
+    "JSON": "{\"comentario\": \”Posto de saúde possui diversos problemas de infraestrutura. O tempo de espera é muito longo e as acomodações são muit ruins.\”,\”timestampComentario\": "2016-10-17 19:02:21”}”
+  },
+  "postagem": {
+    "autor": {
+      "codPessoa": 1744
+    },
+    "postagemRelacionada": {
+      "codPostagem": {{codPostagemAtendimento}}
+    },
+    "tipo": {
+      "codTipoPostagem": 223
+    }
+  }
+}
+```
+- Response headers:
+  - Location: {{urlMetamodelo}}/postagens/{{codPostagemFeedback}}
+- Response body:
+  - Nenhum
+
+## Consulta da postagem de feedback
+
+- Endpoint: GET {{urlMetamodelo}}/postagens/{{codPostagemFeedback}}
+- Request headers:
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+    "codPostagem": 1694,
+    "dataHoraPostagem": "2016-10-15T15:06:32BRT",
+    "codAutor": 1744,
+    "conteudos": [
+        {
+            "codPostagemConteudoPostagem": 1569,
+            "links": [
+                {
+                    "rel": "detalhe",
+                    "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+                }
+            ]
+        }
+    ],
+    "codObjetoDestino": 4314902237601,
+    "codTipoObjetoDestino": 85,
+    "codTipoPostagem": 211,
+    "latitude": -30.036588,
+    "longitude": -51.209567,
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+        }
+    ]
+}
+```
+
+## Consulta dos conteúdos da postagem de feedback
+
+Endpoint: GET {{urlMetamodelo}}/postagens/{{codPostagemFeedback}}/conteudos
+- Request headers:
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response headers:
+  - Nenhum
+- Response body:
+```json
+{
+    "codPostagemConteudoPost": 1569,
+    "postagem": {
+        "codPostagem": 1694,
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694"
+            }
+        ]
+    },
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://mobile-aceite.tcu.gov.br/appCivicoRS/rest/postagens/1694/conteudos/1569"
+        }
+    ],
+    "JSON": "{\"codUnidade\": \"4314902237601\"}"
+}
+```
+
+### Cadastrar imagem em conteúdo postagem (máximo 4MB)
+
+- Endpoint: POST {{url-metamodelo}}/postagens/{{codPostagemFeedback}}/conteudos/{{codPostagemFeedbackConteudo}}/conteudoBinario
+- Request headers:
+  - appToken: {{appToken}}
+  - appIdentifier: {{appIdentifier}}
+	- formData: "image/jpeg"
+- Request body: file
+- Response headers:
+  - {{url-metamodelo}}/postagens/{{codPostagemFeedback}}/conteudos/{{codPostagemFeedbackConteudo}}
+- Response body:
+
+## Consulta da imagem da postagem de feedback
+
+Endpoint: GET {{url-metamodelo}}/postagens/{{codPostagemFeedback}}/conteudos/{{codPostagemFeedbackConteudo}}/conteudoBinario
+- Request headers:
+  - appToken: {{appToken}}
+- Request body:
+  - Nenhum
+- Response headers:
+  - ContentType: "image/jpeg"
+- Response body: file
 
 # QUESTIONÁRIOS DE AVALIAÇÃO DE ATENDIMENTOS
 
@@ -1236,7 +1179,7 @@ Cadastrar
 
 - Endpoint: POST /tipos-postagem
 - Request headers:
-  - appToken: ???
+  - appToken: {{appToken}}
 - Request body:
 ```json
 {
