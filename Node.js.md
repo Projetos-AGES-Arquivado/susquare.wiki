@@ -29,6 +29,7 @@ Pacotes mais utilizados:
 
 * Babel: Utilizado para transpilar ES6. 
 
+* Mongoose: Utilizado para simplificar a conexão com o MongoDB. 
 ## Conteúdo
 * [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q), canal no YouTube sobre JavaScript e Node.js
 
