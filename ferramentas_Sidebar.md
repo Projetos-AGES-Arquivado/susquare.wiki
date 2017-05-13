@@ -10,6 +10,7 @@ O time do SUSquare resolveu aceitar o desafio e participar do [Desafio de Aplica
 <p align="center">
   <img src="https://github.com/agespucrs/susquare-front/blob/master/img/logo-tcu.png?raw=true" alt="Tribunal de Contas da União" width="60%"/>
 </p>
+
 ---
 # Apresentação
 ## Entenda o que estamos fazendo!
